@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 380" width="920" height="380" role="img" aria-labelledby="pickTitle pickDesc">
+  <title id="pickTitle">Warehouse Picking Methods Comparison</title>
+  <desc id="pickDesc">Comparison of four warehouse picking methods: Single Order Picking, Batch Picking, Zone Picking, and Wave Picking, showing pick scope, consolidation need, and best operational fit.</desc>
+
+  <rect width="920" height="380" rx="16" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.5"/>
+  <text x="28" y="36" font-family="Inter,system-ui,-apple-system,sans-serif" font-size="14" font-weight="800" fill="#0f1f4b" letter-spacing="0.06em">FOUR CORE WAREHOUSE PICKING METHODS COMPARED</text>
+
+  <!-- Card 1: Single Order -->
+  <rect x="28" y="56" width="204" height="296" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <rect x="28" y="56" width="204" height="44" rx="12" fill="#0f1f4b"/>
+  <rect x="28" y="86" width="204" height="14" fill="#0f1f4b"/>
+  <text x="130" y="83" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="800" fill="#ffffff">1. Single Order</text>
+  <text x="42" y="124" font-family="Inter,system-ui,sans-serif" font-size="11" font-weight="800" fill="#2563eb">SCOPE</text>
+  <text x="42" y="142" font-family="Inter,system-ui,sans-serif" font-size="12" fill="#334155">1 picker · 1 order per trip</text>
+  <text x="42" y="174" font-family="Inter,system-ui,sans-serif" font-size="11" font-weight="800" fill="#2563eb">SORT / CONSOLIDATION</text>
+  <text x="42" y="192" font-family="Inter,system-ui,sans-serif" font-size="12" fill="#334155">None (picked to carton)</text>
+  <text x="42" y="224" font-family="Inter,system-ui,sans-serif" font-size="11" font-weight="800" fill="#2563eb">TRAVEL EFFICIENCY</text>
+  <text x="42" y="242" font-family="Inter,system-ui,sans-serif" font-size="12" fill="#334155">Low for small orders</text>
+  <text x="42" y="274" font-family="Inter,system-ui,sans-serif" font-size="11" font-weight="800" fill="#2563eb">BEST FOR</text>
+  <text x="42" y="292" font-family="Inter,system-ui,sans-serif" font-size="12" fill="#334155">Large, multi-line B2B</text>
+  <text x="42" y="309" font-family="Inter,system-ui,sans-serif" font-size="12" fill="#334155">orders or urgent dispatches</text>
+  <rect x="42" y="324" width="176" height="16" rx="4" fill="#eff6ff"/>
+  <text x="130" y="336" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="10" font-weight="700" fill="#1e3a8a">Lowest sort-error risk</text>
+
+  <!-- Card 2: Batch Picking -->
+  <rect x="248" y="56" width="204" height="296" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <rect x="248" y="56" width="204" height="44" rx="12" fill="#2563eb"/>
+  <rect x="248" y="86" width="204" height="14" fill="#2563eb"/>
+  <text x="350" y="83" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="800" fill="#ffffff">2. Batch Picking</text>
+  <text x="262" y="124" font-family="Inter,system-ui,sans-serif" font-size="11" font-weight="800" fill="#2563eb">SCOPE</text>
+  <text x="262" y="142" font-family="Inter,system-ui,sans-serif" font-size="12" fill="#334155">1 picker · multiple orders</text>
+  <text x="262" y="174" font-family="Inter,system-ui,sans-serif" font-size="11" font-weight="800" fill="#2563eb">SORT / CONSOLIDATION</text>
+  <text x="262" y="192" font-family="Inter,system-ui,sans-serif" font-size="12" fill="#334155">Required (cart totes or wall)</text>
+  <text x="262" y="224" font-family="Inter,system-ui,sans-serif" font-size="11" font-weight="800" fill="#2563eb">TRAVEL EFFICIENCY</text>
+  <text x="262" y="242" font-family="Inter,system-ui,sans-serif" font-size="12" fill="#334155">High (shared aisle pass)</text>
+  <text x="262" y="274" font-family="Inter,system-ui,sans-serif" font-size="11" font-weight="800" fill="#2563eb">BEST FOR</text>
+  <text x="262" y="292" font-family="Inter,system-ui,sans-serif" font-size="12" fill="#334155">High-volume e-commerce</text>
+  <text x="262" y="309" font-family="Inter,system-ui,sans-serif" font-size="12" fill="#334155">with 1–3 lines per order</text>
+  <rect x="262" y="324" width="176" height="16" rx="4" fill="#fffbeb"/>
+  <text x="350" y="336" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="10" font-weight="700" fill="#92400e">Watch tote-sort mix-ups</text>
+
+  <!-- Card 3: Zone Picking -->
+  <rect x="468" y="56" width="204" height="296" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <rect x="468" y="56" width="204" height="44" rx="12" fill="#1e40af"/>
+  <rect x="468" y="86" width="204" height="14" fill="#1e40af"/>
+  <text x="570" y="83" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="800" fill="#ffffff">3. Zone Picking</text>
+  <text x="482" y="124" font-family="Inter,system-ui,sans-serif" font-size="11" font-weight="800" fill="#2563eb">SCOPE</text>
+  <text x="482" y="142" font-family="Inter,system-ui,sans-serif" font-size="12" fill="#334155">Pickers assigned to fixed zones</text>
+  <text x="482" y="174" font-family="Inter,system-ui,sans-serif" font-size="11" font-weight="800" fill="#2563eb">SORT / CONSOLIDATION</text>
+  <text x="482" y="192" font-family="Inter,system-ui,sans-serif" font-size="12" fill="#334155">Pass-along or pack-bench</text>
+  <text x="482" y="224" font-family="Inter,system-ui,sans-serif" font-size="11" font-weight="800" fill="#2563eb">TRAVEL EFFICIENCY</text>
+  <text x="482" y="242" font-family="Inter,system-ui,sans-serif" font-size="12" fill="#334155">High (short zone walks)</text>
+  <text x="482" y="274" font-family="Inter,system-ui,sans-serif" font-size="11" font-weight="800" fill="#2563eb">BEST FOR</text>
+  <text x="482" y="292" font-family="Inter,system-ui,sans-serif" font-size="12" fill="#334155">Large SKU catalogues or</text>
+  <text x="482" y="309" font-family="Inter,system-ui,sans-serif" font-size="12" fill="#334155">ambient + cold-chain zones</text>
+  <rect x="482" y="324" width="176" height="16" rx="4" fill="#eff6ff"/>
+  <text x="570" y="336" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="10" font-weight="700" fill="#1e3a8a">Needs handoff tracking</text>
+
+  <!-- Card 4: Wave Picking -->
+  <rect x="688" y="56" width="204" height="296" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <rect x="688" y="56" width="204" height="44" rx="12" fill="#0f1f4b"/>
+  <rect x="688" y="86" width="204" height="14" fill="#0f1f4b"/>
+  <text x="790" y="83" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="800" fill="#ffffff">4. Wave Picking</text>
+  <text x="702" y="124" font-family="Inter,system-ui,sans-serif" font-size="11" font-weight="800" fill="#2563eb">SCOPE</text>
+  <text x="702" y="142" font-family="Inter,system-ui,sans-serif" font-size="12" fill="#334155">Timed release by cutoff/route</text>
+  <text x="702" y="174" font-family="Inter,system-ui,sans-serif" font-size="11" font-weight="800" fill="#2563eb">SORT / CONSOLIDATION</text>
+  <text x="702" y="192" font-family="Inter,system-ui,sans-serif" font-size="12" fill="#334155">Staged by carrier or dock</text>
+  <text x="702" y="224" font-family="Inter,system-ui,sans-serif" font-size="11" font-weight="800" fill="#2563eb">TRAVEL EFFICIENCY</text>
+  <text x="702" y="242" font-family="Inter,system-ui,sans-serif" font-size="12" fill="#334155">Balanced across shift waves</text>
+  <text x="702" y="274" font-family="Inter,system-ui,sans-serif" font-size="11" font-weight="800" fill="#2563eb">BEST FOR</text>
+  <text x="702" y="292" font-family="Inter,system-ui,sans-serif" font-size="12" fill="#334155">Carrier-scheduled dispatch</text>
+  <text x="702" y="309" font-family="Inter,system-ui,sans-serif" font-size="12" fill="#334155">and multi-zone consolidation</text>
+  <rect x="702" y="324" width="176" height="16" rx="4" fill="#eff6ff"/>
+  <text x="790" y="336" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="10" font-weight="700" fill="#1e3a8a">Aligns pack to truck times</text>
+</svg>

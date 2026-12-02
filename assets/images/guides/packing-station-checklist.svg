@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 340" width="920" height="340" role="img" aria-labelledby="packTitle packDesc">
+  <title id="packTitle">Packing Station Accuracy Checklist Flow</title>
+  <desc id="packDesc">Five-gate packing station verification workflow: SKU and barcode scan, physical quantity count, batch and expiry check, carton protection and weight check, and customer routing and packing list sign-off.</desc>
+  <defs>
+    <marker id="pArrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2563eb"/>
+    </marker>
+  </defs>
+
+  <rect width="920" height="340" rx="16" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.5"/>
+  <text x="28" y="36" font-family="Inter,system-ui,-apple-system,sans-serif" font-size="14" font-weight="800" fill="#0f1f4b" letter-spacing="0.06em">PACKING STATION 5-GATE ACCURACY &amp; DISPATCH CHECKLIST</text>
+
+  <!-- Gate 1 -->
+  <rect x="28" y="60" width="154" height="190" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <rect x="40" y="72" width="26" height="26" rx="6" fill="#2563eb"/>
+  <text x="53" y="90" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="13" font-weight="800" fill="#ffffff">1</text>
+  <text x="40" y="120" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="700" fill="#0f172a">SKU &amp; Barcode</text>
+  <text x="40" y="138" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="700" fill="#0f172a">Scan</text>
+  <text x="40" y="164" font-family="Inter,system-ui,sans-serif" font-size="12" fill="#475569">Scan item barcode,</text>
+  <text x="40" y="181" font-family="Inter,system-ui,sans-serif" font-size="12" fill="#475569">never trust look-alike</text>
+  <text x="40" y="198" font-family="Inter,system-ui,sans-serif" font-size="12" fill="#475569">carton printing</text>
+  <rect x="40" y="216" width="130" height="20" rx="4" fill="#eff6ff"/>
+  <text x="105" y="230" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="10" font-weight="700" fill="#1e3a8a">Stops wrong-SKU picks</text>
+
+  <line x1="182" y1="155" x2="202" y2="155" stroke="#2563eb" stroke-width="2" marker-end="url(#pArrow)"/>
+
+  <!-- Gate 2 -->
+  <rect x="206" y="60" width="154" height="190" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <rect x="218" y="72" width="26" height="26" rx="6" fill="#2563eb"/>
+  <text x="231" y="90" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="13" font-weight="800" fill="#ffffff">2</text>
+  <text x="218" y="120" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="700" fill="#0f172a">Unit &amp; UOM</text>
+  <text x="218" y="138" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="700" fill="#0f172a">Count</text>
+  <text x="218" y="164" font-family="Inter,system-ui,sans-serif" font-size="12" fill="#475569">Count pieces vs.</text>
+  <text x="218" y="181" font-family="Inter,system-ui,sans-serif" font-size="12" fill="#475569">inner packs against</text>
+  <text x="218" y="198" font-family="Inter,system-ui,sans-serif" font-size="12" fill="#475569">picking list line</text>
+  <rect x="218" y="216" width="130" height="20" rx="4" fill="#eff6ff"/>
+  <text x="283" y="230" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="10" font-weight="700" fill="#1e3a8a">Stops short/over packs</text>
+
+  <line x1="360" y1="155" x2="380" y2="155" stroke="#2563eb" stroke-width="2" marker-end="url(#pArrow)"/>
+
+  <!-- Gate 3 -->
+  <rect x="384" y="60" width="154" height="190" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <rect x="396" y="72" width="26" height="26" rx="6" fill="#2563eb"/>
+  <text x="409" y="90" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="13" font-weight="800" fill="#ffffff">3</text>
+  <text x="396" y="120" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="700" fill="#0f172a">Batch, Expiry</text>
+  <text x="396" y="138" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="700" fill="#0f172a">&amp; Condition</text>
+  <text x="396" y="164" font-family="Inter,system-ui,sans-serif" font-size="12" fill="#475569">Confirm FEFO lot,</text>
+  <text x="396" y="181" font-family="Inter,system-ui,sans-serif" font-size="12" fill="#475569">shelf-life rule and</text>
+  <text x="396" y="198" font-family="Inter,system-ui,sans-serif" font-size="12" fill="#475569">undamaged seals</text>
+  <rect x="396" y="216" width="130" height="20" rx="4" fill="#eff6ff"/>
+  <text x="461" y="230" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="10" font-weight="700" fill="#1e3a8a">Protects traceability</text>
+
+  <line x1="538" y1="155" x2="558" y2="155" stroke="#2563eb" stroke-width="2" marker-end="url(#pArrow)"/>
+
+  <!-- Gate 4 -->
+  <rect x="562" y="60" width="154" height="190" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <rect x="574" y="72" width="26" height="26" rx="6" fill="#2563eb"/>
+  <text x="587" y="90" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="13" font-weight="800" fill="#ffffff">4</text>
+  <text x="574" y="120" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="700" fill="#0f172a">Dunnage &amp;</text>
+  <text x="574" y="138" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="700" fill="#0f172a">Weight Check</text>
+  <text x="574" y="164" font-family="Inter,system-ui,sans-serif" font-size="12" fill="#475569">Add void fill, seal</text>
+  <text x="574" y="181" font-family="Inter,system-ui,sans-serif" font-size="12" fill="#475569">carton, weigh against</text>
+  <text x="574" y="198" font-family="Inter,system-ui,sans-serif" font-size="12" fill="#475569">expected tolerance</text>
+  <rect x="574" y="216" width="130" height="20" rx="4" fill="#eff6ff"/>
+  <text x="639" y="230" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="10" font-weight="700" fill="#1e3a8a">Catches missing units</text>
+
+  <line x1="716" y1="155" x2="736" y2="155" stroke="#2563eb" stroke-width="2" marker-end="url(#pArrow)"/>
+
+  <!-- Gate 5 -->
+  <rect x="740" y="60" width="152" height="190" rx="12" fill="#0f1f4b" stroke="#0f1f4b" stroke-width="1.5"/>
+  <rect x="752" y="72" width="26" height="26" rx="6" fill="#3b82f6"/>
+  <text x="765" y="90" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="13" font-weight="800" fill="#ffffff">5</text>
+  <text x="752" y="120" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="700" fill="#ffffff">Label &amp; Route</text>
+  <text x="752" y="138" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="700" fill="#ffffff">Sign-Off</text>
+  <text x="752" y="164" font-family="Inter,system-ui,sans-serif" font-size="12" fill="#cbd5e1">Match packing list,</text>
+  <text x="752" y="181" font-family="Inter,system-ui,sans-serif" font-size="12" fill="#cbd5e1">shipping label and</text>
+  <text x="752" y="198" font-family="Inter,system-ui,sans-serif" font-size="12" fill="#cbd5e1">customer address</text>
+  <rect x="752" y="216" width="128" height="20" rx="4" fill="#1e3a8a"/>
+  <text x="816" y="230" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="10" font-weight="700" fill="#93c5fd">Prevents mis-deliveries</text>
+
+  <!-- Bottom note -->
+  <rect x="28" y="270" width="864" height="48" rx="10" fill="#eff6ff" stroke="#bfdbfe"/>
+  <text x="44" y="299" font-family="Inter,system-ui,sans-serif" font-size="13" font-weight="700" fill="#1e3a8a">Exception Rule: Any scan mismatch, weight variance or damaged unit goes to a separate Re-check Hold — never tape a doubtful carton.</text>
+</svg>
