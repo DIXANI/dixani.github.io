@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 350" width="920" height="350" role="img" aria-labelledby="recTitle recDesc">
+  <title id="recTitle">Stocktake Variance Reconciliation Checklist</title>
+  <desc id="recDesc">Six mandatory verification checks before approving any physical stocktake adjustment: cut-off transactions, unit-of-measure conversions, misplaced or mixed bins, duplicate tags, staging and quarantine zones, and management sign-off.</desc>
+
+  <rect width="920" height="350" rx="16" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.5"/>
+  <text x="28" y="36" font-family="Inter,system-ui,-apple-system,sans-serif" font-size="14" font-weight="800" fill="#0f1f4b" letter-spacing="0.06em">STOCKTAKE VARIANCE RECONCILIATION CHECKLIST (BEFORE POSTING ADJUSTMENTS)</text>
+
+  <!-- Row 1 -->
+  <rect x="28" y="56" width="276" height="114" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <rect x="42" y="70" width="26" height="26" rx="6" fill="#2563eb"/>
+  <text x="55" y="88" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="13" font-weight="800" fill="#ffffff">1</text>
+  <text x="78" y="88" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="700" fill="#0f172a">Cut-Off Transactions</text>
+  <text x="42" y="114" font-family="Inter,system-ui,sans-serif" font-size="12" fill="#475569">Check unposted GRNs, open</text>
+  <text x="42" y="131" font-family="Inter,system-ui,sans-serif" font-size="12" fill="#475569">dispatch notes, customer returns</text>
+  <text x="42" y="148" font-family="Inter,system-ui,sans-serif" font-size="12" fill="#475569">and pending warehouse transfers.</text>
+
+  <rect x="322" y="56" width="276" height="114" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <rect x="336" y="70" width="26" height="26" rx="6" fill="#2563eb"/>
+  <text x="349" y="88" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="13" font-weight="800" fill="#ffffff">2</text>
+  <text x="372" y="88" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="700" fill="#0f172a">Unit of Measure (UOM)</text>
+  <text x="336" y="114" font-family="Inter,system-ui,sans-serif" font-size="12" fill="#475569">Confirm cartons vs. inner packs</text>
+  <text x="336" y="131" font-family="Inter,system-ui,sans-serif" font-size="12" fill="#475569">vs. individual pieces match the</text>
+  <text x="336" y="148" font-family="Inter,system-ui,sans-serif" font-size="12" fill="#475569">ERP base counting unit.</text>
+
+  <rect x="616" y="56" width="276" height="114" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <rect x="630" y="70" width="26" height="26" rx="6" fill="#2563eb"/>
+  <text x="643" y="88" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="13" font-weight="800" fill="#ffffff">3</text>
+  <text x="666" y="88" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="700" fill="#0f172a">Misplaced &amp; Mixed Bins</text>
+  <text x="630" y="114" font-family="Inter,system-ui,sans-serif" font-size="12" fill="#475569">Search adjacent bays and overflow</text>
+  <text x="630" y="131" font-family="Inter,system-ui,sans-serif" font-size="12" fill="#475569">racks for offsetting positive and</text>
+  <text x="630" y="148" font-family="Inter,system-ui,sans-serif" font-size="12" fill="#475569">negative SKU variances.</text>
+
+  <!-- Row 2 -->
+  <rect x="28" y="186" width="276" height="114" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <rect x="42" y="200" width="26" height="26" rx="6" fill="#2563eb"/>
+  <text x="55" y="218" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="13" font-weight="800" fill="#ffffff">4</text>
+  <text x="78" y="218" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="700" fill="#0f172a">Staging &amp; Quarantine</text>
+  <text x="42" y="244" font-family="Inter,system-ui,sans-serif" font-size="12" fill="#475569">Verify inbound dock, packed</text>
+  <text x="42" y="261" font-family="Inter,system-ui,sans-serif" font-size="12" fill="#475569">outbound lanes, damage bays and</text>
+  <text x="42" y="278" font-family="Inter,system-ui,sans-serif" font-size="12" fill="#475569">quarantine holds are accounted for.</text>
+
+  <rect x="322" y="186" width="276" height="114" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <rect x="336" y="200" width="26" height="26" rx="6" fill="#2563eb"/>
+  <text x="349" y="218" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="13" font-weight="800" fill="#ffffff">5</text>
+  <text x="372" y="218" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="700" fill="#0f172a">Duplicate Tags &amp; Sheets</text>
+  <text x="336" y="244" font-family="Inter,system-ui,sans-serif" font-size="12" fill="#475569">Confirm every issued tag or sheet</text>
+  <text x="336" y="261" font-family="Inter,system-ui,sans-serif" font-size="12" fill="#475569">number is returned and no bay</text>
+  <text x="336" y="278" font-family="Inter,system-ui,sans-serif" font-size="12" fill="#475569">was counted twice by two teams.</text>
+
+  <rect x="616" y="186" width="276" height="114" rx="12" fill="#0f1f4b" stroke="#0f1f4b" stroke-width="1.5"/>
+  <rect x="630" y="200" width="26" height="26" rx="6" fill="#3b82f6"/>
+  <text x="643" y="218" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="13" font-weight="800" fill="#ffffff">6</text>
+  <text x="666" y="218" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="700" fill="#ffffff">Authorized Sign-Off</text>
+  <text x="630" y="244" font-family="Inter,system-ui,sans-serif" font-size="12" fill="#cbd5e1">Document net variance value,</text>
+  <text x="630" y="261" font-family="Inter,system-ui,sans-serif" font-size="12" fill="#cbd5e1">attach evidence and obtain finance</text>
+  <text x="630" y="278" font-family="Inter,system-ui,sans-serif" font-size="12" fill="#cbd5e1">or ops approval before posting.</text>
+
+  <text x="28" y="330" font-family="Inter,system-ui,sans-serif" font-size="12" font-weight="700" fill="#1e3a8a">Control Rule: Never post a write-off or write-on until all 6 checks are signed off on the variance log.</text>
+</svg>

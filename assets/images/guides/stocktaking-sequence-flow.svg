@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 340" width="920" height="340" role="img" aria-labelledby="stFlowTitle stFlowDesc">
+  <title id="stFlowTitle">Full Physical Stocktaking Sequence Diagram</title>
+  <desc id="stFlowDesc">Six-stage wall-to-wall physical stocktaking sequence from transaction cut-off and warehouse preparation through blind counting, independent recounts, variance reconciliation, and executive sign-off before reopening movements.</desc>
+  <defs>
+    <marker id="stArrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2563eb"/>
+    </marker>
+  </defs>
+
+  <rect width="920" height="340" rx="16" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.5"/>
+  <text x="28" y="34" font-family="Inter,system-ui,-apple-system,sans-serif" font-size="14" font-weight="800" fill="#0f1f4b" letter-spacing="0.06em">FULL PHYSICAL STOCKTAKING SEQUENCE (6 CONTROL PHASES)</text>
+
+  <!-- Phase 1 -->
+  <rect x="28" y="56" width="268" height="106" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <rect x="42" y="68" width="24" height="24" rx="6" fill="#2563eb"/>
+  <text x="54" y="85" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="13" font-weight="800" fill="#ffffff">1</text>
+  <text x="74" y="85" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="700" fill="#0f172a">Cut-Off &amp; Freeze</text>
+  <text x="42" y="110" font-family="Inter,system-ui,sans-serif" font-size="12" fill="#475569">Post all prior GRNs &amp; dispatches,</text>
+  <text x="42" y="127" font-family="Inter,system-ui,sans-serif" font-size="12" fill="#475569">halt physical moves, record snapshot</text>
+  <text x="42" y="144" font-family="Inter,system-ui,sans-serif" font-size="12" fill="#475569">timestamp in WMS/ERP</text>
+
+  <line x1="296" y1="109" x2="322" y2="109" stroke="#2563eb" stroke-width="2" marker-end="url(#stArrow)"/>
+
+  <!-- Phase 2 -->
+  <rect x="326" y="56" width="268" height="106" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <rect x="340" y="68" width="24" height="24" rx="6" fill="#2563eb"/>
+  <text x="352" y="85" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="13" font-weight="800" fill="#ffffff">2</text>
+  <text x="372" y="85" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="700" fill="#0f172a">Prep, Labels &amp; Tags</text>
+  <text x="340" y="110" font-family="Inter,system-ui,sans-serif" font-size="12" fill="#475569">Tidy bins, mark quarantine/hold,</text>
+  <text x="340" y="127" font-family="Inter,system-ui,sans-serif" font-size="12" fill="#475569">issue numbered count sheets or tags</text>
+  <text x="340" y="144" font-family="Inter,system-ui,sans-serif" font-size="12" fill="#475569">and assign two-person teams</text>
+
+  <line x1="594" y1="109" x2="620" y2="109" stroke="#2563eb" stroke-width="2" marker-end="url(#stArrow)"/>
+
+  <!-- Phase 3 -->
+  <rect x="624" y="56" width="268" height="106" rx="12" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.5"/>
+  <rect x="638" y="68" width="24" height="24" rx="6" fill="#2563eb"/>
+  <text x="650" y="85" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="13" font-weight="800" fill="#ffffff">3</text>
+  <text x="670" y="85" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="700" fill="#0f1f4b">Blind First Count</text>
+  <text x="638" y="110" font-family="Inter,system-ui,sans-serif" font-size="12" fill="#1e3a8a">Count wall-to-wall by bin location,</text>
+  <text x="638" y="127" font-family="Inter,system-ui,sans-serif" font-size="12" fill="#1e3a8a">verify SKU + UOM, tag counted bays</text>
+  <text x="638" y="144" font-family="Inter,system-ui,sans-serif" font-size="12" fill="#1e3a8a">to prevent double-counting</text>
+
+  <!-- Connector down -->
+  <path d="M 758 162 L 758 186 L 162 186 L 162 204" fill="none" stroke="#2563eb" stroke-width="2" marker-end="url(#stArrow)"/>
+
+  <!-- Phase 4 -->
+  <rect x="28" y="210" width="268" height="106" rx="12" fill="#fffbeb" stroke="#f59e0b" stroke-width="1.5"/>
+  <rect x="42" y="222" width="24" height="24" rx="6" fill="#d97706"/>
+  <text x="54" y="239" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="13" font-weight="800" fill="#ffffff">4</text>
+  <text x="74" y="239" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="700" fill="#78350f">Independent Recount</text>
+  <text x="42" y="264" font-family="Inter,system-ui,sans-serif" font-size="12" fill="#78350f">Different counter verifies every</text>
+  <text x="42" y="281" font-family="Inter,system-ui,sans-serif" font-size="12" fill="#78350f">line exceeding tolerance without</text>
+  <text x="42" y="298" font-family="Inter,system-ui,sans-serif" font-size="12" fill="#78350f">seeing the first count or book qty</text>
+
+  <line x1="296" y1="263" x2="322" y2="263" stroke="#2563eb" stroke-width="2" marker-end="url(#stArrow)"/>
+
+  <!-- Phase 5 -->
+  <rect x="326" y="210" width="268" height="106" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <rect x="340" y="222" width="24" height="24" rx="6" fill="#2563eb"/>
+  <text x="352" y="239" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="13" font-weight="800" fill="#ffffff">5</text>
+  <text x="372" y="239" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="700" fill="#0f172a">Reconcile Variances</text>
+  <text x="340" y="264" font-family="Inter,system-ui,sans-serif" font-size="12" fill="#475569">Audit cut-off GRNs, dispatches,</text>
+  <text x="340" y="281" font-family="Inter,system-ui,sans-serif" font-size="12" fill="#475569">returns, staging &amp; misplaced bins</text>
+  <text x="340" y="298" font-family="Inter,system-ui,sans-serif" font-size="12" fill="#475569">before approving any write-off</text>
+
+  <line x1="594" y1="263" x2="620" y2="263" stroke="#2563eb" stroke-width="2" marker-end="url(#stArrow)"/>
+
+  <!-- Phase 6 -->
+  <rect x="624" y="210" width="268" height="106" rx="12" fill="#0f1f4b" stroke="#0f1f4b" stroke-width="1.5"/>
+  <rect x="638" y="222" width="24" height="24" rx="6" fill="#3b82f6"/>
+  <text x="650" y="239" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="13" font-weight="800" fill="#ffffff">6</text>
+  <text x="670" y="239" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="700" fill="#ffffff">Sign-Off &amp; Reopen</text>
+  <text x="638" y="264" font-family="Inter,system-ui,sans-serif" font-size="12" fill="#cbd5e1">Account for all count sheets/tags,</text>
+  <text x="638" y="281" font-family="Inter,system-ui,sans-serif" font-size="12" fill="#cbd5e1">obtain authorized adjustment approval,</text>
+  <text x="638" y="298" font-family="Inter,system-ui,sans-serif" font-size="12" fill="#cbd5e1">post to ERP and unfreeze operations</text>
+</svg>
