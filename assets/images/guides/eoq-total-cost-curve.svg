@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 420" width="920" height="420" role="img" aria-labelledby="eoqCurveTitle eoqCurveDesc">
+  <title id="eoqCurveTitle">EOQ Total Cost Curve Diagram</title>
+  <desc id="eoqCurveDesc">Cost curve for SKU CTN-400 (D=7,200, S=$75, H=$3.00) showing annual ordering cost falling and annual holding cost rising as order quantity increases, intersecting at EOQ = 600 cartons where total relevant cost is minimized at $1,800 per year.</desc>
+
+  <rect width="920" height="420" rx="16" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.5"/>
+  <text x="28" y="34" font-family="Inter,system-ui,-apple-system,sans-serif" font-size="14" font-weight="800" fill="#0f1f4b" letter-spacing="0.06em">EOQ COST TRADE-OFF CURVE (D = 7,200 · S = $75 · H = $3.00)</text>
+
+  <!-- Plot area: x from 90 to 640 (Q: 0 to 1200), y from 340 down to 70 (Cost: $0 to $3,600) -->
+  <rect x="90" y="64" width="550" height="276" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+
+  <!-- Horizontal grid lines: $900, $1800, $2700, $3600 -->
+  <line x1="90" y1="271" x2="640" y2="271" stroke="#e2e8f0" stroke-dasharray="4 4"/>
+  <line x1="90" y1="202" x2="640" y2="202" stroke="#e2e8f0" stroke-dasharray="4 4"/>
+  <line x1="90" y1="133" x2="640" y2="133" stroke="#e2e8f0" stroke-dasharray="4 4"/>
+
+  <!-- Y-axis labels -->
+  <text x="80" y="344" text-anchor="end" font-family="Inter,system-ui,sans-serif" font-size="11" fill="#64748b">$0</text>
+  <text x="80" y="275" text-anchor="end" font-family="Inter,system-ui,sans-serif" font-size="11" fill="#64748b">$900</text>
+  <text x="80" y="206" text-anchor="end" font-family="Inter,system-ui,sans-serif" font-size="11" fill="#64748b">$1,800</text>
+  <text x="80" y="137" text-anchor="end" font-family="Inter,system-ui,sans-serif" font-size="11" fill="#64748b">$2,700</text>
+  <text x="80" y="72" text-anchor="end" font-family="Inter,system-ui,sans-serif" font-size="11" fill="#64748b">$3,600</text>
+
+  <!-- X-axis labels: Q = 300 (x=227.5), 600 (x=365), 900 (x=502.5), 1200 (x=640) -->
+  <text x="90" y="360" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="11" fill="#64748b">0</text>
+  <text x="228" y="360" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="11" fill="#64748b">300</text>
+  <text x="365" y="360" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="12" font-weight="800" fill="#0f1f4b">600 (EOQ)</text>
+  <text x="503" y="360" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="11" fill="#64748b">900</text>
+  <text x="640" y="360" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="11" fill="#64748b">1,200</text>
+  <text x="365" y="384" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="12" font-weight="700" fill="#334155">Order Quantity (Q, cartons per order)</text>
+
+  <!-- EOQ vertical guide line at x=365 -->
+  <line x1="365" y1="202" x2="365" y2="340" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="5 4"/>
+
+  <!-- Holding Cost line: H*Q/2 -> (90,340) to (640,202) at Q=1200 ($1800) -->
+  <line x1="90" y1="340" x2="640" y2="202" stroke="#16a34a" stroke-width="2.5"/>
+
+  <!-- Ordering Cost curve: (7200/Q)*75 -> Q=200($2700,x=182,y=133), Q=300($1800,x=228,y=202), Q=450($1200,x=296,y=248), Q=600($900,x=365,y=271), Q=900($600,x=503,y=294), Q=1200($450,x=640,y=305) -->
+  <path d="M 168 95 Q 205 182 228 202 Q 290 246 365 271 Q 480 293 640 305" fill="none" stroke="#d97706" stroke-width="2.5"/>
+
+  <!-- Total Cost curve: Q=200($3000,x=182,y=110), Q=300($2250,x=228,y=167), Q=450($1875,x=296,y=196), Q=600($1800,x=365,y=202), Q=900($1950,x=503,y=190), Q=1200($2250,x=640,y=167) -->
+  <path d="M 168 84 Q 204 148 228 167 Q 290 199 365 202 Q 485 193 640 167" fill="none" stroke="#2563eb" stroke-width="3"/>
+
+  <!-- Key points at EOQ = 600 -->
+  <circle cx="365" cy="271" r="5" fill="#0f1f4b" stroke="#ffffff" stroke-width="2"/>
+  <circle cx="365" cy="202" r="6" fill="#2563eb" stroke="#ffffff" stroke-width="2"/>
+
+  <!-- Callout badges -->
+  <rect x="378" y="252" width="160" height="26" rx="6" fill="#eff6ff" stroke="#bfdbfe"/>
+  <text x="458" y="269" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="11" font-weight="700" fill="#1e3a8a">Ordering = Holding ($900)</text>
+
+  <rect x="300" y="160" width="130" height="26" rx="6" fill="#0f1f4b"/>
+  <text x="365" y="177" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="11" font-weight="700" fill="#ffffff">Min Total = $1,800</text>
+
+  <!-- Legend panel on right -->
+  <rect x="664" y="64" width="228" height="276" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+  <text x="682" y="92" font-family="Inter,system-ui,sans-serif" font-size="12" font-weight="800" fill="#0f1f4b">CURVE LEGEND</text>
+
+  <line x1="682" y1="120" x2="710" y2="120" stroke="#2563eb" stroke-width="3"/>
+  <text x="720" y="124" font-family="Inter,system-ui,sans-serif" font-size="12" font-weight="700" fill="#0f172a">Total Relevant Cost</text>
+  <text x="720" y="141" font-family="Inter,system-ui,sans-serif" font-size="11" fill="#64748b">Flat near EOQ, steep when</text>
+  <text x="720" y="155" font-family="Inter,system-ui,sans-serif" font-size="11" fill="#64748b">orders are far too small</text>
+
+  <line x1="682" y1="186" x2="710" y2="186" stroke="#d97706" stroke-width="2.5"/>
+  <text x="720" y="190" font-family="Inter,system-ui,sans-serif" font-size="12" font-weight="700" fill="#0f172a">Annual Ordering Cost</text>
+  <text x="720" y="207" font-family="Inter,system-ui,sans-serif" font-size="11" fill="#64748b">(D ÷ Q) × S — falls as Q rises</text>
+
+  <line x1="682" y1="240" x2="710" y2="240" stroke="#16a34a" stroke-width="2.5"/>
+  <text x="720" y="244" font-family="Inter,system-ui,sans-serif" font-size="12" font-weight="700" fill="#0f172a">Annual Holding Cost</text>
+  <text x="720" y="261" font-family="Inter,system-ui,sans-serif" font-size="11" fill="#64748b">(Q ÷ 2) × H — rises linearly</text>
+
+  <rect x="682" y="282" width="192" height="42" rx="8" fill="#eff6ff" stroke="#bfdbfe"/>
+  <text x="694" y="300" font-family="Inter,system-ui,sans-serif" font-size="11" font-weight="700" fill="#1e3a8a">Optimum: Q* = 600 cartons</text>
+  <text x="694" y="315" font-family="Inter,system-ui,sans-serif" font-size="11" fill="#1e3a8a">12 orders/yr · every 30.4 days</text>
+</svg>

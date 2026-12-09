@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 330" width="920" height="330" role="img" aria-labelledby="eoqTblTitle eoqTblDesc">
+  <title id="eoqTblTitle">EOQ Worked Example and Sensitivity Summary</title>
+  <desc id="eoqTblDesc">Comparison table for SKU CTN-400 showing annual ordering, holding, and total relevant costs at 300, 600 (EOQ), and 1,200 cartons, plus the sensitivity case where higher holding cost ($6.75) lowers EOQ to 400 cartons.</desc>
+
+  <rect width="920" height="330" rx="16" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.5"/>
+  <text x="28" y="36" font-family="Inter,system-ui,-apple-system,sans-serif" font-size="14" font-weight="800" fill="#0f1f4b" letter-spacing="0.06em">WORKED EXAMPLE SUMMARY: ORDER SIZE COMPARISON &amp; SENSITIVITY (SKU CTN-400)</text>
+
+  <!-- Table header -->
+  <rect x="28" y="54" width="864" height="38" rx="8" fill="#0f1f4b"/>
+  <text x="44" y="78" font-family="Inter,system-ui,sans-serif" font-size="12" font-weight="800" fill="#ffffff">SCENARIO (D = 7,200 · S = $75)</text>
+  <text x="318" y="78" font-family="Inter,system-ui,sans-serif" font-size="12" font-weight="800" fill="#ffffff">ORDER QTY (Q)</text>
+  <text x="448" y="78" font-family="Inter,system-ui,sans-serif" font-size="12" font-weight="800" fill="#ffffff">ORDERS / YR</text>
+  <text x="568" y="78" font-family="Inter,system-ui,sans-serif" font-size="12" font-weight="800" fill="#ffffff">ORDER COST</text>
+  <text x="682" y="78" font-family="Inter,system-ui,sans-serif" font-size="12" font-weight="800" fill="#ffffff">HOLDING COST</text>
+  <text x="802" y="78" font-family="Inter,system-ui,sans-serif" font-size="12" font-weight="800" fill="#93c5fd">TOTAL COST</text>
+
+  <!-- Row 1: Too small -->
+  <rect x="28" y="98" width="864" height="46" fill="#ffffff" stroke="#e2e8f0"/>
+  <text x="44" y="126" font-family="Inter,system-ui,sans-serif" font-size="13" fill="#334155">Too small (H = $3.00)</text>
+  <text x="318" y="126" font-family="Inter,system-ui,sans-serif" font-size="13" fill="#0f172a">300 cartons</text>
+  <text x="448" y="126" font-family="Inter,system-ui,sans-serif" font-size="13" fill="#0f172a">24 / yr</text>
+  <text x="568" y="126" font-family="Inter,system-ui,sans-serif" font-size="13" fill="#b45309">$1,800</text>
+  <text x="682" y="126" font-family="Inter,system-ui,sans-serif" font-size="13" fill="#0f172a">$450</text>
+  <text x="802" y="126" font-family="Inter,system-ui,sans-serif" font-size="13" font-weight="700" fill="#0f172a">$2,250</text>
+
+  <!-- Row 2: EOQ -->
+  <rect x="28" y="144" width="864" height="48" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.5"/>
+  <text x="44" y="173" font-family="Inter,system-ui,sans-serif" font-size="13" font-weight="800" fill="#1e3a8a">EOQ Optimum (H = $3.00)</text>
+  <text x="318" y="173" font-family="Inter,system-ui,sans-serif" font-size="13" font-weight="800" fill="#1e3a8a">600 cartons</text>
+  <text x="448" y="173" font-family="Inter,system-ui,sans-serif" font-size="13" font-weight="700" fill="#1e3a8a">12 / yr</text>
+  <text x="568" y="173" font-family="Inter,system-ui,sans-serif" font-size="13" font-weight="700" fill="#1e3a8a">$900</text>
+  <text x="682" y="173" font-family="Inter,system-ui,sans-serif" font-size="13" font-weight="700" fill="#1e3a8a">$900</text>
+  <text x="802" y="173" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="800" fill="#2563eb">$1,800</text>
+
+  <!-- Row 3: Too large -->
+  <rect x="28" y="192" width="864" height="46" fill="#ffffff" stroke="#e2e8f0"/>
+  <text x="44" y="220" font-family="Inter,system-ui,sans-serif" font-size="13" fill="#334155">Too large (H = $3.00)</text>
+  <text x="318" y="220" font-family="Inter,system-ui,sans-serif" font-size="13" fill="#0f172a">1,200 cartons</text>
+  <text x="448" y="220" font-family="Inter,system-ui,sans-serif" font-size="13" fill="#0f172a">6 / yr</text>
+  <text x="568" y="220" font-family="Inter,system-ui,sans-serif" font-size="13" fill="#0f172a">$450</text>
+  <text x="682" y="220" font-family="Inter,system-ui,sans-serif" font-size="13" fill="#b45309">$1,800</text>
+  <text x="802" y="220" font-family="Inter,system-ui,sans-serif" font-size="13" font-weight="700" fill="#0f172a">$2,250</text>
+
+  <!-- Row 4: Sensitivity -->
+  <rect x="28" y="246" width="864" height="54" rx="8" fill="#fffbeb" stroke="#f59e0b" stroke-width="1.2"/>
+  <text x="44" y="278" font-family="Inter,system-ui,sans-serif" font-size="13" font-weight="700" fill="#78350f">Sensitivity: Holding rises (H = $6.75)</text>
+  <text x="318" y="278" font-family="Inter,system-ui,sans-serif" font-size="13" font-weight="800" fill="#78350f">400 cartons</text>
+  <text x="448" y="278" font-family="Inter,system-ui,sans-serif" font-size="13" fill="#78350f">18 / yr</text>
+  <text x="568" y="278" font-family="Inter,system-ui,sans-serif" font-size="13" fill="#78350f">$1,350</text>
+  <text x="682" y="278" font-family="Inter,system-ui,sans-serif" font-size="13" fill="#78350f">$1,350</text>
+  <text x="802" y="278" font-family="Inter,system-ui,sans-serif" font-size="13" font-weight="800" fill="#78350f">$2,700</text>
+</svg>

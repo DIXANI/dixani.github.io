@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<link rel="icon" type="image/png" href="/assets/images/dixani-icon.png"/>
+<link rel="apple-touch-icon" href="/assets/images/dixani-icon.png"/>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-LQEH9L9TZ4"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}/* Cookie Consent & Google Consent Mode v2 */
+(function(){var c=null;try{c=localStorage.getItem('dixani_cookie_consent')}catch(e){}var a=c==='accepted'||(c&&c.indexOf('"analytics":true')>-1)?'granted':'denied',d=c==='accepted'||(c&&c.indexOf('"ads":true')>-1)?'granted':'denied';gtag('consent','default',{ad_storage:d,ad_user_data:d,ad_personalization:d,analytics_storage:a,wait_for_update:500});window.googlefc=window.googlefc||{};window.googlefc.callbackQueue=window.googlefc.callbackQueue||[];})();
+gtag('js',new Date());gtag('config','G-LQEH9L9TZ4');</script>
+<meta charset="utf-8"/>
+<meta content="width=device-width,initial-scale=1" name="viewport"/>
+<title>EOQ Explained with a Worked Example | DIXANI</title>
+<meta content="Learn how Economic Order Quantity (EOQ) balances ordering and holding costs, see the total-cost curve, and follow a step-by-step worked example with sensitivity." name="description"/>
+<meta content="index, follow" name="robots"/>
+<meta name="author" content="Dinesh Madushanka"/>
+<meta content="#2563eb" name="theme-color"/>
+<link href="https://dixani.com/guides/eoq-explained/" rel="canonical"/>
+<meta property="og:type" content="article"/>
+<meta property="og:site_name" content="DIXANI"/>
+<meta property="og:title" content="EOQ Explained with a Worked Example | DIXANI"/>
+<meta property="og:description" content="Learn how Economic Order Quantity (EOQ) balances ordering and holding costs, see the total-cost curve, and follow a step-by-step worked example with sensitivity."/>
+<meta property="og:url" content="https://dixani.com/guides/eoq-explained/"/>
+<meta property="og:image" content="https://dixani.com/assets/images/dixani-social-preview.png"/>
+<meta property="og:locale" content="en_US"/>
+<meta property="article:published_time" content="2026-12-09"/>
+<meta property="article:modified_time" content="2026-12-09"/>
+<meta name="twitter:card" content="summary_large_image"/>
+<meta name="twitter:title" content="EOQ Explained with a Worked Example | DIXANI"/>
+<meta name="twitter:description" content="Learn how Economic Order Quantity (EOQ) balances ordering and holding costs, see the total-cost curve, and follow a step-by-step worked example with sensitivity."/>
+<meta name="twitter:image" content="https://dixani.com/assets/images/dixani-social-preview.png"/>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","image":{"@type":"ImageObject","url":"https://dixani.com/assets/images/dixani-social-preview.png","width":1731,"height":909},"headline":"EOQ Explained with a Worked Example","description":"Learn how Economic Order Quantity (EOQ) balances ordering and holding costs, see the total-cost curve, and follow a step-by-step worked example with sensitivity.","datePublished":"2026-12-09","dateModified":"2026-12-09","author":{"@type":"Person","name":"Dinesh Madushanka","url":"https://dixani.com/author/dinesh-madushanka/"},"publisher":{"@type":"Organization","name":"DIXANI","url":"https://dixani.com/","logo":{"@type":"ImageObject","url":"https://dixani.com/assets/images/dixani-icon.png","width":512,"height":512}},"mainEntityOfPage":"https://dixani.com/guides/eoq-explained/"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://dixani.com/"},{"@type":"ListItem","position":2,"name":"Guides","item":"https://dixani.com/guides/"},{"@type":"ListItem","position":3,"name":"EOQ Explained","item":"https://dixani.com/guides/eoq-explained/"}]}]}</script>
+<link href="/assets/css/templates.css" rel="stylesheet"/>
+<link href="/assets/css/guides.css" rel="stylesheet"/>
+<link href="/assets/css/site-consistency.css?v=5629ce5597" rel="stylesheet"/>
+<!-- Google AdSense -->
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8025420721885884" crossorigin="anonymous"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+<header class="site-header"><div class="container header-inner"><a class="logo" href="/">DIXANI</a><button aria-controls="mainNav" aria-expanded="false" aria-label="Open navigation" class="menu-button" id="menuButton" type="button">☰</button><nav aria-label="Main navigation" class="main-nav" id="mainNav"><a href="/#tools">Tools</a><a href="/templates/">Templates</a><a class="active" href="/guides/">Guides</a><a href="/categories/inventory/">Inventory</a><a href="/categories/logistics/">Logistics</a><a href="/categories/business/">Operations</a><a href="/about/">About</a>
+<a href="/author/dinesh-madushanka/">Author</a>
+<a href="https://www.linkedin.com/in/dinesh-madushanka-558597169/" rel="noopener noreferrer" target="_blank">LinkedIn</a><a href="/templates/purchasing/">Purchasing</a></nav></div></header>
+<main id="main">
+<section class="guide-hero">
+<div class="container">
+<span class="guide-badge">INVENTORY REPLENISHMENT GUIDE</span>
+<h1>EOQ Explained: <span>Formula, Cost Curve and Worked Example</span></h1>
+<p>Understand what Economic Order Quantity (EOQ) actually calculates, how ordering and holding costs trade off on the total-cost curve, and when real warehouse constraints require adjusting the result.</p>
+<div class="guide-meta">
+<span><strong>Published:</strong> December 9, 2026</span>
+<span><strong>Last updated:</strong> December 9, 2026</span>
+<span><strong>Reading time:</strong> 10 minutes</span>
+<span><strong>By:</strong> <a href="/author/dinesh-madushanka/">Dinesh Madushanka</a></span>
+</div>
+</div>
+</section>
+
+<div class="container article-shell">
+<article class="article-body">
+
+<h2 id="problem">The real-world problem EOQ solves</h2>
+<p>Every purchasing and inventory team faces the same recurring trade-off when replenishing a SKU: order too little each time and you spend all year raising purchase orders, booking dock slots and inspecting small deliveries; order too much each time and pallets sit in your racks tying up working capital, consuming storage space and risking damage or expiry.</p>
+<p>Without a cost-based anchor, order quantities usually drift toward habit — "we always buy a full pallet" or "just order two weeks of cover" — even when demand, supplier fees or storage costs change. Economic Order Quantity (EOQ) gives you a clean mathematical starting point for <em>how much</em> to order on each replenishment cycle so total annual ordering and cycle-stock holding costs sit at their minimum.</p>
+<p>To keep that starting point grounded in reality, your demand and stock-on-hand inputs must be trustworthy first — which depends on clean <a href="/guides/goods-receiving-process/">goods receiving</a>, disciplined <a href="/guides/picking-and-packing-process/">picking and packing</a>, regular <a href="/guides/warehouse-cycle-count-checklist/">cycle counting</a> and verified <a href="/guides/stocktaking-sop/">stocktaking balances</a>.</p>
+
+<h2 id="what-eoq-is">What EOQ is — and what it is not</h2>
+<p><strong>EOQ is</strong> a batch-size model that finds the single replenishment quantity <em>Q*</em> where the annual cost of placing orders equals the annual cost of holding average cycle stock. It answers one specific question: <em>given steady annual demand, what order size minimizes combined ordering and carrying cost?</em></p>
+<p><strong>EOQ is not</strong> a timing trigger (it does not tell you <em>when</em> to place the order), it is not a buffer against demand spikes or late suppliers, and it is not a rigid instruction to ignore shelf life, pallet capacity or open purchase orders. Think of EOQ as an economic baseline that you test against physical warehouse reality before raising a PO.</p>
+
+<div class="formula-box">
+<strong>ECONOMIC ORDER QUANTITY (EOQ) FORMULA</strong>
+<p>EOQ = √( (2 × Annual Demand × Ordering Cost) ÷ Annual Holding Cost per Unit )</p>
+</div>
+
+<p>In standard notation, <strong>D</strong> is annual demand in units, <strong>S</strong> is the fixed cost per order placed, and <strong>H</strong> is the annual cost to hold one unit in inventory for a full year. You can test any combination of inputs directly in the <a href="/inventory/eoq-calculator/">DIXANI EOQ Calculator</a>.</p>
+
+<div class="checklist">
+
+<div class="check-item">
+<h3>D — Annual demand (units per year)</h3>
+<p>The total units consumed or sold over 12 months. Use verified historical usage or a realistic rolling forecast in the exact same unit of measure (pieces, cartons or rolls) as your holding cost.</p>
+</div>
+
+<div class="check-item">
+<h3>S — Ordering cost per order</h3>
+<p>The incremental administrative and handling cost incurred each time you place and receive an order: raising the PO, supplier follow-up, receiving dock booking, GRN inspection and three-way invoice matching. Do not include the unit purchase price itself unless it changes with order size.</p>
+</div>
+
+<div class="check-item">
+<h3>H — Holding cost per unit per year</h3>
+<p>The annual cost to store, insure, finance and absorb shrinkage or obsolescence on one unit of inventory. It is often expressed either directly in currency per unit/year or as a percentage carrying rate multiplied by unit cost (for example, 25% of a USD 12.00 unit = USD 3.00/year).</p>
+</div>
+
+</div>
+
+<h2 id="cost-curve">How the total-cost curve works</h2>
+<p>EOQ works because two opposing costs move in opposite directions as order quantity <em>Q</em> increases:</p>
+<ul>
+<li><strong>Annual ordering cost falls as order size rises:</strong> Because you place <em>D ÷ Q</em> orders per year, larger orders mean fewer purchase orders, fewer receiving inspections and lower annual ordering cost: <code>(D ÷ Q) × S</code>.</li>
+<li><strong>Annual holding cost rises linearly as order size rises:</strong> Under steady demand, average cycle stock is <em>Q ÷ 2</em>, so doubling order size doubles average inventory sitting in the rack: <code>(Q ÷ 2) × H</code>.</li>
+<li><strong>Total relevant cost forms a shallow U-curve:</strong> Adding ordering cost and holding cost produces a bowl-shaped curve. At the exact bottom of that bowl — the EOQ — the falling ordering-cost curve and the rising holding-cost line cross at the exact same annual dollar value.</li>
+</ul>
+
+<figure style="margin:28px 0;">
+<img src="/assets/images/guides/eoq-total-cost-curve.svg" alt="EOQ total cost curve diagram showing annual ordering cost falling and annual holding cost rising to intersect at 600 cartons where total relevant cost is minimized at $1,800 per year" width="920" height="420" style="width:100%;height:auto;border-radius:14px;display:block;"/>
+<figcaption style="margin-top:10px;color:#64748b;font-size:14px;">Figure 1: Trade-off between annual ordering cost and annual holding cost for SKU CTN-400, reaching minimum total relevant cost at EOQ = 600 cartons.</figcaption>
+</figure>
+
+<p>Notice one practical feature of the total-cost curve: it is relatively flat near the bottom. Ordering 10% above or below the exact EOQ rarely changes total annual cost by more than 1%, which is why rounding EOQ to a clean pallet layer, carton pack or warehouse shelf limit is usually smart operations rather than a costly mistake.</p>
+
+<h2 id="assumptions">The four assumptions EOQ relies on</h2>
+<p>Before trusting an EOQ number, check the four simplifying assumptions built into the classic formula:</p>
+<ol>
+<li><strong>Steady, known demand:</strong> Usage occurs at a roughly constant rate across the year, rather than in sharp seasonal spikes or project bursts.</li>
+<li><strong>Fixed, predictable lead time:</strong> Replenishment arrives on schedule so each new batch lands just as cycle stock reaches zero.</li>
+<li><strong>No stockouts allowed:</strong> The model assumes 100% availability without backorders or emergency air-freight surcharges.</li>
+<li><strong>No quantity discounts:</strong> Unit purchase price stays constant regardless of order size. When a supplier offers a meaningful price break at a higher tier, you must compare total annual purchase price plus ordering and holding cost rather than relying on basic EOQ alone.</li>
+</ol>
+
+<h2 id="worked-example">Worked EOQ example: corrugated cartons (SKU CTN-400)</h2>
+<p>Suppose a fulfillment warehouse consumes <strong>7,200 corrugated shipping cartons per year</strong> (<code>CTN-400</code>, averaging 600 cartons per month). Each purchase order costs <strong>USD 75</strong> to process, receive and match (<code>S = 75</code>), and each carton costs USD 12.00 with a 25% annual carrying rate, giving an annual holding cost of <strong>USD 3.00 per carton per year</strong> (<code>H = 3.00</code>).</p>
+
+<div class="example-box">
+<h3>Step-by-Step Calculation for SKU CTN-400</h3>
+<p><strong>Step 1 — Compute EOQ:</strong><br/>
+EOQ = √( (2 × 7,200 × 75) ÷ 3.00 ) = √( 1,080,000 ÷ 3.00 ) = √360,000 = <strong>600 cartons per order</strong></p>
+<p><strong>Step 2 — Calculate order frequency &amp; average cycle stock:</strong><br/>
+Orders per year = 7,200 ÷ 600 = <strong>12 orders/year</strong> (one order every 365 ÷ 12 = <strong>30.4 days</strong>)<br/>
+Average cycle inventory = 600 ÷ 2 = <strong>300 cartons</strong></p>
+<p><strong>Step 3 — Verify total annual relevant cost:</strong><br/>
+Annual ordering cost = 12 × USD 75 = <strong>USD 900</strong><br/>
+Annual holding cost = 300 × USD 3.00 = <strong>USD 900</strong><br/>
+Total relevant cost = USD 900 + USD 900 = <strong>USD 1,800 per year</strong></p>
+</div>
+
+<p>Notice that at <code>Q = 600</code>, annual ordering cost (USD 900) equals annual holding cost (USD 900) exactly. If the buyer instead ordered half as much (300 cartons, 24 times a year), total relevant cost would climb to <strong>USD 2,250/year</strong> (USD 1,800 ordering + USD 450 holding). If they ordered twice as much (1,200 cartons, 6 times a year), total relevant cost would also climb to <strong>USD 2,250/year</strong> (USD 450 ordering + USD 1,800 holding).</p>
+
+<h3>Sensitivity check: what happens when holding cost rises?</h3>
+<p>Now suppose warehouse rack space tightens and the annual holding cost for <code>CTN-400</code> increases from <strong>USD 3.00</strong> to <strong>USD 6.75 per carton per year</strong> while demand (7,200) and ordering cost (USD 75) stay unchanged:</p>
+<p><code>EOQ_new = √( (2 × 7,200 × 75) ÷ 6.75 ) = √( 1,080,000 ÷ 6.75 ) = √160,000 = 400 cartons</code></p>
+<p>When storage becomes more expensive, EOQ drops by one-third — from <strong>600 cartons to 400 cartons</strong> — increasing order frequency from 12 to <strong>18 orders per year</strong> (every 20.3 days) and raising minimum total relevant cost to <strong>USD 2,700/year</strong> (USD 1,350 ordering + USD 1,350 holding). Because EOQ sits inside a square root, doubling a cost input does not halve or double the order size — it shifts EOQ by roughly √2 (about 41%).</p>
+
+<figure style="margin:28px 0;">
+<img src="/assets/images/guides/eoq-worked-example-summary.svg" alt="Summary table comparing 300, 600 (EOQ), and 1,200 carton order sizes alongside the sensitivity scenario where higher holding cost ($6.75) reduces EOQ to 400 cartons" width="920" height="330" style="width:100%;height:auto;border-radius:14px;display:block;"/>
+<figcaption style="margin-top:10px;color:#64748b;font-size:14px;">Figure 2: Worked-example summary for SKU CTN-400 showing why EOQ = 600 minimizes total cost at $1,800/year and how rising holding cost shifts EOQ to 400.</figcaption>
+</figure>
+
+<div class="example-box">
+<h3>In practice: real-world EOQ adjustments</h3>
+<p>The most common issue I have seen is treating EOQ as a fixed order quantity without considering the warehouse conditions. EOQ should be a guideline, not a fixed rule. Storage, product expiry and actual consumption must also be checked. My intention is to adjust the quantity to avoid overstocking, unnecessary holding cost and stock expiry.</p>
+<p>The check I never skip is checking current stock and outstanding purchase orders against actual demand, to avoid duplicate ordering, overstocking and excess holding cost.</p>
+<p>One time the EOQ calculation was 500 units, but considering the existing stock, limited storage and the production consumption rate, I had to reduce the order quantity to 300 to avoid unnecessary inventory and holding cost.</p>
+</div>
+
+<h2 id="mistakes">Common EOQ mistakes</h2>
+<p>The formula itself is straightforward; most errors happen in how teams prepare the inputs or apply the output on the warehouse floor:</p>
+<ul>
+<li><strong>Ordering the raw EOQ when storage, expiry, MOQ or cash flow says otherwise:</strong> If EOQ is 600 cartons but your rack only holds 400, or the SKU expires in 60 days while 600 cartons cover 90 days of sales, cap the order to fit physical shelf life, space and working capital. Conversely, if a supplier enforces a higher minimum order quantity (MOQ), check whether the true cost of holding the excess justifies keeping that supplier.</li>
+<li><strong>Ignoring existing stock and open purchase orders:</strong> Raising a full EOQ order without subtracting current on-hand inventory and in-transit POs leads straight to duplicate stock and congested aisles.</li>
+<li><strong>Using mismatched units of measure:</strong> Entering annual demand in individual pieces while entering holding cost per carton (or vice versa) distorts the square root dramatically.</li>
+<li><strong>Treating fixed overhead as variable ordering cost:</strong> Including salaried buyer wages that do not change with order count inflates <em>S</em> and pushes EOQ artificially high.</li>
+<li><strong>Setting EOQ once and never updating it:</strong> When customer demand shifts, freight rates jump or warehouse space tightens, last year's EOQ quietly becomes suboptimal.</li>
+<li><strong>Applying EOQ to lumpy or one-off project items:</strong> Slow-moving spares or irregular project materials violate steady-demand assumptions and should be ordered to job requirement rather than an annual EOQ formula.</li>
+</ul>
+
+<div class="action-box">
+<h2>Calculate and verify your own EOQ</h2>
+<p>Test your SKU's demand, ordering cost and carrying rate in the DIXANI EOQ Calculator, then keep your underlying stock balances accurate across receiving, picking and counting.</p>
+<div class="action-links">
+<a class="primary-link" href="/inventory/eoq-calculator/">Open EOQ Calculator</a>
+<a class="secondary-link" href="/guides/stocktaking-sop/">Read Stocktaking SOP</a>
+<a class="secondary-link" href="/guides/warehouse-cycle-count-checklist/">Read Cycle Count Checklist</a>
+<a class="secondary-link" href="/guides/goods-receiving-process/">Read Goods Receiving SOP</a>
+<a class="secondary-link" href="/guides/picking-and-packing-process/">Read Picking &amp; Packing Guide</a>
+</div>
+</div>
+
+<section class="guide-author" aria-label="About the author">
+<img src="/assets/images/dinesh-madushanka.jpg" alt="Dinesh Madushanka, founder of DIXANI" width="768" height="1024" style="width:72px;height:72px;object-fit:cover;object-position:top;border-radius:50%;border:2px solid #bfdbfe;"/>
+<div class="guide-author-content">
+<span>About the author</span>
+<h2><a href="/author/dinesh-madushanka/" style="text-decoration:none;color:inherit;">Dinesh Madushanka</a></h2>
+<p>Dinesh Madushanka — Warehouse &amp; Inventory Operations Supervisor with 22+ years of 3PL experience across Qatar, India and Sri Lanka. <a href="/author/dinesh-madushanka/">More about Dinesh →</a> · <a href="https://www.linkedin.com/in/dinesh-madushanka-558597169/" rel="noopener noreferrer" target="_blank">LinkedIn</a></p>
+</div>
+</section>
+
+<h2 id="faq">Frequently asked questions</h2>
+<div class="faq-list">
+<details>
+<summary>What is the difference between EOQ and a supplier's MOQ?</summary>
+<p>EOQ (Economic Order Quantity) is your internal cost-minimizing batch size based on demand, ordering cost and holding cost. MOQ (Minimum Order Quantity) is the smallest quantity a supplier will sell per order. If MOQ is higher than EOQ, you must buy at least the MOQ or negotiate; if EOQ is higher than MOQ, EOQ usually governs.</p>
+</details>
+<details>
+<summary>Can I round the EOQ number to full cartons or pallets?</summary>
+<p>Yes. Because the total relevant cost curve is flat around the minimum, rounding EOQ to the nearest full case, pallet layer or container increment typically adds less than 1% to annual cost while making receiving and put-away far cleaner.</p>
+</details>
+<details>
+<summary>What should be included in annual holding cost?</summary>
+<p>Include the cost of capital tied up in stock, warehouse storage space, insurance, inventory taxes where applicable, and expected shrinkage, damage or obsolescence. Many distribution businesses estimate total annual holding cost at 15% to 30% of unit cost.</p>
+</details>
+<details>
+<summary>Does EOQ work for perishable or expiry-dated inventory?</summary>
+<p>Only as an upper-bound check. If the EOQ quantity exceeds what you can sell or consume safely before the shelf-life limit, reduce the order quantity to match actual consumption within the safe shelf-life window.</p>
+</details>
+<details>
+<summary>How often should we recalculate EOQ?</summary>
+<p>Recalculate EOQ whenever annual demand shifts by more than 15–20%, when supplier ordering fees or freight structures change, or during annual inventory planning reviews.</p>
+</details>
+<details>
+<summary>Why do annual ordering cost and annual holding cost match at EOQ?</summary>
+<p>Mathematically, the minimum of <code>(D ÷ Q) × S + (Q ÷ 2) × H</code> occurs where the derivative with respect to <em>Q</em> equals zero — which is the exact point where the two cost terms are equal.</p>
+</details>
+</div>
+
+<h2 id="references">References &amp; further reading</h2>
+<ul>
+<li><a href="https://www.ascm.org/topics/economic-order-quantity/" rel="noopener noreferrer" target="_blank">Association for Supply Chain Management (ASCM) — Economic order quantity (EOQ)</a></li>
+<li><a href="https://www.ascm.org/topics/inventory-management/" rel="noopener noreferrer" target="_blank">Association for Supply Chain Management (ASCM) — Inventory management</a></li>
+<li><a href="https://www.ascm.org/topics/supply-chain-management/" rel="noopener noreferrer" target="_blank">Association for Supply Chain Management (ASCM) — Supply chain management</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Economic_order_quantity" rel="noopener noreferrer" target="_blank">Wikipedia — Economic order quantity (mathematical derivation and assumptions)</a></li>
+</ul>
+
+</article>
+
+<aside class="article-aside">
+<nav class="toc" aria-label="Guide contents">
+<strong>In this guide</strong>
+<a href="#problem">The problem EOQ solves</a>
+<a href="#what-eoq-is">What EOQ is &amp; formula</a>
+<a href="#cost-curve">Total-cost curve</a>
+<a href="#assumptions">Four EOQ assumptions</a>
+<a href="#worked-example">Worked example &amp; sensitivity</a>
+<a href="#mistakes">Common EOQ mistakes</a>
+<a href="#faq">Questions and answers</a>
+<a href="#references">References</a>
+</nav>
+<div class="aside-note">
+<strong>Practical principle</strong><br/>
+Use EOQ as your cost baseline, then check current stock, open POs, rack capacity and expiry before placing the order.
+</div>
+</aside>
+</div>
+</main>
+<footer class="footer"><div class="container"><div class="footer-grid"><div><div class="footer-brand">DIXANI</div><p>Practical tools for inventory and operations.</p>
+<p>DIXANI is supported by advertising via <a href="/privacy/">Google AdSense</a>.</p></div><div><h3>Resources</h3><a href="/#tools">Online Tools</a><a href="/templates/">Templates</a><a href="/guides/">Guides</a><a href="/categories/inventory/">Inventory Tools</a><a href="/categories/logistics/">Logistics Tools</a><a href="/categories/business/">Business Tools</a><a href="/categories/finance/">Finance Tools</a><a href="/categories/converters/">Converter Tools</a></div><div><h3>Company</h3><a href="/about/">About</a><a href="/contact/">Contact</a></div><div><h3>Legal</h3><a href="/privacy/">Privacy</a><a href="/terms/">Terms</a>
+<a href="/disclaimer/">Disclaimer</a>
+<button type="button" class="footer-cookie-btn" data-cookie-manage>Cookie Settings</button></div></div><div class="copyright">© 2026 DIXANI. All rights reserved.</div></div></footer>
+<!-- Cookie Consent Banner -->
+<aside id="cookieConsentBanner" class="cookie-banner" role="region" aria-label="Cookie consent">
+<div class="cookie-banner-inner">
+<p>DIXANI uses cookies for analytics and advertising (via Google Analytics and Google AdSense) to measure site usage and serve relevant ads. Rejecting optional cookies will not affect any calculator or template. See our <a href="/privacy/">Privacy Policy</a>.</p>
+<div class="cookie-banner-prefs" id="cookieConsentPrefs" hidden>
+<label><input type="checkbox" checked disabled/> Essential (Tools &amp; Preferences)</label>
+<label><input type="checkbox" id="cookiePrefAnalytics" checked/> Analytics (Google Analytics)</label>
+<label><input type="checkbox" id="cookiePrefAds" checked/> Advertising (Google AdSense)</label>
+</div>
+<div class="cookie-banner-actions">
+<button type="button" class="cookie-btn cookie-btn-manage" id="cookieManageBtn">Manage</button>
+<button type="button" class="cookie-btn cookie-btn-reject" id="cookieRejectBtn">Reject</button>
+<button type="button" class="cookie-btn cookie-btn-accept" id="cookieAcceptBtn">Accept</button>
+</div>
+</div>
+</aside>
+<script>(function(){try{if(localStorage.getItem('dixani_cookie_consent')||/(?:^|;\s*)dixani_cookie_consent=/.test(document.cookie)){var b=document.getElementById('cookieConsentBanner');if(b){b.hidden=true;b.style.display='none';}}}catch(e){}})();</script>
+<!-- /Cookie Consent Banner -->
+<script defer src="/assets/js/main.js?v=683d4b51c4"></script>
+<!-- Cloudflare Web Analytics -->
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token":"30b44fcd1cb24302859dddd48e86b942"}'></script>
+<!-- End Cloudflare Web Analytics -->
+</body>
+</html>

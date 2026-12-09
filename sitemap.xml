@@ -8,7 +8,7 @@
 
   <url>
     <loc>https://dixani.com/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-04</lastmod>
   </url>
 
   <url>
@@ -321,7 +321,7 @@
     
   <url>
     <loc>https://dixani.com/guides/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-09</lastmod>
   </url>
 
   <url>
@@ -406,6 +406,13 @@
   <url>
     <loc>https://dixani.com/guides/stocktaking-sop/</loc>
     <lastmod>2026-12-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://dixani.com/guides/eoq-explained/</loc>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
