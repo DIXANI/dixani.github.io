@@ -36,7 +36,8 @@ gtag('js', new Date());
 <meta name="twitter:image" content="https://dixani.com/assets/images/dixani-social-preview.png"/>
 
 <link href="../../assets/css/inventory.css" rel="stylesheet"/>
-<link href="/assets/css/site-consistency.css?v=5629ce5597" rel="stylesheet"/><!-- schema:generated -->
+<link href="/assets/css/site-consistency.css?v=5629ce5597" rel="stylesheet"/>
+<style>.example-eyebrow{display:inline-block;font-size:11px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--blue);background:#eff6ff;border:1px solid #bfdbfe;border-radius:999px;padding:4px 10px;margin-bottom:10px}.example-intro{color:#334155;margin:10px 0 18px;max-width:860px;line-height:1.65}.example-table-wrap{overflow-x:auto;max-width:100%;min-width:0;border:1px solid var(--line);border-radius:14px;margin:18px 0;-webkit-overflow-scrolling:touch}.example-table{border-collapse:collapse;width:100%;min-width:780px;font-size:13px}.example-table th{background:#f8fafc;color:#475569;font-size:11px;text-transform:uppercase;letter-spacing:.035em;text-align:left;padding:10px;border-bottom:1px solid var(--line);white-space:nowrap}.example-table td{padding:9px 10px;border-bottom:1px solid var(--line);color:#1e293b}.example-table tr:last-child td{border-bottom:0}.example-table td.num,.example-table th.num{text-align:right;white-space:nowrap}.net-gross-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin:20px 0}.net-gross-card{background:#f8fafc;border:1px solid var(--line);border-radius:16px;padding:20px}.net-gross-card.gross{background:#fffaf5;border-color:#fed7aa}.net-gross-card h3{margin:0 0 10px;font-size:17px;color:var(--dark)}.net-gross-card p{margin:0 0 10px;font-size:14px;color:#334155;line-height:1.65}.net-gross-card p:last-child{margin-bottom:0}.example-figure{margin:22px 0 14px}.example-figure img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:14px;box-shadow:0 8px 24px rgba(15,23,42,.06)}.example-figure figcaption{margin-top:10px;font-size:13px;color:var(--muted)}.example-links-note{margin:16px 0 0;font-size:14px;color:#334155;line-height:1.65}.example-inline-link{color:var(--blue);text-decoration:underline;font-weight:600}.assumptions-list{margin:16px 0 0;padding-left:20px;display:grid;gap:12px}.assumptions-list li{color:#334155;font-size:14px;line-height:1.65}@media(max-width:700px){.net-gross-grid{grid-template-columns:1fr}}</style><!-- schema:generated -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -96,7 +97,7 @@ gtag('js', new Date());
 <p>Compare system inventory with physical stock counts, identify shortages and excess, calculate quantity and financial variance, and create a printable inventory variance report.</p>
 <div class="guide-meta">
 <span><strong>Published:</strong> August 17, 2026</span>
-<span><strong>Last updated:</strong> October 19, 2026</span>
+<span><strong>Last updated:</strong> December 11, 2026</span>
 <span><strong>By:</strong> <a href="/author/dinesh-madushanka/">Dinesh Madushanka</a></span>
 </div>
 </section>
@@ -160,6 +161,68 @@ gtag('js', new Date());
 </div></section>
 <section class="action-panel"><div><h2>Report Actions</h2><p>Export or print your completed inventory report.</p></div>
 <div class="action-buttons"><button class="secondary-button" id="exportCsvButton" type="button">↓ Export CSV</button><button class="secondary-button" id="printButton" type="button">🖨 Print / Save PDF</button><button class="danger-button" id="clearButton" type="button">Clear All</button></div></section>
+<section class="info-section" id="worked-example" aria-labelledby="workedExampleHeading">
+<span class="example-eyebrow">ILLUSTRATIVE EXAMPLE</span>
+<h2 id="workedExampleHeading">Worked Example: Severn Valley Hardware (Aisle 4 Monthly Stock Check)</h2>
+<p class="example-intro">The scenario below is an <strong>illustrative example</strong> created to show how the generator calculates per-line variances and why net and gross variance tell different stories. Suppose an inventory controller at Severn Valley Hardware checks five plumbing and fastener SKUs in Aisle 4 (valued in GBP) and imports the figures below.</p>
+<div class="example-table-wrap" role="region" aria-label="Illustrative 5-SKU inventory variance worked example" tabindex="0">
+<table class="example-table">
+<thead>
+<tr>
+<th scope="col">SKU</th>
+<th scope="col">Description</th>
+<th scope="col" class="num">System Qty</th>
+<th scope="col" class="num">Physical Qty</th>
+<th scope="col" class="num">Variance</th>
+<th scope="col" class="num">Variance %</th>
+<th scope="col" class="num">Unit Cost (GBP)</th>
+<th scope="col" class="num">Variance Value</th>
+<th scope="col">Status</th>
+</tr>
+</thead>
+<tbody>
+<tr><td><code>SV-104</code></td><td>Brass isolation valve 22 mm</td><td class="num">240</td><td class="num">228</td><td class="num">−12.00</td><td class="num">−5.00%</td><td class="num">11.50</td><td class="num">−GBP 138.00</td><td>Shortage</td></tr>
+<tr><td><code>SV-218</code></td><td>Flexible braided hose 500 mm</td><td class="num">180</td><td class="num">194</td><td class="num">+14.00</td><td class="num">+7.78%</td><td class="num">9.00</td><td class="num">GBP 126.00</td><td>Excess</td></tr>
+<tr><td><code>SV-309</code></td><td>Pressure relief cartridge</td><td class="num">65</td><td class="num">61</td><td class="num">−4.00</td><td class="num">−6.15%</td><td class="num">42.00</td><td class="num">−GBP 168.00</td><td>Shortage</td></tr>
+<tr><td><code>SV-412</code></td><td>Compression elbow 15 mm</td><td class="num">450</td><td class="num">450</td><td class="num">0.00</td><td class="num">0.00%</td><td class="num">2.40</td><td class="num">GBP 0.00</td><td>Matched</td></tr>
+<tr><td><code>SV-527</code></td><td>Thermostatic mixing valve</td><td class="num">50</td><td class="num">54</td><td class="num">+4.00</td><td class="num">+8.00%</td><td class="num">36.00</td><td class="num">GBP 144.00</td><td>Excess</td></tr>
+</tbody>
+</table>
+</div>
+<div class="net-gross-grid">
+<div class="net-gross-card">
+<h3>Net variance (summary balance)</h3>
+<p><strong>Shortage Value:</strong> GBP 138.00 + GBP 168.00 = <strong>GBP 306.00</strong> (16.00 units across 2 SKUs).</p>
+<p><strong>Excess Value:</strong> GBP 126.00 + GBP 144.00 = <strong>GBP 270.00</strong> (18.00 units across 2 SKUs).</p>
+<p><strong>Net Variance Value:</strong> GBP 270.00 − GBP 306.00 = <strong>−GBP 36.00</strong> (net quantity +2.00 units). Taken in isolation, a net difference of −GBP 36.00 makes Aisle 4 look almost balanced.</p>
+</div>
+<div class="net-gross-card gross">
+<h3>Gross variance (total discrepancy exposure)</h3>
+<p><strong>Gross Mismatched Units:</strong> 16.00 + 18.00 = <strong>34.00 units</strong> out of balance across four of the five lines.</p>
+<p><strong>Gross Variance Value:</strong> GBP 306.00 + GBP 270.00 = <strong>GBP 576.00</strong> — <strong>16 times larger</strong> than the −GBP 36.00 net figure.</p>
+<p>Because brass valves and relief cartridges do not replace braided hoses or mixing valves, both the GBP 306.00 shortages and the GBP 270.00 excesses require independent checking before any adjustment is posted.</p>
+</div>
+</div>
+<figure class="example-figure">
+<img src="/assets/images/tools/inventory-variance-report-worked-example.png" alt="DIXANI Inventory Variance Report Generator loaded with the illustrative 5-SKU Severn Valley Hardware Aisle 4 dataset in GBP, showing per-SKU variances and the Variance Summary with 5 total items, 1 matched, 2 shortage, 2 excess, Shortage Quantity 16.00, Excess Quantity 18.00, Shortage Value GBP 306.00, Excess Value GBP 270.00, and Net Variance Value -GBP 36.00" width="1752" height="1815" loading="lazy"/>
+<figcaption>Actual output captured from the DIXANI Inventory Variance Report Generator for the illustrative 5-SKU Severn Valley Hardware dataset in GBP.</figcaption>
+</figure>
+<p class="example-links-note">Once the report highlights which SKUs are out of balance, follow our <a class="example-inline-link" href="/guides/investigate-inventory-variances/">inventory variance investigation guide</a> to trace receipts, dispatches and bin transfers. For offline audit packs and formal sign-off, use the <a class="example-inline-link" href="/templates/inventory/stock-variance-report/">Stock Variance Report template</a> alongside the printable <a class="example-inline-link" href="/templates/inventory/stock-count-sheet/">Stock Count Sheet template</a> for blind recounts.</p>
+</section>
+<section class="info-section" id="assumptions-limitations" aria-labelledby="assumptionsHeading">
+<h2 id="assumptionsHeading">Assumptions &amp; limitations</h2>
+<p>Before relying on the variance table or summary cards for stock reconciliations, note how this generator handles calculations and what it leaves outside its scope:</p>
+<ul class="assumptions-list">
+<li><strong>Sign convention (Physical − System):</strong> Every line calculates <code>Variance = Physical Qty − System Qty</code>. A negative figure always denotes a physical shortage against book stock, while a positive figure denotes excess physical stock.</li>
+<li><strong>Offsetting behaviour in Net Variance Value:</strong> The summary computes <code>Net Variance Value = Excess Value − Shortage Value</code>. Opposing discrepancies cancel out in the net total, so you must inspect Shortage Value, Excess Value and individual rows rather than judging aisle control from the net figure alone.</li>
+<li><strong>Blank and non-numeric inputs remain unknown:</strong> Unfilled or malformed quantity and unit-cost cells are never converted into zeros. Affected rows are tagged <code>Incomplete</code>, financial summary cards display <code>Incomplete</code>, and CSV export or PDF printing stays blocked until valid confirmed numbers (including confirmed zeros) are entered.</li>
+<li><strong>Compatible units of measure required for totals:</strong> Summing <code>Shortage Quantity</code> and <code>Excess Quantity</code> produces a meaningful aggregate only when all lines share comparable counting units. Mixing loose pieces, cartons and litres in one report makes quantity totals misleading even though financial values remain valid.</li>
+<li><strong>Currency selector is a display label only:</strong> Choosing GBP, USD, EUR or another currency formats unit costs and summary totals with that code; the tool does not apply foreign-exchange conversion rates to existing numbers.</li>
+<li><strong>System quantity of zero yields N/A percentage:</strong> Because percentage variance divides by <code>System Qty</code>, any unrecorded item with a book balance of zero displays <code>N/A</code> in the <code>Variance %</code> column rather than dividing by zero.</li>
+<li><strong>Quantifies differences without proving cause or authorising adjustments:</strong> This report calculates numerical and financial variances at one count cut-off. It cannot inspect unposted Goods Received Notes, unconfirmed dispatches, misplaced bins or quarantine stock, and generating a report does not authorise posting an inventory adjustment.</li>
+<li><strong>Browser-only processing with no server storage:</strong> CSV parsing, calculations, exports and print views run locally in your browser. Nothing is uploaded to DIXANI, so refreshing or clearing the page discards working rows unless you export the CSV or save a PDF copy first.</li>
+</ul>
+</section>
 <section class="info-section"><h2>How to use the Inventory Variance Report Generator</h2><div class="info-grid">
 <div><span>01</span><h3>Enter report information</h3><p>Add your company, warehouse, report date, preparer's name and currency.</p></div>
 <div><span>02</span><h3>Add inventory</h3><p>Enter SKU, description, system quantity, physical quantity and unit cost.</p></div>
