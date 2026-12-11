@@ -23,7 +23,7 @@
   <meta name="twitter:image" content="https://dixani.com/assets/images/dixani-social-preview.png">
   <link rel="stylesheet" href="/assets/css/inventory-accuracy-analyzer.css">
   <link rel="stylesheet" href="/assets/css/site-consistency.css?v=5629ce5597">
-  <style>.toolbar-fields{display:flex;align-items:end;gap:10px}.toolbar-fields select{display:block;margin-top:4px;border:1px solid #cbd5e1;border-radius:9px;padding:9px 10px;background:#fff}@media(max-width:760px){.toolbar-fields{align-items:stretch;flex-direction:column}.toolbar-fields select{width:100%}}</style>
+  <style>.toolbar-fields{display:flex;align-items:end;gap:10px}.toolbar-fields select{display:block;margin-top:4px;border:1px solid #cbd5e1;border-radius:9px;padding:9px 10px;background:#fff}.example-eyebrow{display:inline-block;font-size:11px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--blue);background:#eff6ff;border:1px solid #bfdbfe;border-radius:999px;padding:4px 10px;margin-bottom:8px}.example-intro{color:var(--text);margin:8px 0 18px;max-width:860px}.example-table-wrap{overflow-x:auto;max-width:100%;min-width:0;border:1px solid var(--line);border-radius:13px;margin:16px 0;-webkit-overflow-scrolling:touch}.example-table{border-collapse:collapse;width:100%;min-width:820px;font-size:13px}.example-table th{background:#f8fafc;color:#475569;font-size:11px;text-transform:uppercase;letter-spacing:.035em;text-align:left;padding:10px;border-bottom:1px solid var(--line);white-space:nowrap}.example-table td{padding:9px 10px;border-bottom:1px solid var(--line);color:var(--text)}.example-table tr:last-child td{border-bottom:0}.example-summary-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:20px 0}.example-summary-box{background:#f8fafc;border:1px solid var(--line);border-radius:14px;padding:18px}.example-summary-box h3{margin:0 0 8px;font-size:16px;color:var(--navy)}.example-summary-box p{margin:0 0 8px;font-size:14px;color:var(--text)}.example-summary-box p:last-child{margin-bottom:0}.example-figure{margin:22px 0 14px}.example-figure img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:14px;box-shadow:0 8px 24px rgba(15,31,75,.06)}.example-figure figcaption{margin-top:10px;font-size:13px;color:var(--muted)}.assumptions-list{margin:16px 0 0;padding-left:20px;display:grid;gap:12px}.assumptions-list li{color:var(--text);font-size:14px;line-height:1.65}.example-links-note{margin:16px 0 0;font-size:14px;color:var(--text)}@media(max-width:760px){.toolbar-fields{align-items:stretch;flex-direction:column}.toolbar-fields select{width:100%}.example-summary-grid{grid-template-columns:1fr}}</style>
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-LQEH9L9TZ4"></script>
   <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}/* Cookie Consent & Google Consent Mode v2 */
 (function(){var c=null;try{c=localStorage.getItem('dixani_cookie_consent')}catch(e){}var a=c==='accepted'||(c&&c.indexOf('"analytics":true')>-1)?'granted':'denied',d=c==='accepted'||(c&&c.indexOf('"ads":true')>-1)?'granted':'denied';gtag('consent','default',{ad_storage:d,ad_user_data:d,ad_personalization:d,analytics_storage:a,wait_for_update:500});window.googlefc=window.googlefc||{};window.googlefc.callbackQueue=window.googlefc.callbackQueue||[];})();
@@ -97,7 +97,7 @@ gtag('js',new Date());gtag('config','G-LQEH9L9TZ4');</script>
     <div><div class="eyebrow">DIXANI FLAGSHIP INVENTORY TOOL</div><h1>Inventory Accuracy <span>Analyzer</span></h1><p>Convert stock-count data into accuracy KPIs, financial exposure, ABC classes and an explainable priority action list.</p>
 <div class="guide-meta">
 <span><strong>Published:</strong> September 9, 2026</span>
-<span><strong>Last updated:</strong> October 19, 2026</span>
+<span><strong>Last updated:</strong> December 11, 2026</span>
 <span><strong>By:</strong> <a href="/author/dinesh-madushanka/">Dinesh Madushanka</a></span>
 </div></div>
     <div class="privacy-note"><strong>Private by design</strong><span>Your file is processed only in this browser. Nothing is uploaded.</span></div>
@@ -158,6 +158,82 @@ gtag('js',new Date());gtag('config','G-LQEH9L9TZ4');</script>
       <div id="noResults" class="empty-result" hidden>No items match these filters.</div>
     </section>
     <aside class="method-note"><h3>How the risk score works</h3><p>The 0–100 score combines <b>variance exposure (30)</b>, <b>annual usage/velocity (20)</b>, <b>item value (20)</b>, <b>time since last count (15)</b>, <b>previous variances (10)</b> and <b>operational criticality (5)</b>. Dataset percentiles keep the ranking useful across businesses of different sizes. The score supports professional judgment; it does not replace it.</p><p><b>ABC method:</b> annual usage × unit cost, ranked by cumulative value. Defaults: A through 80%, B through 95%, C thereafter.</p></aside>
+  </section>
+  <section class="content-card" id="worked-example" aria-labelledby="workedExampleHeading">
+    <span class="example-eyebrow">ILLUSTRATIVE EXAMPLE</span>
+    <h2 id="workedExampleHeading">Worked Example: Northgate Components Depot (Q4 Bay B Cycle Count)</h2>
+    <p class="example-intro">The scenario below is an <strong>illustrative example</strong> created to demonstrate how the analyser processes a small cycle count from raw figures through to prioritised actions. Suppose the warehouse team at Northgate Components Depot counts six electrical assembly SKUs in Bay B using British Pounds (GBP) and pastes the figures below into Step 1.</p>
+
+    <div class="example-table-wrap" role="region" aria-label="Illustrative 6-SKU cycle count input table" tabindex="0">
+      <table class="example-table">
+        <thead>
+          <tr>
+            <th scope="col">SKU</th>
+            <th scope="col">Description</th>
+            <th scope="col">Location</th>
+            <th scope="col">System Qty</th>
+            <th scope="col">Physical Qty</th>
+            <th scope="col">Unit Cost (£)</th>
+            <th scope="col">Annual Usage</th>
+            <th scope="col">Last Count Date</th>
+            <th scope="col">Criticality</th>
+            <th scope="col">Previous Variances</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td><code>NG-410</code></td><td>Three-phase inverter drive</td><td>B-02-01</td><td>24</td><td>21</td><td>420.00</td><td>480</td><td>2026-01-18</td><td>High</td><td>4</td></tr>
+          <tr><td><code>NG-208</code></td><td>Copper busbar 10 mm</td><td>B-04-03</td><td>160</td><td>152</td><td>28.50</td><td>2,400</td><td>2026-02-18</td><td>High</td><td>2</td></tr>
+          <tr><td><code>NG-330</code></td><td>Braided cable gland M20</td><td>B-07-02</td><td>640</td><td>675</td><td>3.20</td><td>9,500</td><td>2026-06-05</td><td>Medium</td><td>4</td></tr>
+          <tr><td><code>NG-515</code></td><td>Thermal overload relay</td><td>B-01-04</td><td>85</td><td>85</td><td>64.00</td><td>260</td><td>2026-03-12</td><td>High</td><td>1</td></tr>
+          <tr><td><code>NG-604</code></td><td>DIN rail end clamp</td><td>B-09-01</td><td>1,250</td><td>1,250</td><td>0.85</td><td>14,000</td><td>2026-09-14</td><td>Low</td><td>0</td></tr>
+          <tr><td><code>NG-719</code></td><td>Heat-shrink sleeve pack</td><td>B-11-05</td><td>310</td><td>304</td><td>4.50</td><td>1,100</td><td>2026-10-20</td><td>Low</td><td>1</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="example-summary-grid">
+      <div class="example-summary-box">
+        <h3>1. Inventory accuracy &amp; mismatched units</h3>
+        <p>Two of the six records match exactly (<code>NG-515</code> at 85 and <code>NG-604</code> at 1,250), giving an <strong>exact-match record accuracy of 33.3%</strong> (2 ÷ 6 × 100). Four items show discrepancies totalling <strong>52 mismatched units</strong> (3 + 8 + 35 + 6).</p>
+        <p>For guidance on contrasting strict record accuracy with quantity and value accuracy across larger populations, see our <a href="/guides/inventory-accuracy-percentage/">inventory accuracy percentage guide</a>.</p>
+      </div>
+      <div class="example-summary-box">
+        <h3>2. Financial &amp; shortage exposure</h3>
+        <p>Multiplying each unit difference by unit cost gives <code>−£1,260.00</code> on <code>NG-410</code>, <code>−£228.00</code> on <code>NG-208</code>, <code>+£112.00</code> on <code>NG-330</code>, and <code>−£27.00</code> on <code>NG-719</code>.</p>
+        <p>The analyser sums absolute values so the <code>+£112.00</code> overage never cancels out a shortage: <strong>£1,627.00 absolute variance value</strong> and <strong>£1,515.00 shortage exposure</strong>.</p>
+      </div>
+      <div class="example-summary-box">
+        <h3>3. ABC classification</h3>
+        <p>Annual usage multiplied by unit cost totals <strong>£333,890</strong> across the six lines. Ranking highest to lowest and checking cumulative share <em>before</em> each item assigns:</p>
+        <p><strong>Class A:</strong> <code>NG-410</code> (£201,600) and <code>NG-208</code> (£68,400) — together 80.9% of annual value. <strong>Class B:</strong> <code>NG-330</code> (£30,400), <code>NG-515</code> (£16,640), and <code>NG-604</code> (£11,900). <strong>Class C:</strong> <code>NG-719</code> (£4,950).</p>
+      </div>
+      <div class="example-summary-box">
+        <h3>4. Priority action list &amp; risk ranking</h3>
+        <p><strong>Rank #1 <code>NG-410</code> (Critical · 82)</strong> drives 77.4% of total exposure and triggers an immediate independent recount and adjustment hold. <strong>Rank #2 <code>NG-208</code> (High · 69)</strong> and <strong>Rank #3 <code>NG-330</code> (High · 55)</strong> also require independent recounts and transaction checks.</p>
+        <p><strong>Rank #4 <code>NG-515</code> (Medium · 32)</strong> scores above <strong>Rank #5 <code>NG-719</code> (Medium · 30)</strong> despite zero variance because of its unit value, overdue count date and high criticality, while <strong>Rank #6 <code>NG-604</code> (Low · 23)</strong> stays on routine monitoring.</p>
+      </div>
+    </div>
+
+    <figure class="example-figure">
+      <img src="/assets/images/tools/inventory-accuracy-analyzer-worked-example.png" alt="DIXANI Inventory Accuracy Analyzer results screen for the illustrative Northgate Components Depot 6-SKU cycle count showing 33.3% exact-match accuracy, £1,627.00 absolute variance value, £1,515.00 shortage exposure, risk distribution bars, and the 6-row ranked priority investigation list" width="1860" height="1943" loading="lazy"/>
+      <figcaption>Actual output captured from the DIXANI Inventory Accuracy Analyzer with the 6-SKU illustrative Northgate Components Depot dataset loaded in GBP.</figcaption>
+    </figure>
+
+    <p class="example-links-note">Before importing floor figures into the tool, capture blind counts cleanly using the <a href="/templates/inventory/stock-count-sheet/">Stock Count Sheet template</a>. Once recounts confirm the root cause of prioritised variances, document formal approvals in the <a href="/templates/inventory/stock-variance-report/">Stock Variance Report template</a>.</p>
+  </section>
+
+  <section class="content-card" id="assumptions-limitations" aria-labelledby="assumptionsHeading">
+    <h2 id="assumptionsHeading">Assumptions &amp; limitations</h2>
+    <p>Understanding what this calculator models — and what it leaves to warehouse judgement — prevents misinterpreting the risk scores or posting premature stock adjustments:</p>
+    <ul class="assumptions-list">
+      <li><strong>Strict exact-match accuracy KPI:</strong> The headline accuracy figure treats a line as accurate only when physical quantity equals system quantity identically. It does not apply unit, percentage or value tolerances automatically; any counting tolerance policy must be formally approved internally and tracked alongside the strict figure.</li>
+      <li><strong>Comparative within-dataset risk scoring:</strong> Variance exposure (30), annual usage velocity (20), unit value (20) and count age (15) are weighted using percentile ranks <em>within the rows currently loaded</em>, alongside repeat variance history (10) and operational criticality (5). A score of 75 in a 6-SKU sample is relative to those six items and should not be compared directly against a score from a 500-SKU warehouse extract.</li>
+      <li><strong>ABC boundaries reflect the uploaded scope:</strong> Cumulative 80% (A) and 95% (B) value thresholds are computed purely from <code>Annual Usage × Unit Cost</code> across the imported table. Importing only one aisle or only discrepant items will shift SKUs between A, B and C compared with a full-catalogue classification.</li>
+      <li><strong>Conservative handling of blank optional fields:</strong> Missing unit costs, annual usage or previous-variance counts default to zero (preventing fabricated financial exposure), whereas a missing last count date defaults to 365 days overdue so uncounted items remain visible in the risk ranking.</li>
+      <li><strong>Single currency and uniform unit of measure:</strong> The tool assumes every unit cost in the table uses the selected currency and matches the exact counting unit of measure (individual pieces, packs or cartons). It cannot detect mixed units of measure or currency discrepancies inside a CSV import.</li>
+      <li><strong>Static snapshot without transaction or status context:</strong> The analyser evaluates book versus physical quantities at one point in time. It cannot inspect unposted Goods Received Notes, in-transit dispatches, open picking tickets, batch/expiry splits or stock held in damage quarantine — those operational checks must happen before any stock adjustment is approved.</li>
+      <li><strong>Local browser execution only:</strong> All CSV parsing, calculations and exports execute exclusively inside your browser, so no inventory records are transmitted to or saved on external servers. Refreshing or closing the tab clears your working session unless you export the analysed CSV or print/save a PDF copy.</li>
+    </ul>
   </section>
 <section class="analyzer-resources" aria-labelledby="applyResultsHeading">
   <h2 id="applyResultsHeading">Learn How to Apply the Results</h2>
