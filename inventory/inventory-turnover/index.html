@@ -25,7 +25,8 @@ gtag('js', new Date());
 <meta name="twitter:card" content="summary_large_image"/>
 <meta name="twitter:title" content="Inventory Turnover Calculator | DIXANI"/>
 <meta name="twitter:description" content="Free inventory turnover calculator to measure turnover ratio, inventory days and COGS performance using beginning, ending or average inventory."/>
-<meta name="twitter:image" content="https://dixani.com/assets/images/dixani-social-preview.png"/><link href="../../assets/css/inventory-turnover.css" rel="stylesheet"/><link href="/assets/css/site-consistency.css?v=5629ce5597" rel="stylesheet"/><!-- schema:generated -->
+<meta name="twitter:image" content="https://dixani.com/assets/images/dixani-social-preview.png"/><link href="../../assets/css/inventory-turnover.css" rel="stylesheet"/><link href="/assets/css/site-consistency.css?v=5629ce5597" rel="stylesheet"/>
+<style>.example-eyebrow{display:inline-block;font-size:11px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:#2563eb;background:#eff6ff;border:1px solid #bfdbfe;border-radius:999px;padding:4px 10px;margin-bottom:10px}.example-intro{color:#334155;margin:10px 0 18px;max-width:860px;line-height:1.65}.period-compare-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin:18px 0}.period-box{background:#f8fafc;border:1px solid #e2e8f0;border-radius:16px;padding:20px}.period-box.improved{background:#eff6ff;border-color:#bfdbfe}.period-box h3{margin:0 0 10px;font-size:17px;color:#0f172a}.period-box p{margin:0 0 10px;font-size:14px;color:#334155;line-height:1.65}.period-box p:last-child{margin-bottom:0}.example-table-wrap{overflow-x:auto;max-width:100%;min-width:0;border:1px solid #e2e8f0;border-radius:14px;margin:18px 0;-webkit-overflow-scrolling:touch}.example-table{border-collapse:collapse;width:100%;min-width:680px;font-size:13px}.example-table th{background:#f8fafc;color:#475569;font-size:11px;text-transform:uppercase;letter-spacing:.035em;text-align:left;padding:10px;border-bottom:1px solid #e2e8f0;white-space:nowrap}.example-table td{padding:9px 10px;border-bottom:1px solid #e2e8f0;color:#1e293b}.example-table tr:last-child td{border-bottom:0}.example-table td.num,.example-table th.num{text-align:right;white-space:nowrap}.example-figure{margin:22px 0 14px}.example-figure img{display:block;width:100%;height:auto;border:1px solid #e2e8f0;border-radius:14px;box-shadow:0 8px 24px rgba(15,23,42,.06)}.example-figure figcaption{margin-top:10px;font-size:13px;color:#64748b}.example-links-note{margin:16px 0 0;font-size:14px;color:#334155;line-height:1.65}.example-inline-link{color:#2563eb;text-decoration:underline;font-weight:600}.assumptions-list{margin:16px 0 0;padding-left:20px;display:grid;gap:12px}.assumptions-list li{color:#334155;font-size:14px;line-height:1.65}@media(max-width:700px){.period-compare-grid{grid-template-columns:1fr}}</style><!-- schema:generated -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -81,7 +82,7 @@ gtag('js', new Date());
     and inventory days using cost of goods sold and stock values.</p>
 <div class="guide-meta guide-meta-center">
 <span><strong>Published:</strong> August 19, 2026</span>
-<span><strong>Last updated:</strong> October 19, 2026</span>
+<span><strong>Last updated:</strong> December 12, 2026</span>
 <span><strong>By:</strong> <a href="/author/dinesh-madushanka/">Dinesh Madushanka</a></span>
 </div></section>
 <section class="card"><div class="top"><div><h2>Inventory Data</h2><p>Choose how you want to provide average inventory.</p></div><button id="example" type="button">Load Example</button></div>
@@ -118,6 +119,60 @@ gtag('js', new Date());
 <section class="card"><div class="top"><div><h2>Inventory Turnover Result</h2><p>Results update automatically when valid values change.</p></div><b class="pill" id="mode">BEGINNING + ENDING</b></div>
 <div class="results"><div class="result featured"><small>Inventory Turnover Ratio</small><strong id="turnover">—</strong><small>Times during selected period</small></div><div class="result"><small>Average Inventory</small><strong id="avgResult">—</strong></div><div class="result"><small>Inventory Days</small><strong id="daysResult">—</strong></div><div class="result"><small>COGS</small><strong id="cogsResult">—</strong></div></div>
 <div class="note"><h3 id="noteTitle">Enter your inventory data</h3><p id="noteText">DIXANI will calculate turnover and inventory days. Appropriate turnover varies by industry and product type.</p></div></section>
+<section class="card" id="worked-example" aria-labelledby="workedExampleHeading">
+<span class="example-eyebrow">ILLUSTRATIVE EXAMPLE</span>
+<h2 id="workedExampleHeading">Worked Example: Cotswold Electrical Wholesale (FY2025 vs. FY2026 Comparison)</h2>
+<p class="example-intro">The scenario below is an <strong>illustrative example</strong> created to show how comparing two equal 365-day reporting periods highlights velocity improvements and moves inventory days in the opposite direction to turnover. Suppose Cotswold Electrical Wholesale tracks its full-year stock performance in British Pounds (GBP) across FY2025 and FY2026.</p>
+<div class="period-compare-grid">
+<div class="period-box">
+<h3>FY2025 (365-day baseline)</h3>
+<p><strong>Inputs:</strong> COGS <code>GBP 693,500</code>, Beginning Inventory <code>GBP 134,000</code>, Ending Inventory <code>GBP 143,400</code>.</p>
+<p><strong>Outputs:</strong> Average Inventory = <strong>GBP 138,700.00</strong>, Inventory Turnover Ratio = <strong>5.00×</strong>, and Inventory Days = <strong>73.00 days</strong> (<code>365 ÷ 5.00</code>).</p>
+</div>
+<div class="period-box improved">
+<h3>FY2026 (365-day current year)</h3>
+<p><strong>Inputs:</strong> COGS <code>GBP 840,000</code>, Beginning Inventory <code>GBP 143,400</code>, Ending Inventory <code>GBP 125,400</code>.</p>
+<p><strong>Outputs:</strong> Average Inventory = <strong>GBP 134,400.00</strong>, Inventory Turnover Ratio = <strong>6.25×</strong>, and Inventory Days = <strong>58.40 days</strong> (<code>365 ÷ 6.25</code>).</p>
+</div>
+</div>
+<div class="example-table-wrap" role="region" aria-label="FY2025 vs FY2026 turnover and inventory days comparison" tabindex="0">
+<table class="example-table">
+<thead>
+<tr>
+<th scope="col">Metric (365-Day Year)</th>
+<th scope="col" class="num">FY2025</th>
+<th scope="col" class="num">FY2026</th>
+<th scope="col" class="num">Year-on-Year Change</th>
+</tr>
+</thead>
+<tbody>
+<tr><td>Cost of Goods Sold (COGS)</td><td class="num">GBP 693,500.00</td><td class="num">GBP 840,000.00</td><td class="num">+GBP 146,500.00 (+21.1%)</td></tr>
+<tr><td>Average Inventory</td><td class="num">GBP 138,700.00</td><td class="num">GBP 134,400.00</td><td class="num">−GBP 4,300.00 (−3.1%)</td></tr>
+<tr><td><strong>Inventory Turnover Ratio</strong></td><td class="num"><strong>5.00×</strong></td><td class="num"><strong>6.25×</strong></td><td class="num"><strong>+1.25× (+25.0%)</strong></td></tr>
+<tr><td><strong>Inventory Days (DIO)</strong></td><td class="num"><strong>73.00 days</strong></td><td class="num"><strong>58.40 days</strong></td><td class="num"><strong>−14.60 days (−20.0%)</strong></td></tr>
+</tbody>
+</table>
+</div>
+<p>Notice two practical takeaways. First, higher turnover moves inventory days in the <strong>opposite direction</strong>: lifting turnover by 25% (from <code>5.00×</code> to <code>6.25×</code>) cuts holding time by <strong>14.60 days</strong> while supporting £146,500 more in annual cost of sales with less capital tied up in stock. Second, the <strong>Inventory Days</strong> figure reported here (<code>73.00 days</code> in FY2025, <code>58.40 days</code> in FY2026) is the exact same operational measure as <strong>Days Inventory Outstanding (DIO)</strong> — you can analyse that day-count view directly in our <a class="example-inline-link" href="/inventory/dio-calculator/">DIO Calculator</a>.</p>
+<figure class="example-figure">
+<img src="/assets/images/tools/inventory-turnover-worked-example.png" alt="DIXANI Inventory Turnover Calculator showing the illustrative Cotswold Electrical Wholesale FY2026 inputs (COGS 840000, Beginning 143400, Ending 125400, 365 days, GBP) and outputs: 6.25x Inventory Turnover Ratio, GBP 134,400.00 Average Inventory, 58.40 days Inventory Days, and GBP 840,000.00 COGS" width="1722" height="1527" loading="lazy"/>
+<figcaption>Actual output captured from the DIXANI Inventory Turnover Calculator with the illustrative Cotswold Electrical Wholesale FY2026 figures loaded in GBP.</figcaption>
+</figure>
+<p class="example-links-note">Because an overall company ratio can conceal slow-moving items behind fast movers, pair your aggregate turnover review with our <a class="example-inline-link" href="/guides/abc-inventory-analysis/">ABC inventory analysis guide</a> to segment A, B and C stock groups, and maintain clean receipts and issues in the <a class="example-inline-link" href="/templates/inventory/stock-movement-register/">Stock Movement Register template</a>.</p>
+</section>
+<section class="card" id="assumptions-limitations" aria-labelledby="assumptionsHeading">
+<h2 id="assumptionsHeading">Assumptions &amp; limitations</h2>
+<p>Before acting on a turnover ratio or using it in management reporting, bear in mind what this formula simplifies and where supplementary checks are required:</p>
+<ul class="assumptions-list">
+<li><strong>Two-point average smooths mid-period swings:</strong> In Beginning + Ending mode, average inventory is simply <code>(Beginning + Ending) ÷ 2</code>. Seasonal stock builds, pre-holiday peaks or end-of-year clearance dips are hidden unless you enter a multi-month average in the Direct Average Inventory tab.</li>
+<li><strong>Requires COGS at cost, not sales revenue:</strong> Inventory is valued at cost on the balance sheet, so entering sales revenue instead of Cost of Goods Sold injects gross margin into the numerator and artificially inflates turnover.</li>
+<li><strong>Even consumption assumed across inventory days:</strong> Converting turnover into inventory days (<code>Period Days ÷ Turnover</code>) assumes stock flows out at a steady daily rate rather than in seasonal waves or bulk contract dispatches.</li>
+<li><strong>Whole-business averages hide fast and slow movers:</strong> A healthy overall ratio of <code>6.25×</code> can mask stagnant or obsolete SKUs offset by a handful of fast runners — segment results by product family or <a class="example-inline-link" href="/guides/abc-inventory-analysis/">ABC class</a> before cutting stock budgets.</li>
+<li><strong>No visibility of stockouts, service level or margin:</strong> Turnover measures stock velocity only. A rising ratio may reflect tighter replenishment discipline, or it may signal chronic under-stocking, lost sales and falling gross margin.</li>
+<li><strong>External benchmarks require like-for-like peers:</strong> Comparing your turnover against another company is meaningful only when product shelf life, supplier lead times, sourcing geography and wholesale vs. retail models match closely.</li>
+<li><strong>Reporting-period length changes the ratio directly:</strong> Selecting 365 days, 180 days, 90 days or 30 days scales the turnover figure to that window; always verify two ratios cover identical period lengths before comparing them.</li>
+</ul>
+</section>
 <section class="card"><h2>Understanding Inventory Turnover</h2><p>Inventory turnover shows how many times average inventory is sold or used during a reporting period. A higher or lower ratio is not automatically better; margins, lead times, seasonality and service targets all matter.</p><div class="three"><div><b>01</b><h3>Average Inventory</h3><p>Beginning and ending inventory are averaged. Seasonal businesses may benefit from more frequent inventory snapshots.</p></div><div><b>02</b><h3>Turnover Ratio</h3><p>COGS ÷ Average Inventory. USD 500,000 COGS and USD 125,000 average inventory equals 4.00×.</p></div><div><b>03</b><h3>Inventory Days</h3><p>Period days ÷ turnover. Annual turnover of 4.00× is about 91.25 days using 365 days.</p></div></div></section>
 <section class="card">
 <h2>Inventory Turnover Calculation Example</h2>
