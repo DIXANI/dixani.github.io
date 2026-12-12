@@ -36,7 +36,32 @@ gtag('js', new Date());
 <meta name="twitter:description" content="Free EOQ calculator to calculate economic order quantity, orders per year, average cycle inventory, ordering cost, holding cost and compare your current order quantity."/>
 <meta name="twitter:image" content="https://dixani.com/assets/images/dixani-social-preview.png"/>
 <link href="../../assets/css/eoq-calculator.css" rel="stylesheet"/>
-<link href="/assets/css/site-consistency.css?v=5629ce5597" rel="stylesheet"/><!-- schema:generated -->
+<link href="/assets/css/site-consistency.css?v=5629ce5597" rel="stylesheet"/>
+<style>
+.example-eyebrow{font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--primary);margin-bottom:6px}
+.example-intro{color:var(--muted);font-size:15px;line-height:1.6;margin:0 0 18px}
+.eoq-compare-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;margin:18px 0}
+.eoq-box{background:var(--bg);border:1px solid var(--border);border-radius:12px;padding:18px}
+.eoq-box.optimal{border-color:#93c5fd;background:#eff6ff}
+.eoq-box h3{margin:0 0 8px;font-size:16px;color:var(--text)}
+.eoq-box p{margin:6px 0;font-size:14px;color:var(--text);line-height:1.55}
+.example-table-wrap{overflow-x:auto;margin:16px 0 20px;border:1px solid var(--border);border-radius:12px}
+.example-table{width:100%;border-collapse:collapse;font-size:14px;background:var(--surface)}
+.example-table th,.example-table td{padding:11px 14px;text-align:left;border-bottom:1px solid var(--border)}
+.example-table th{background:var(--bg);font-weight:700;color:var(--text);font-size:13px}
+.example-table tr:last-child td{border-bottom:none}
+.example-table td.num,.example-table th.num{text-align:right;font-variant-numeric:tabular-nums}
+.example-figure{margin:20px 0 0;background:var(--bg);border:1px solid var(--border);border-radius:12px;padding:14px}
+.example-figure img{display:block;width:100%;height:auto;border-radius:8px;border:1px solid var(--border)}
+.example-figure figcaption{margin-top:10px;font-size:13px;color:var(--muted);line-height:1.5}
+.example-links-note{margin:16px 0 0;font-size:14px;color:var(--muted);line-height:1.6}
+.example-inline-link{color:var(--primary);text-decoration:underline;font-weight:600}
+.example-inline-link:hover{color:var(--primary-dark)}
+.assumptions-list{margin:14px 0 0;padding-left:20px;color:var(--text);font-size:15px;line-height:1.65}
+.assumptions-list li{margin-bottom:10px}
+.assumptions-list li:last-child{margin-bottom:0}
+</style>
+<!-- schema:generated -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -96,7 +121,7 @@ gtag('js', new Date());
 <p>Calculate Economic Order Quantity (EOQ) to estimate the order size that balances annual ordering cost and cycle-stock holding cost.</p>
 <div class="guide-meta">
 <span><strong>Published:</strong> August 19, 2026</span>
-<span><strong>Last updated:</strong> October 19, 2026</span>
+<span><strong>Last updated:</strong> December 12, 2026</span>
 <span><strong>By:</strong> <a href="/author/dinesh-madushanka/">Dinesh Madushanka</a></span>
 </div>
 </section>
@@ -255,6 +280,96 @@ gtag('js', new Date());
 <p class="disclaimer">
     This comparison is a planning estimate based on the basic EOQ model. A modeled cost reduction is not the same as guaranteed cash savings.
   </p>
+</section>
+<section class="info-section" id="worked-example">
+<div class="example-eyebrow">ILLUSTRATIVE WORKED EXAMPLE</div>
+<h2>Worked Example: Yorkshire Fastener Distributors (M10 Anchor Bolts)</h2>
+<p class="example-intro">
+  The scenario below is an illustrative example built for demonstration (not a real warehouse case). It shows how <strong>Yorkshire Fastener Distributors</strong> evaluates batch sizing for its high-moving hardware SKU <strong>M10 Anchor Bolts (YF-810)</strong> and compares its existing purchasing pattern against the Economic Order Quantity.
+</p>
+<div class="example-table-wrap">
+<table class="example-table">
+<thead>
+<tr>
+<th>Calculator Input</th>
+<th class="num">Value Entered</th>
+<th>Operational Basis</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Annual Demand (D)</td>
+<td class="num">13,500 units</td>
+<td>Steady annual issue volume across trade counter and dispatch</td>
+</tr>
+<tr>
+<td>Ordering Cost per Order (S)</td>
+<td class="num">GBP 108.00</td>
+<td>PO processing, supplier booking, delivery receipt and invoice check</td>
+</tr>
+<tr>
+<td>Annual Holding Cost per Unit (H)</td>
+<td class="num">GBP 3.60</td>
+<td>Direct per-unit storage, handling and capital cost per year</td>
+</tr>
+<tr>
+<td>Working Days / Year</td>
+<td class="num">365 days</td>
+<td>Calendar-year cadence used to express days between orders</td>
+</tr>
+<tr>
+<td>Current Order Quantity (Optional)</td>
+<td class="num">2,250 units</td>
+<td>Existing 6-order-per-year bulk buying habit</td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="eoq-compare-grid">
+<div class="eoq-box">
+<h3>Current Order Quantity: 2,250.00 units</h3>
+<p><strong>Orders per Year:</strong> 6.00 (13,500 ÷ 2,250)</p>
+<p><strong>Average Cycle Inventory:</strong> 1,125.00 units (2,250 ÷ 2)</p>
+<p><strong>Annual Ordering Cost:</strong> GBP 648.00 (6 × GBP 108.00)</p>
+<p><strong>Annual Holding Cost:</strong> GBP 4,050.00 (1,125 × GBP 3.60)</p>
+<p><strong>Current Relevant Cost:</strong> GBP 4,698.00 / year</p>
+</div>
+<div class="eoq-box optimal">
+<h3>Recommended EOQ: 900.00 units</h3>
+<p><strong>Orders per Year:</strong> 15.00 (13,500 ÷ 900)</p>
+<p><strong>Average Cycle Inventory:</strong> 450.00 units (900 ÷ 2)</p>
+<p><strong>Time Between Orders:</strong> 24.33 days (365 ÷ 15)</p>
+<p><strong>Annual Ordering Cost:</strong> GBP 1,620.00 (15 × GBP 108.00)</p>
+<p><strong>Annual Holding Cost:</strong> GBP 1,620.00 (450 × GBP 3.60)</p>
+<p><strong>EOQ Relevant Cost:</strong> GBP 3,240.00 / year (<strong>GBP 1,458.00 Estimated Cost Reduction</strong>)</p>
+</div>
+</div>
+<p class="example-intro">
+  At the calculated EOQ of <strong>900.00 units</strong> (<code>√((2 × 13,500 × 108) ÷ 3.60)</code>), annual ordering cost (<strong>GBP 1,620.00</strong>) exactly balances annual holding cost (<strong>GBP 1,620.00</strong>) for a minimum total relevant cost of <strong>GBP 3,240.00/year</strong>. Ordering <strong>2,250.00 units</strong> at a time keeps administrative ordering fees down to GBP 648.00, yet inflates average cycle stock to 1,125.00 units and pushes holding cost to GBP 4,050.00 — creating <strong>GBP 1,458.00/year</strong> (31.0%) in avoidable relevant cost.
+</p>
+<figure class="example-figure">
+<img src="/assets/images/tools/eoq-calculator-worked-example.png" alt="DIXANI Economic Order Quantity Calculator showing Yorkshire Fastener Distributors inputs (13,500 demand, GBP 108 ordering cost, GBP 3.60 holding cost, 2,250 current order quantity) with EOQ 900.00 units, GBP 3,240.00/year total relevant cost and GBP 1,458.00 estimated cost reduction against the current GBP 4,698.00 cost." width="1746" height="2395" loading="lazy"/>
+<figcaption>Actual tool output for the illustrative Yorkshire Fastener Distributors scenario (GBP): 900.00 units EOQ, 15.00 orders per year, 450.00 units average cycle inventory, 24.33 days between orders, and an estimated GBP 1,458.00 annual cost reduction compared with ordering 2,250.00 units.</figcaption>
+</figure>
+<p class="example-links-note">
+  For a deeper step-by-step breakdown of the cost-curve mechanics and sensitivity testing, read the <a href="/guides/eoq-explained/" class="example-inline-link">EOQ Explained with a Worked Example</a> guide. Once your batch size is set, pair it with the <a href="/inventory/reorder-point/" class="example-inline-link">Reorder Point Calculator</a> to determine when to trigger each order, and issue replenishment orders cleanly using the <a href="/templates/purchasing/purchase-order/" class="example-inline-link">Purchase Order Template</a>.
+</p>
+</section>
+<section class="info-section" id="assumptions-limitations">
+<div class="example-eyebrow">SCOPE &amp; LIMITS</div>
+<h2>Assumptions &amp; Limitations</h2>
+<p class="example-intro">
+  The Economic Order Quantity formula provides a clean mathematical benchmark rather than an automatic purchasing mandate. Keep these seven boundary conditions in mind before applying an EOQ output to live replenishment:
+</p>
+<ul class="assumptions-list">
+<li><strong>Steady demand, fixed costs and instant replenishment:</strong> The standard formula assumes continuous, even demand throughout the year, constant ordering and holding costs, zero stockouts and instantaneous delivery when an order is placed — assumptions that break down when demand is seasonal or supplier lead times vary.</li>
+<li><strong>Purchase price is excluded (no quantity discounts):</strong> Unit purchase price is left out of the basic EOQ equation because it is treated as constant across order sizes; if a supplier offers tiered volume discounts or freight thresholds, EOQ alone cannot show whether buying above EOQ lowers total landed spend.</li>
+<li><strong>A single holding-cost figure compresses distinct cost drivers:</strong> Representing holding cost as one flat annual rate per unit (or one percentage of unit cost) bundles warehouse space, financing cost, insurance, shrinkage and obsolescence together, which can understate the true holding penalty on bulky pallets or short-shelf-life stock.</li>
+<li><strong>Order quantity comparison is a planning estimate, not guaranteed cash savings:</strong> The comparison card models variable ordering and cycle-holding cost differences under textbook assumptions; reducing order size does not automatically convert into realised cash savings if warehouse rent and purchasing salaries remain fixed.</li>
+<li><strong>An order-size guideline, not a purchase approval:</strong> EOQ calculates batch size for one SKU in isolation and does not check rack space, product expiry dates, supplier minimum order quantities (MOQs), standard carton or pallet multiples, or available cash flow — combine batch sizing with the <a href="/inventory/reorder-point/" class="example-inline-link">Reorder Point Calculator</a> to check timing alongside current stock and open orders.</li>
+<li><strong>Single-item formula ignores consolidated purchasing:</strong> Evaluating one SKU at a time charges the entire per-order cost to that item, whereas grouping multiple lines from the same vendor onto one <a href="/templates/purchasing/purchase-order/" class="example-inline-link">purchase order</a> shares administrative and delivery charges across SKUs.</li>
+<li><strong>Inputs require periodic review:</strong> Treat EOQ as a working guideline to revisit whenever annual consumption shifts materially, freight or supplier order fees change, storage capacity tightens or replenishment conditions evolve.</li>
+</ul>
 </section>
 <section class="info-section">
 <div class="section-label">HOW IT WORKS</div>
