@@ -36,7 +36,50 @@ gtag('js', new Date());
 <meta name="twitter:description" content="Free CBM calculator to calculate cubic meters, cubic feet, shipment volume, gross weight and container usage for multiple carton types."/>
 <meta name="twitter:image" content="https://dixani.com/assets/images/dixani-social-preview.png"/>
 <link href="../../assets/css/cbm-calculator.css" rel="stylesheet"/>
-<link href="/assets/css/site-consistency.css?v=5629ce5597" rel="stylesheet"/><!-- schema:generated -->
+<link href="/assets/css/site-consistency.css?v=5629ce5597" rel="stylesheet"/>
+<style>
+.example-eyebrow{font-size:12px;font-weight:900;letter-spacing:.08em;text-transform:uppercase;color:var(--blue);margin-bottom:6px}
+.example-intro{color:var(--muted);font-size:15px;line-height:1.65;margin:0 0 18px}
+.example-table-wrap{overflow-x:auto;margin:16px 0 20px;border:1px solid var(--line);border-radius:14px}
+.example-table{width:100%;min-width:620px;border-collapse:collapse;font-size:14px;background:#fff}
+.example-table th,.example-table td{padding:11px 14px;text-align:left;border-bottom:1px solid var(--line)}
+.example-table th{background:#f8fafc;font-weight:800;color:#475569;font-size:12px;text-transform:none;letter-spacing:.02em}
+.example-table tr:last-child td,.example-table tr.totals-row td{border-bottom:none}
+.example-table tr.totals-row{background:#eff6ff;font-weight:800;color:var(--ink)}
+.example-table td.num,.example-table th.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.example-metrics-strip{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;margin:18px 0}
+.example-metric-box{background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:14px}
+.example-metric-box.featured{background:#eff6ff;border-color:#bfdbfe}
+.example-metric-box span{display:block;font-size:12px;color:var(--muted);margin-bottom:4px}
+.example-metric-box strong{display:block;font-size:20px;color:var(--ink)}
+.example-metric-box.featured strong{color:var(--blue)}
+.example-container-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:16px 0 18px}
+.example-container-card{background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:16px}
+.example-container-card.tight{background:#fff7ed;border-color:#fed7aa}
+.example-container-card h3{margin:0 0 6px;font-size:15px;color:var(--ink)}
+.example-container-card .pct{font-size:22px;font-weight:800;color:var(--blue);margin:0 0 6px}
+.example-container-card.tight .pct{color:#c2410c}
+.example-container-card p{margin:0;font-size:13.5px;color:var(--muted);line-height:1.55}
+.example-figure{margin:20px 0 0;background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:14px}
+.example-figure img{display:block;width:100%;height:auto;border-radius:8px;border:1px solid var(--line)}
+.example-figure figcaption{margin-top:10px;font-size:13px;color:var(--muted);line-height:1.5}
+.example-links-note{margin:16px 0 0;font-size:14.5px;color:var(--muted);line-height:1.65}
+.example-inline-link{color:var(--blue);text-decoration:underline;font-weight:600}
+.assumptions-list{margin:14px 0 0;padding-left:20px;color:var(--ink);font-size:15px;line-height:1.65}
+.assumptions-list li{margin-bottom:10px}
+.assumptions-list li:last-child{margin-bottom:0}
+@media(max-width:850px){.example-container-grid{grid-template-columns:1fr}}
+@media(max-width:650px){
+.example-table,.example-table thead,.example-table tbody,.example-table tr,.example-table th,.example-table td{display:revert;width:auto}
+.example-table{display:table;width:100%;min-width:620px}
+.example-table thead{display:table-header-group}
+.example-table tbody{display:table-row-group}
+.example-table tr{display:table-row;border:0;border-radius:0;padding:0;margin:0}
+.example-table th,.example-table td{display:table-cell;padding:10px 12px;border-bottom:1px solid var(--line)}
+.example-table td::before{display:none}
+}
+</style>
+<!-- schema:generated -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -96,7 +139,7 @@ gtag('js', new Date());
 <p>Calculate shipment volume for multiple carton types, convert dimensions automatically, total gross weight, and estimate container volume usage.</p>
 <div class="guide-meta guide-meta-center">
 <span><strong>Published:</strong> August 19, 2026</span>
-<span><strong>Last updated:</strong> November 15, 2026</span>
+<span><strong>Last updated:</strong> December 12, 2026</span>
 <span><strong>By:</strong> <a href="/author/dinesh-madushanka/">Dinesh Madushanka</a></span>
 </div>
 </section>
@@ -151,6 +194,116 @@ gtag('js', new Date());
 <div class="container-card"><div><span>40 ft High Cube</span><strong>~76 m³</strong></div><div class="track"><i id="bar40hc"></i></div><b id="pct40hc">0.0%</b></div>
 </div>
 <p class="disclaimer">Volume percentage is only a planning reference. CBM alone cannot confirm that cargo will physically fit. Actual loading depends on internal container dimensions, carton dimensions and orientation, stacking restrictions, pallets, weight distribution and other operational constraints.</p>
+</section>
+<section class="panel info" id="worked-example">
+<div class="example-eyebrow">ILLUSTRATIVE WORKED EXAMPLE</div>
+<h2>Worked Example: Solent Marine Exports (Consignment SM-204)</h2>
+<p class="example-intro">
+  The consignment below is an illustrative example created for demonstration (not a real shipment). It shows how <strong>Solent Marine Exports</strong> builds a single shipment volume and weight total from <strong>three distinct carton types</strong> entered in centimetres (cm) and kilograms (kg) at 4 decimal places, and how that same cubic total translates into very different fill percentages across container sizes.
+</p>
+<div class="example-table-wrap">
+<table class="example-table">
+<thead>
+<tr>
+<th>Carton Type (Tool Reference)</th>
+<th>Dimensions (cm)</th>
+<th class="num">Qty</th>
+<th class="num">Gross Wt / Carton</th>
+<th class="num">CBM / Carton</th>
+<th class="num">Total CBM</th>
+<th class="num">Row Gross Weight</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Deck Fittings (<code>Box A: Deck</code>)</td>
+<td>55 × 40 × 30</td>
+<td class="num">160</td>
+<td class="num">14.5 kg</td>
+<td class="num">0.0660 m³</td>
+<td class="num">10.5600 m³</td>
+<td class="num">2,320.0000 kg</td>
+</tr>
+<tr>
+<td>Control Panels (<code>Box B: Panel</code>)</td>
+<td>80 × 50 × 45</td>
+<td class="num">60</td>
+<td class="num">26.0 kg</td>
+<td class="num">0.1800 m³</td>
+<td class="num">10.8000 m³</td>
+<td class="num">1,560.0000 kg</td>
+</tr>
+<tr>
+<td>Cable Reels (<code>Box C: Cable</code>)</td>
+<td>50 × 45 × 36</td>
+<td class="num">75</td>
+<td class="num">18.4 kg</td>
+<td class="num">0.0810 m³</td>
+<td class="num">6.0750 m³</td>
+<td class="num">1,380.0000 kg</td>
+</tr>
+<tr class="totals-row">
+<td>Shipment Total</td>
+<td>3 mixed carton types</td>
+<td class="num">295</td>
+<td class="num">—</td>
+<td class="num">0.0930 m³ avg</td>
+<td class="num">27.4350 m³</td>
+<td class="num">5,260.0000 kg</td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="example-metrics-strip">
+<div class="example-metric-box"><span>Total Cartons</span><strong>295</strong></div>
+<div class="example-metric-box featured"><span>Total CBM</span><strong>27.4350 m³</strong></div>
+<div class="example-metric-box"><span>Total Cubic Feet</span><strong>968.8579 ft³</strong></div>
+<div class="example-metric-box"><span>Total Gross Weight</span><strong>5,260.0000 kg</strong></div>
+<div class="example-metric-box"><span>Average CBM / Carton</span><strong>0.0930 m³</strong></div>
+</div>
+<p class="example-intro">
+  Notice that <strong>Control Panels (Box B)</strong> contribute slightly more cubic volume (<strong>10.8000 m³</strong> across 60 larger boxes) than <strong>Deck Fittings (Box A)</strong> (<strong>10.5600 m³</strong> across 160 smaller boxes), even though Box A makes up over half the carton count. Combined with 75 <strong>Cable Reels (Box C)</strong> at <strong>6.0750 m³</strong>, the consignment totals <strong>27.4350 m³</strong> (<strong>968.8579 ft³</strong>) and <strong>5,260.0000 kg</strong> gross weight — an average of <strong>0.0930 m³</strong> per carton.
+</p>
+<div class="example-container-grid">
+<div class="example-container-card tight">
+<h3>20 ft Standard (~33 m³)</h3>
+<p class="pct">83.1%</p>
+<p>Close to the practical 70%–85% loose-carton stuffing ceiling. Mixed dimensions and any dunnage or palletisation could push this load just beyond a single 20 ft box.</p>
+</div>
+<div class="example-container-card">
+<h3>40 ft Standard (~67 m³)</h3>
+<p class="pct">40.9%</p>
+<p>Leaves over half the nominal volume spare — suitable only if consolidating with compatible cargo or if oversized items dictate container length.</p>
+</div>
+<div class="example-container-card">
+<h3>40 ft High Cube (~76 m³)</h3>
+<p class="pct">36.1%</p>
+<p>Only just over a third full by volume. Choosing a 40 ft High Cube for 27.4350 m³ wastes vertical space unless palletised height requires the extra headroom.</p>
+</div>
+</div>
+<figure class="example-figure">
+<img src="/assets/images/tools/cbm-calculator-worked-example.png" alt="DIXANI CBM Calculator loaded with the illustrative Solent Marine Exports consignment (Box A Deck 55x40x30 cm qty 160 at 14.5 kg, Box B Panel 80x50x45 cm qty 60 at 26 kg, Box C Cable 50x45x36 cm qty 75 at 18.4 kg) showing 295 total cartons, 27.4350 m³, 968.8579 ft³, 5,260.0000 kg gross weight, 0.0930 m³ average per carton and container percentages 83.1% (20 ft), 40.9% (40 ft) and 36.1% (40 ft High Cube)." width="1746" height="2270" loading="lazy"/>
+<figcaption>Actual CBM Calculator output for the illustrative Solent Marine Exports shipment: three mixed carton types summing to 27.4350 m³ (968.8579 ft³) across 295 cartons and 5,260.0000 kg, representing 83.1% of a 20 ft Standard, 40.9% of a 40 ft Standard and 36.1% of a 40 ft High Cube container.</figcaption>
+</figure>
+<p class="example-links-note">
+  Because <strong>83.1%</strong> of a 20 ft Standard container leaves little margin for irregular box sizes, test exact carton fit and axle limits in the <a href="/logistics/container-loading-calculator/" class="example-inline-link">Container Loading Calculator</a> and review practical loading constraints in the <a href="/guides/container-stuffing-load-planning/" class="example-inline-link">Container Stuffing &amp; Load Planning Guide</a>. If booking air or LCL freight, check chargeable weight separately with the <a href="/categories/converters/volumetric-weight-calculator/" class="example-inline-link">Volumetric Weight Calculator</a>, and document carton counts and weights cleanly using the <a href="/templates/warehouse/packing-list/" class="example-inline-link">Packing List Template</a>.
+</p>
+</section>
+<section class="panel info" id="assumptions-limitations">
+<div class="example-eyebrow">SCOPE &amp; LIMITS</div>
+<h2>Assumptions &amp; Limitations</h2>
+<p class="example-intro">
+  The CBM Calculator measures total external carton volume and gross weight across your packing list, but cubic capacity alone does not plan a full container load. Note these seven boundaries before booking transport:
+</p>
+<ul class="assumptions-list">
+<li><strong>Carton volume only — does not confirm physical fit:</strong> Multiplying length × width × height totals external box volume and cannot prove a shipment will load cleanly; internal container clearances, door apertures, carton orientation, stacking rules, pallet bases and weight distribution decide physical fit — check box placement with the <a href="/logistics/container-loading-calculator/" class="example-inline-link">Container Loading Calculator</a>.</li>
+<li><strong>Nominal container volumes are planning references, not usable capacity:</strong> The reference benchmarks (~33 m³ for a 20 ft Standard, ~67 m³ for a 40 ft Standard and ~76 m³ for a 40 ft High Cube) indicate nominal internal space rather than guaranteed stowage; well-matched loose cartons typically fill roughly 70%–85% of nominal volume, and mixed or palletised loads often achieve less.</li>
+<li><strong>Changing a unit reinterprets entered numbers rather than converting them:</strong> Switching the Dimension Unit or Weight Unit dropdown keeps your typed digits unchanged and recalculates using the new unit (so a value of 60 entered in centimetres is treated as 60 metres if switched to metres); select your shipment units before typing or convert existing figures manually.</li>
+<li><strong>Gross weight and volume must be evaluated together:</strong> Dense cargo can hit a container's payload limit, road-haulage weight cap or Verified Gross Mass (VGM) ceiling long before reaching 100% CBM, so review total gross weight alongside cubic volume on every consignment.</li>
+<li><strong>CBM is not volumetric (chargeable) weight:</strong> Air, express courier and many consolidators convert external dimensions into chargeable weight using carrier-specific divisors rather than billing directly on cubic metres — use the <a href="/categories/converters/volumetric-weight-calculator/" class="example-inline-link">Volumetric Weight Calculator</a> when pricing by chargeable weight.</li>
+<li><strong>Mixed units across rows are not detected:</strong> One global Dimension Unit and one Weight Unit apply to every row in the Carton Types table; combining imperial and metric figures from different supplier packing lists in the same shipment will distort all totals without triggering an alert.</li>
+<li><strong>Empty rows are ignored and incomplete rows hold back totals:</strong> Completely blank carton rows add nothing to the summary, whereas a half-entered row (missing a dimension or whole-number quantity) triggers a warning and withholds shipment totals until completed or removed; total gross weight is also withheld unless every active carton type has a weight entered.</li>
+</ul>
 </section>
 <section class="panel info">
 <div class="eyebrow">HOW IT WORKS</div><h2>How CBM is calculated</h2>
