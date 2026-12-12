@@ -25,7 +25,37 @@ gtag('js', new Date());
 <meta name="twitter:card" content="summary_large_image"/>
 <meta name="twitter:title" content="Pallet Calculator with Visual Layout | DIXANI"/>
 <meta name="twitter:description" content="Free pallet calculator with visual layout. Calculate cartons per layer, layers per pallet, cartons per pallet, pallets required, loaded height and pallet utilization."/>
-<meta name="twitter:image" content="https://dixani.com/assets/images/dixani-social-preview.png"/><link href="../../assets/css/pallet-calculator.css" rel="stylesheet"/><link href="/assets/css/site-consistency.css?v=5629ce5597" rel="stylesheet"/><!-- schema:generated -->
+<meta name="twitter:image" content="https://dixani.com/assets/images/dixani-social-preview.png"/><link href="../../assets/css/pallet-calculator.css" rel="stylesheet"/><link href="/assets/css/site-consistency.css?v=5629ce5597" rel="stylesheet"/>
+<style>
+.example-eyebrow{font-size:12px;font-weight:900;letter-spacing:.08em;text-transform:uppercase;color:#2563eb;margin-bottom:6px}
+.example-intro{color:#475569;font-size:15px;line-height:1.65;margin:0 0 18px}
+.example-table-wrap{overflow-x:auto;margin:16px 0 20px;border:1px solid #e2e8f0;border-radius:14px}
+.example-table{width:100%;min-width:520px;border-collapse:collapse;font-size:14px;background:#fff}
+.example-table th,.example-table td{padding:11px 14px;text-align:left;border-bottom:1px solid #e2e8f0}
+.example-table th{background:#f8fafc;font-weight:800;color:#475569;font-size:12px;letter-spacing:.02em}
+.example-table tr:last-child td{border-bottom:none}
+.example-table td.num,.example-table th.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.orientation-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:18px 0}
+.orientation-box{background:#f8fafc;border:1px solid #e2e8f0;border-radius:14px;padding:18px}
+.orientation-box.winner{background:#eff6ff;border-color:#bfdbfe}
+.orientation-box h3{margin:0 0 8px;font-size:16px;color:#0f172a}
+.orientation-box p{margin:6px 0;font-size:14px;color:#334155;line-height:1.55}
+.volume-contrast{background:#f8fafc;border:1px solid #e2e8f0;border-left:4px solid #2563eb;border-radius:12px;padding:16px 18px;margin:18px 0}
+.volume-contrast h3{margin:0 0 8px;font-size:16px;color:#0f172a}
+.volume-contrast p{margin:6px 0;font-size:14.5px;color:#334155;line-height:1.6}
+.volume-contrast p:last-child{margin-bottom:0}
+.example-figure{margin:20px 0 0;background:#f8fafc;border:1px solid #e2e8f0;border-radius:14px;padding:14px}
+.example-figure img{display:block;width:100%;height:auto;border-radius:8px;border:1px solid #e2e8f0}
+.example-figure figcaption{margin-top:10px;font-size:13px;color:#64748b;line-height:1.5}
+.example-links-note{margin:16px 0 0;font-size:14.5px;color:#475569;line-height:1.65}
+.example-inline-link{color:#2563eb;text-decoration:underline;font-weight:600}
+.example-inline-link:hover{color:#1d4ed8}
+.assumptions-list{margin:14px 0 0;padding-left:20px;color:#0f172a;font-size:15px;line-height:1.65}
+.assumptions-list li{margin-bottom:10px}
+.assumptions-list li:last-child{margin-bottom:0}
+@media(max-width:700px){.orientation-grid{grid-template-columns:1fr}}
+</style>
+<!-- schema:generated -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -81,7 +111,7 @@ gtag('js', new Date());
     and pallets required, with a visual carton formation and layer-stack plan.</p>
 <div class="guide-meta guide-meta-center">
 <span><strong>Published:</strong> August 20, 2026</span>
-<span><strong>Last updated:</strong> October 19, 2026</span>
+<span><strong>Last updated:</strong> December 12, 2026</span>
 <span><strong>By:</strong> <a href="/author/dinesh-madushanka/">Dinesh Madushanka</a></span>
 </div></section>
 <section class="card"><div class="head"><div><h2>Pallet &amp; Carton Inputs</h2><p>Enter all dimensions using one consistent unit.</p></div><button id="sample">Load Sample</button></div>
@@ -91,6 +121,93 @@ gtag('js', new Date());
 <div class="note"><b>Method:</b> DIXANI tests 0° and 90° simple-grid orientations and visualizes the better arrangement.</div><div class="warn" hidden="" id="warn"></div><div class="actions"><button class="primary" id="calc">Calculate Pallet</button><button class="danger" id="clear">Clear All</button></div></section>
 <section class="card"><div class="head"><div><h2>Pallet Results</h2><p>Estimated configuration from your dimensions.</p></div><b class="pill" id="orientation">—</b></div><div class="results"><div class="result featured"><small>Cartons / Layer</small><strong id="perLayer">—</strong></div><div class="result"><small>Layers / Pallet</small><strong id="layers">—</strong></div><div class="result featured"><small>Cartons / Pallet</small><strong id="perPallet">—</strong></div><div class="result"><small>Pallets Required</small><strong id="pallets">—</strong></div><div class="result"><small>Full Pallets</small><strong id="full">—</strong></div><div class="result"><small>Cartons on Last Pallet</small><strong id="last">—</strong></div></div><div class="dark"><div><small>Loaded Height</small><strong id="height">—</strong></div><div><small>Footprint Utilization</small><strong id="util">—</strong></div><div><small>Loaded Pallet CBM (incl. pallet)</small><strong id="cbm">—</strong></div></div></section>
 <section class="card"><div class="head"><div><h2>Visual Pallet Layout</h2><p>Dynamic simple-grid visualization based on the selected arrangement.</p></div><b class="pill">VISUAL PLAN</b></div><div class="visual-grid"><div class="visual-card"><h3>Top View — Layer Formation</h3><div class="visual empty" id="topView">No layout yet</div><div class="stats"><span id="formation">—</span><span id="layerCount">—</span></div></div><div class="visual-card"><h3>Side View — Layer Stack</h3><div class="visual empty" id="sideView">No stack yet</div><div class="stats"><span id="stackCount">—</span><span id="heightLabel">—</span></div></div></div><p class="disclaimer">Visual planning guide only. It does not perform advanced mixed-orientation/bin-packing optimization or assess load stability, carton strength or pallet weight limits.</p></section>
+<section class="card" id="worked-example">
+<div class="example-eyebrow">ILLUSTRATIVE WORKED EXAMPLE</div>
+<h2>Worked Example: Clyde Valley Beverage Distributors (Dispatch CV-318)</h2>
+<p class="example-intro">
+  The scenario below is an illustrative example created for demonstration (not a real warehouse case). It shows how <strong>Clyde Valley Beverage Distributors</strong> plans palletisation for <strong>315</strong> identical beverage cases onto standard <strong>120 × 80 cm</strong> Euro pallets with <strong>90° carton rotation enabled</strong>, why orientation shifts the pallet count by two full positions, and how Loaded Pallet CBM differs from carton-only volume.
+</p>
+<div class="example-table-wrap">
+<table class="example-table">
+<thead>
+<tr>
+<th>Palletisation Input</th>
+<th class="num">Value Entered</th>
+<th>Operational Basis</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Carton Dimensions (L × W × H)</td>
+<td class="num">38 × 29 × 24 cm</td>
+<td>Rigid upright cases placed in standard orientation or rotated 90°</td>
+</tr>
+<tr>
+<td>Pallet Footprint (L × W)</td>
+<td class="num">120 × 80 cm</td>
+<td>Euro pallet footprint with zero allowed overhang</td>
+</tr>
+<tr>
+<td>Maximum Loaded Height &amp; Empty Pallet Height</td>
+<td class="num">165 cm / 14 cm</td>
+<td>151 cm net stacking height available above the 14 cm wooden base</td>
+</tr>
+<tr>
+<td>Total Cartons &amp; Rotation Option</td>
+<td class="num">315 cartons (90° ON)</td>
+<td>Compares 0° normal and 90° rotated rectangular grids</td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="orientation-grid">
+<div class="orientation-box">
+<h3>0° Normal Orientation</h3>
+<p><strong>Grid Fit:</strong> ⌊120 ÷ 38⌋ × ⌊80 ÷ 29⌋ = 3 × 2</p>
+<p><strong>Cartons / Layer:</strong> 6 cartons</p>
+<p><strong>Footprint Utilisation:</strong> 68.88% (6,612 ÷ 9,600 cm²)</p>
+<p><strong>Pallet Capacity &amp; Count:</strong> 36 cartons/pallet → 9 pallets required</p>
+</div>
+<div class="orientation-box winner">
+<h3>90° Rotated Orientation (Selected)</h3>
+<p><strong>Grid Fit:</strong> ⌊120 ÷ 29⌋ × ⌊80 ÷ 38⌋ = 4 × 2</p>
+<p><strong>Cartons / Layer:</strong> 8 cartons</p>
+<p><strong>Footprint Utilisation:</strong> 91.83% (8,816 ÷ 9,600 cm²)</p>
+<p><strong>Pallet Capacity &amp; Count:</strong> 48 cartons/pallet → 7 pallets required (saves 2 pallets)</p>
+</div>
+</div>
+<p class="example-intro">
+  With <strong>151 cm</strong> of stacking clearance above the <strong>14 cm</strong> empty pallet (<code>165 − 14</code>), <strong>6 layers</strong> fit (<code>⌊151 ÷ 24⌋ = 6</code>), giving a <strong>Loaded Height of 158.00 cm</strong> (<code>14 + 6 × 24</code>). Selecting the 90° rotated grid lifts capacity to <strong>48 cartons per pallet</strong> (<code>8 × 6</code>), so the 315-carton dispatch requires <strong>7 pallets</strong>: <strong>6 full pallets</strong> (288 cartons) plus <strong>27 cartons on the last pallet</strong>.
+</p>
+<div class="volume-contrast">
+<h3>Loaded Pallet CBM (Envelope) vs Carton-Only Volume</h3>
+<p><strong>Loaded Pallet CBM (incl. pallet): 1.52 m³</strong> — computed as the outer unit-load envelope (<code>1.20 m × 0.80 m × 1.58 m = 1.5168 m³</code>). This intentionally includes the empty pallet base (<code>1.20 × 0.80 × 0.14 = 0.1344 m³</code>), the stacked cartons, and <code>0.1129 m³</code> of perimeter air gaps across all 6 layers.</p>
+<p><strong>Carton-Only Volume (48 cartons on a full pallet): 1.27 m³</strong> — calculated strictly from box exteriors (<code>48 × 0.38 × 0.29 × 0.24 = 1.2695 m³</code>, or <code>8.33 m³</code> across all 315 cartons). Use <strong>1.52 m³</strong> when sizing palletised lorry, container or racking space, and use the <a href="/logistics/cbm-calculator/" class="example-inline-link">CBM Calculator</a> when you need carton-only volume excluding pallets and gaps.</p>
+</div>
+<figure class="example-figure">
+<img src="/assets/images/tools/pallet-calculator-worked-example.png" alt="DIXANI Pallet Calculator loaded with the illustrative Clyde Valley Beverage Distributors dispatch (38x29x24 cm cartons, 120x80 cm Euro pallet, 165 cm max height, 14 cm empty pallet, 315 cartons, 90 degree rotation allowed) showing 90° ROTATED selection, 8 cartons/layer, 6 layers, 48 cartons/pallet, 7 pallets required (6 full plus 27 on last), 158.00 cm loaded height, 91.83% footprint utilization, 1.52 m³ Loaded Pallet CBM and top/side layer diagrams." width="1746" height="3155" loading="lazy"/>
+<figcaption>Actual Pallet Calculator output and visual layer-stack plan for the illustrative Clyde Valley Beverage Distributors dispatch: 4 × 2 rotated grid (8 cartons/layer × 6 layers = 48/pallet), 7 pallets total (6 full + 27 cartons on last), 158.00 cm loaded height, 91.83% footprint utilisation and 1.52 m³ Loaded Pallet CBM.</figcaption>
+</figure>
+<p class="example-links-note">
+  To compare carton-only freight volume without pallet bases or air gaps, open the companion <a href="/logistics/cbm-calculator/" class="example-inline-link">CBM Calculator</a>. Once pallet count is confirmed, plan racking bay allocation and zone headroom with the <a href="/guides/warehouse-space-utilization/" class="example-inline-link">Warehouse Space Utilization Guide</a>, and record carton and pallet counts on a <a href="/templates/warehouse/packing-list/" class="example-inline-link">Packing List Template</a> before dispatch.
+</p>
+</section>
+<section class="card" id="assumptions-limitations">
+<div class="example-eyebrow">SCOPE &amp; LIMITS</div>
+<h2>Assumptions &amp; Limitations</h2>
+<p class="example-intro">
+  The Pallet Calculator builds a dimensional unit-load estimate so you can size pallet counts and visual formations quickly. Before issuing a warehouse stacking standard, check these seven operational boundaries:
+</p>
+<ul class="assumptions-list">
+<li><strong>Loaded Pallet CBM is intentionally envelope volume, not carton-only volume:</strong> The tool multiplies <code>pallet length × pallet width × total loaded height</code> — including the empty pallet height, the stacked cartons and the air gaps inside the outer footprint — because storage bays and freight decks reserve that full cuboid; to calculate net carton volume without pallets or gaps, use the <a href="/logistics/cbm-calculator/" class="example-inline-link">CBM Calculator</a>.</li>
+<li><strong>Simple rectangular grid in 0° and 90° orientations only:</strong> Each layer places all cartons facing the same way along either the normal (0°) or rotated (90°) axis; the model does not generate mixed-orientation pinwheel layers, brick-bonded interlocking ties or algorithmic bin-packing optimisation.</li>
+<li><strong>No assessment of load stability, carton strength or pallet weight limits:</strong> Capacity is governed strictly by length, width and height — check safe working pallet ratings, racking beam capacities, forklift limits, bottom-layer crush strength and stretch-wrap containment separately.</li>
+<li><strong>Cartons are assumed to remain inside the pallet footprint:</strong> No overhang allowance is built into the grid unless you increase the entered pallet dimensions intentionally, and unplanned overhang increases edge-crush damage and tipping risk.</li>
+<li><strong>Maximum loaded height must clear physical bottlenecks:</strong> Because empty pallet height is counted inside total loaded height, confirm that the final figure passes warehouse beam clearances, dock doors, tail-lifts, container door apertures and customer height caps.</li>
+<li><strong>Uniform upright carton geometry is assumed:</strong> All cartons in the dispatch are treated as identical in size and stacked upright with their entered height vertical, rather than mixing different SKUs on one pallet or laying boxes on their sides.</li>
+<li><strong>Visual diagrams are a planning guide, not a floor loading instruction:</strong> Top-view and side-view plans show the calculated rectangular arrangement for planning pallet counts and storage footprints, and should be physically trial-built before standardising recurring loads.</li>
+</ul>
+</section>
 <section class="card">
 <h2>Pallet Calculation Example</h2>
 <p>
