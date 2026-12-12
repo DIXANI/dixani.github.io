@@ -34,7 +34,8 @@ gtag('js', new Date());
 <meta name="twitter:description" content="Free safety stock calculator using simple and service-level methods. Estimate buffer inventory from demand, lead time and service level to reduce stockout risk."/>
 <meta name="twitter:image" content="https://dixani.com/assets/images/dixani-social-preview.png"/>
 <link href="../../assets/css/safety-stock.css" rel="stylesheet"/>
-<link href="/assets/css/site-consistency.css?v=5629ce5597" rel="stylesheet"/><!-- schema:generated -->
+<link href="/assets/css/site-consistency.css?v=5629ce5597" rel="stylesheet"/>
+<style>.example-eyebrow{display:inline-block;font-size:11px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:#2563eb;background:#eff6ff;border:1px solid #bfdbfe;border-radius:999px;padding:4px 10px;margin-bottom:10px}.example-intro{color:#334155;margin:10px 0 18px;max-width:860px;line-height:1.65}.method-compare-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin:18px 0}.method-box{background:#f8fafc;border:1px solid #e2e8f0;border-radius:16px;padding:20px}.method-box.adv{background:#eff6ff;border-color:#bfdbfe}.method-box h3{margin:0 0 10px;font-size:17px;color:#0f172a}.method-box p{margin:0 0 10px;font-size:14px;color:#334155;line-height:1.65}.method-box p:last-child{margin-bottom:0}.example-table-wrap{overflow-x:auto;max-width:100%;min-width:0;border:1px solid #e2e8f0;border-radius:14px;margin:18px 0;-webkit-overflow-scrolling:touch}.example-table{border-collapse:collapse;width:100%;min-width:640px;font-size:13px}.example-table th{background:#f8fafc;color:#475569;font-size:11px;text-transform:uppercase;letter-spacing:.035em;text-align:left;padding:10px;border-bottom:1px solid #e2e8f0;white-space:nowrap}.example-table td{padding:9px 10px;border-bottom:1px solid #e2e8f0;color:#1e293b}.example-table tr:last-child td{border-bottom:0}.example-table td.num,.example-table th.num{text-align:right;white-space:nowrap}.example-figure{margin:22px 0 14px}.example-figure img{display:block;width:100%;height:auto;border:1px solid #e2e8f0;border-radius:14px;box-shadow:0 8px 24px rgba(15,23,42,.06)}.example-figure figcaption{margin-top:10px;font-size:13px;color:#64748b}.example-links-note{margin:16px 0 0;font-size:14px;color:#334155;line-height:1.65}.example-inline-link{color:#2563eb;text-decoration:underline;font-weight:600}.assumptions-list{margin:16px 0 0;padding-left:20px;display:grid;gap:12px}.assumptions-list li{color:#334155;font-size:14px;line-height:1.65}@media(max-width:700px){.method-compare-grid{grid-template-columns:1fr}}</style><!-- schema:generated -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -95,7 +96,7 @@ gtag('js', new Date());
     when demand or supplier lead times vary unexpectedly.</p>
 <div class="guide-meta guide-meta-center">
 <span><strong>Published:</strong> August 19, 2026</span>
-<span><strong>Last updated:</strong> October 20, 2026</span>
+<span><strong>Last updated:</strong> December 12, 2026</span>
 <span><strong>By:</strong> <a href="/author/dinesh-madushanka/">Dinesh Madushanka</a></span>
 </div>
 </section>
@@ -149,6 +150,63 @@ gtag('js', new Date());
 <div class="result"><small id="m2label">Average Lead-Time Demand</small><strong id="m2">0.00</strong></div>
 </div>
 <div class="note"><h3 id="noteTitle">Enter your inventory data</h3><p id="noteText">DIXANI will estimate the safety-stock buffer.</p></div>
+</section>
+<section class="card" id="worked-example" aria-labelledby="workedExampleHeading">
+<span class="example-eyebrow">ILLUSTRATIVE EXAMPLE</span>
+<h2 id="workedExampleHeading">Worked Example: Midland Filtration Supplies (Cartridge Filter Element, SKU MF-620)</h2>
+<p class="example-intro">The scenario below is an <strong>illustrative example</strong> created to show how the Simple and Advanced methods produce very different buffer figures on the same SKU, and how raising the target service level adds working-capital cost. Suppose Midland Filtration Supplies holds <strong>Cartridge Filter Element (<code>MF-620</code>)</strong> with an average daily usage of <strong>48 units</strong>, a maximum daily usage of <strong>66 units</strong>, an average supplier lead time of <strong>16 days</strong>, a longest recorded lead time of <strong>20 days</strong>, and a daily demand standard deviation (σ) of <strong>12 units</strong>.</p>
+<div class="method-compare-grid">
+<div class="method-box">
+<h3>Simple Method (worst-case range)</h3>
+<p><strong>Calculation:</strong> <code>(66 × 20) − (48 × 16) = 1,320.00 − 768.00</code> = <strong>552.00 buffer units</strong>.</p>
+<p><strong>Buffer coverage:</strong> <code>552.00 ÷ 48</code> = <strong>11.50 days</strong> of average usage.</p>
+<p>Because it multiplies maximum daily usage by maximum lead time simultaneously, the Simple Method builds a heavy cushion that absorbs both a 37.5% demand spike and a 4-day supplier delay at once.</p>
+</div>
+<div class="method-box adv">
+<h3>Advanced Method (95% service level, Z = 1.645)</h3>
+<p><strong>Calculation:</strong> <code>1.645 × 12 × √16 = 1.645 × 12 × 4</code> = <strong>78.96 buffer units</strong>.</p>
+<p><strong>Buffer coverage:</strong> <code>78.96 ÷ 48</code> = <strong>1.65 days</strong> of average usage.</p>
+<p>The Advanced Method models measured demand variability across a fixed 16-day lead time, producing a much leaner buffer whenever supplier delivery times stay dependable.</p>
+</div>
+</div>
+<h3>Service-level sensitivity check (95% vs. 99% on SKU MF-620)</h3>
+<p>Keeping daily demand standard deviation at <strong>12 units</strong>, average lead time at <strong>16 days</strong> and average daily usage at <strong>48 units</strong>, raising the target cycle service level from 95% to 99% shows the exact stock cost of chasing fewer stockouts:</p>
+<div class="example-table-wrap" role="region" aria-label="Service-level comparison for MF-620 under the Advanced Method" tabindex="0">
+<table class="example-table">
+<thead>
+<tr>
+<th scope="col">Target Service Level</th>
+<th scope="col" class="num">Z-Score</th>
+<th scope="col">Formula (Z × σ × √Lead Time)</th>
+<th scope="col" class="num">Safety Stock</th>
+<th scope="col" class="num">Buffer Coverage</th>
+</tr>
+</thead>
+<tbody>
+<tr><td><strong>95%</strong> (working stock)</td><td class="num">1.645</td><td>1.645 × 12 × √16</td><td class="num">78.96 units</td><td class="num">1.65 days</td></tr>
+<tr><td><strong>99%</strong> (high-priority stock)</td><td class="num">2.326</td><td>2.326 × 12 × √16</td><td class="num">111.65 units</td><td class="num">2.33 days</td></tr>
+<tr><td><strong>Incremental cost (+4% service)</strong></td><td class="num">+0.681</td><td>Extra buffer required</td><td class="num">+32.69 units (+41.4%)</td><td class="num">+0.68 days</td></tr>
+</tbody>
+</table>
+</div>
+<figure class="example-figure">
+<img src="/assets/images/tools/safety-stock-worked-example.png" alt="DIXANI Safety Stock Calculator showing the illustrative Midland Filtration Supplies MF-620 inputs and results across both tabs: Simple Method yielding 552.00 buffer units (11.50 days coverage, 1,320.00 max vs 768.00 average lead-time demand) and Advanced Method at 95% service level yielding 78.96 buffer units (1.65 days coverage, Z-score 1.65, standard deviation 12.00)" width="1722" height="2736" loading="lazy"/>
+<figcaption>Actual output captured from the DIXANI Safety Stock Calculator for SKU MF-620 across both the Simple Method (top) and the Advanced Method at 95% service level (bottom).</figcaption>
+</figure>
+<p class="example-links-note">To understand why fixed lead time versus variable supplier delivery times changes the buffer — including the two-factor formula when lead times move — read our <a class="example-inline-link" href="/guides/safety-stock-explained/">safety stock explained guide</a>. Once you have chosen the right buffer, pass it into the <a class="example-inline-link" href="/inventory/reorder-point/">Reorder Point Calculator</a> to set your order trigger, and maintain agreed buffer levels alongside current stock and open orders in the <a class="example-inline-link" href="/templates/inventory/reorder-level-tracker/">Reorder Level Tracker template</a>.</p>
+</section>
+<section class="card" id="assumptions-limitations" aria-labelledby="assumptionsHeading">
+<h2 id="assumptionsHeading">Assumptions &amp; limitations</h2>
+<p>Both tabs simplify real supply-chain risk in different ways; check these boundaries before locking a safety-stock figure into your ERP or purchasing sheet:</p>
+<ul class="assumptions-list">
+<li><strong>Simple Method is sensitive to outliers:</strong> Because it multiplies worst-case daily usage by worst-case lead time, a single abnormal peak week or one exceptional courier delay can inflate the buffer far beyond everyday need.</li>
+<li><strong>Advanced Method assumes normally distributed demand:</strong> The Z-score formula relies on roughly symmetric daily demand around the mean and a standard deviation calculated from representative, unclipped sales history (not suppressed by prior stockouts).</li>
+<li><strong>Fixed lead time in the Advanced Method:</strong> The Advanced tab varies demand only and assumes the entered lead time is punctual. If your supplier regularly delivers late, either account for lead-time variance using the two-factor method in our <a class="example-inline-link" href="/guides/safety-stock-explained/">safety stock guide</a> or cross-check against the Simple Method.</li>
+<li><strong>Square-root scaling assumes independent periods:</strong> Multiplying by <code>√Lead Time</code> assumes random day-to-day fluctuations cancel out over time; consecutive trending weeks or seasonal build-ups accumulate faster than the square root predicts.</li>
+<li><strong>A buffer quantity, not an order trigger:</strong> Safety stock states how much cushion to hold, not when to place a purchase order — combine it with expected lead-time usage in the <a class="example-inline-link" href="/inventory/reorder-point/">Reorder Point Calculator</a> to compute your actual trigger level.</li>
+<li><strong>Item criticality and physical limits are excluded:</strong> Neither method differentiates between high-margin A items and low-priority C spares, nor does it check shelf life, pallet slot capacity or supplier minimum order quantities.</li>
+<li><strong>Requires scheduled review:</strong> Whenever customer demand shifts, a supplier's on-time performance slips, or warehouse space tightens, recalculate your buffers rather than leaving historical parameters unchanged.</li>
+</ul>
 </section>
 <section class="card">
 
