@@ -26,7 +26,8 @@ gtag('js', new Date());
 <meta name="twitter:card" content="summary_large_image"/>
 <meta name="twitter:title" content="Days Inventory Outstanding (DIO) Calculator | DIXANI"/>
 <meta name="twitter:description" content="Free Days Inventory Outstanding calculator to calculate DIO, average inventory, inventory turnover, daily COGS and compare current inventory with a target DIO scenario."/>
-<meta name="twitter:image" content="https://dixani.com/assets/images/dixani-social-preview.png"/><link href="../../assets/css/dio-calculator.css" rel="stylesheet"/><link href="/assets/css/site-consistency.css?v=5629ce5597" rel="stylesheet"/><!-- schema:generated -->
+<meta name="twitter:image" content="https://dixani.com/assets/images/dixani-social-preview.png"/><link href="../../assets/css/dio-calculator.css" rel="stylesheet"/><link href="/assets/css/site-consistency.css?v=5629ce5597" rel="stylesheet"/>
+<style>.example-eyebrow{display:inline-block;font-size:11px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:#2563eb;background:#eff6ff;border:1px solid #bfdbfe;border-radius:999px;padding:4px 10px;margin-bottom:10px}.example-intro{color:#334155;margin:10px 0 18px;max-width:860px;line-height:1.65}.dio-compare-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin:18px 0}.dio-box{background:#f8fafc;border:1px solid #e2e8f0;border-radius:16px;padding:20px}.dio-box.target{background:#f0fdf4;border-color:#bbf7d0}.dio-box h3{margin:0 0 10px;font-size:17px;color:#0f172a}.dio-box p{margin:0 0 10px;font-size:14px;color:#334155;line-height:1.65}.dio-box p:last-child{margin-bottom:0}.example-table-wrap{overflow-x:auto;max-width:100%;min-width:0;border:1px solid #e2e8f0;border-radius:14px;margin:18px 0;-webkit-overflow-scrolling:touch}.example-table{border-collapse:collapse;width:100%;min-width:640px;font-size:13px}.example-table th{background:#f8fafc;color:#475569;font-size:11px;text-transform:uppercase;letter-spacing:.035em;text-align:left;padding:10px;border-bottom:1px solid #e2e8f0;white-space:nowrap}.example-table td{padding:9px 10px;border-bottom:1px solid #e2e8f0;color:#1e293b}.example-table tr:last-child td{border-bottom:0}.example-table td.num,.example-table th.num{text-align:right;white-space:nowrap}.example-figure{margin:22px 0 14px}.example-figure img{display:block;width:100%;height:auto;border:1px solid #e2e8f0;border-radius:14px;box-shadow:0 8px 24px rgba(15,23,42,.06)}.example-figure figcaption{margin-top:10px;font-size:13px;color:#64748b}.example-links-note{margin:16px 0 0;font-size:14px;color:#334155;line-height:1.65}.example-inline-link{color:#2563eb;text-decoration:underline;font-weight:600}.assumptions-list{margin:16px 0 0;padding-left:20px;display:grid;gap:12px}.assumptions-list li{color:#334155;font-size:14px;line-height:1.65}@media(max-width:700px){.dio-compare-grid{grid-template-columns:1fr}}</style><!-- schema:generated -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -83,7 +84,7 @@ gtag('js', new Date());
     inventory is held and compare current inventory with a target DIO scenario</p>
 <div class="guide-meta guide-meta-center">
 <span><strong>Published:</strong> August 19, 2026</span>
-<span><strong>Last updated:</strong> November 15, 2026</span>
+<span><strong>Last updated:</strong> December 12, 2026</span>
 <span><strong>By:</strong> <a href="/author/dinesh-madushanka/">Dinesh Madushanka</a></span>
 </div></section>
 <section class="card"><div class="top"><div><h2>Inventory &amp; COGS</h2><p>Choose how to provide average inventory.</p></div><button id="example" type="button">Load Example</button></div><div class="tabs"><button class="active" id="beTab" type="button">Beginning + Ending</button><button id="avgTab" type="button">Direct Average Inventory</button></div><div class="formula" id="formula"><b>DIO Formula:</b> ((Beginning + Ending) ÷ 2 ÷ COGS) × Period Days</div><div class="grid">
@@ -109,7 +110,65 @@ gtag('js', new Date());
 <option value="MXN">MXN</option>
 </select></label></div><div class="warning" hidden="" id="warning"></div><div class="actions"><button class="primary" id="calculate" type="button">Calculate DIO</button><button id="clear" type="button">Clear</button></div></section>
 <section class="card"><div class="top"><div><h2>Current Inventory Performance</h2><p>DIO and supporting inventory metrics.</p></div><b class="pill" id="mode">BEGINNING + ENDING</b></div><div class="results"><div class="result featured"><small>Days Inventory Outstanding</small><strong id="dio">—</strong></div><div class="result"><small>Average Inventory</small><strong id="avgResult">—</strong></div><div class="result"><small>Inventory Turnover</small><strong id="turnover">—</strong></div><div class="result"><small>Daily COGS</small><strong id="daily">—</strong></div></div><div class="note"><h3 id="noteTitle">Enter your inventory data</h3><p id="noteText">DIXANI will calculate DIO and supporting inventory metrics.</p></div></section>
-<section class="card"><div class="top"><div><h2>Target DIO Scenario</h2><p>Compare current inventory with inventory implied by your target DIO.</p></div><b class="pill green">PLANNING SCENARIO</b></div><div class="compare"><div><span>Current DIO</span><strong id="currentLabel">—</strong><i><em id="currentBar"></em></i></div><div><span>Target DIO</span><strong id="targetLabel">—</strong><i><em class="targetbar" id="targetBar"></em></i></div></div><div class="scenario"><div class="result"><small>Target Inventory</small><strong id="targetInv">—</strong></div><div class="result featured"><small id="diffLabel">Inventory Difference</small><strong id="difference">—</strong></div><div class="result"><small>DIO Difference</small><strong id="dioDiff">—</strong></div></div><p class="disclaimer">This is a planning estimate, not guaranteed cash savings. It does not account for service levels, supplier constraints, seasonality or item-level requirements.</p></section><section class="card">
+<section class="card"><div class="top"><div><h2>Target DIO Scenario</h2><p>Compare current inventory with inventory implied by your target DIO.</p></div><b class="pill green">PLANNING SCENARIO</b></div><div class="compare"><div><span>Current DIO</span><strong id="currentLabel">—</strong><i><em id="currentBar"></em></i></div><div><span>Target DIO</span><strong id="targetLabel">—</strong><i><em class="targetbar" id="targetBar"></em></i></div></div><div class="scenario"><div class="result"><small>Target Inventory</small><strong id="targetInv">—</strong></div><div class="result featured"><small id="diffLabel">Inventory Difference</small><strong id="difference">—</strong></div><div class="result"><small>DIO Difference</small><strong id="dioDiff">—</strong></div></div><p class="disclaimer">This is a planning estimate, not guaranteed cash savings. It does not account for service levels, supplier constraints, seasonality or item-level requirements.</p></section>
+<section class="card" id="worked-example" aria-labelledby="workedExampleHeading">
+<span class="example-eyebrow">ILLUSTRATIVE EXAMPLE</span>
+<h2 id="workedExampleHeading">Worked Example: Thames Valley Catering Equipment (Current vs. Target DIO Scenario)</h2>
+<p class="example-intro">The scenario below is an <strong>illustrative example</strong> created to demonstrate how Days Inventory Outstanding works both as a diagnostic metric and as a working-capital planning lever, not a real company case. Suppose Thames Valley Catering Equipment reviews a <strong>365-day year</strong> in British Pounds (GBP) with Cost of Goods Sold (COGS) of <strong>GBP 949,000</strong>, opening inventory of <strong>GBP 212,000</strong>, closing inventory of <strong>GBP 235,200</strong>, and a management goal to tighten holding time to a <strong>68-day target DIO</strong>.</p>
+<div class="dio-compare-grid">
+<div class="dio-box">
+<h3>Current inventory performance</h3>
+<p><strong>Average Inventory:</strong> <code>(GBP 212,000 + GBP 235,200) ÷ 2</code> = <strong>GBP 223,600.00</strong>.</p>
+<p><strong>Daily COGS:</strong> <code>GBP 949,000 ÷ 365</code> = <strong>GBP 2,600.00/day</strong>.</p>
+<p><strong>Current DIO &amp; Turnover:</strong> <code>(223,600 ÷ 949,000) × 365</code> = <strong>86.00 days</strong>, equivalent to an inventory turnover ratio of <strong>4.24×</strong>.</p>
+</div>
+<div class="dio-box target">
+<h3>Target DIO planning scenario (68 days)</h3>
+<p><strong>Target Inventory:</strong> <code>GBP 2,600.00/day × 68 days</code> = <strong>GBP 176,800.00</strong>.</p>
+<p><strong>Potential Inventory Reduction:</strong> <code>GBP 223,600.00 − GBP 176,800.00</code> = <strong>GBP 46,800.00</strong> (a <strong>20.9%</strong> lower average stock holding).</p>
+<p><strong>DIO Difference:</strong> Shaving <strong>18.00 days</strong> off holding cover highlights £46,800 of stock headroom — signalling where slower SKUs should be reviewed before buying more.</p>
+</div>
+</div>
+<div class="example-table-wrap" role="region" aria-label="Thames Valley Catering Equipment current vs target DIO breakdown" tabindex="0">
+<table class="example-table">
+<thead>
+<tr>
+<th scope="col">Metric (365-Day Period)</th>
+<th scope="col">Formula / Basis</th>
+<th scope="col" class="num">Current Baseline</th>
+<th scope="col" class="num">Target Scenario (68d)</th>
+</tr>
+</thead>
+<tbody>
+<tr><td>Cost of Goods Sold (COGS)</td><td>Annual cost of stock sold</td><td class="num">GBP 949,000.00</td><td class="num">GBP 949,000.00</td></tr>
+<tr><td>Daily COGS</td><td>GBP 949,000 ÷ 365</td><td class="num">GBP 2,600.00/day</td><td class="num">GBP 2,600.00/day</td></tr>
+<tr><td>Average Inventory Held</td><td>Current avg vs. Daily COGS × 68</td><td class="num">GBP 223,600.00</td><td class="num">GBP 176,800.00</td></tr>
+<tr><td><strong>Days Inventory Outstanding (DIO)</strong></td><td>(Average Inventory ÷ COGS) × 365</td><td class="num"><strong>86.00 days</strong></td><td class="num"><strong>68.00 days</strong></td></tr>
+<tr><td>Inventory Turnover Ratio</td><td>COGS ÷ Average Inventory</td><td class="num">4.24×</td><td class="num">5.37×</td></tr>
+<tr><td><strong>Implied Inventory Difference</strong></td><td>Current Avg − Target Inventory</td><td class="num">—</td><td class="num"><strong>GBP 46,800.00 reduction</strong></td></tr>
+</tbody>
+</table>
+</div>
+<figure class="example-figure">
+<img src="/assets/images/tools/dio-calculator-worked-example.png" alt="DIXANI Days Inventory Outstanding Calculator showing the illustrative Thames Valley Catering Equipment dataset in GBP: Current DIO 86.00 days, Average Inventory GBP 223,600.00, Inventory Turnover 4.24x, Daily COGS GBP 2,600.00/day, Target Inventory GBP 176,800.00, Potential Inventory Reduction GBP 46,800.00, and DIO Difference 18.00 days" width="1722" height="2014" loading="lazy"/>
+<figcaption>Actual output captured from the DIXANI Days Inventory Outstanding Calculator showing inputs, Current Inventory Performance, and Target DIO Scenario for Thames Valley Catering Equipment.</figcaption>
+</figure>
+<p class="example-links-note">Before attempting to trim £46,800 from warehouse shelves, use our <a class="example-inline-link" href="/guides/abc-inventory-analysis/">ABC inventory analysis guide</a> to isolate slow-moving Class C and overstocked Class B lines rather than squeezing high-priority Class A items. You can also inspect the reciprocal velocity view in the <a class="example-inline-link" href="/inventory/inventory-turnover/">Inventory Turnover Calculator</a> and verify underlying receipts and issues with the <a class="example-inline-link" href="/templates/inventory/stock-movement-register/">Stock Movement Register template</a>.</p>
+</section>
+<section class="card" id="assumptions-limitations" aria-labelledby="assumptionsHeading">
+<h2 id="assumptionsHeading">Assumptions &amp; limitations</h2>
+<p>DIO and the Target DIO Scenario are high-level financial planning indicators; check the boundaries below before setting stock-reduction budgets:</p>
+<ul class="assumptions-list">
+<li><strong>Beginning and ending balances smooth interim peaks:</strong> Using only two balance-sheet dates averages out mid-year stock builds, pre-peak seasonal buffers and clearance runs. When inventory fluctuates heavily month to month, switch to Direct Average Inventory with a 12-month average balance.</li>
+<li><strong>Cost basis required for both inputs:</strong> DIO compares inventory held at cost against Cost of Goods Sold (COGS). Entering sales revenue instead of COGS shrinks Daily COGS and makes stock appear to sit on hand for fewer days than it actually does.</li>
+<li><strong>Uniform daily consumption implied:</strong> Dividing COGS evenly across the reporting period (<code>COGS ÷ Period Days</code>) assumes smooth daily drawdown, whereas wholesale or seasonal operations often ship in concentrated waves.</li>
+<li><strong>Target DIO reductions are planning estimates, not guaranteed cash:</strong> Reducing implied stock by GBP 46,800 on paper ignores supplier minimum order quantities, existing purchase commitments, required safety buffers, seasonality and possible clearance discounts on slow stock.</li>
+<li><strong>Aggregate DIO blends fast and slow movers:</strong> One facility-wide figure can average 20-day fast runners with 240-day stagnant spares — break stock down by product category or <a class="example-inline-link" href="/guides/abc-inventory-analysis/">ABC classification</a> before setting operational targets.</li>
+<li><strong>No visibility into stockouts or gross margin:</strong> A falling DIO reduces holding cost, yet pushing inventory days down without checking fill rates, backorders or supplier lead times can trigger lost sales and rush-freight expenses.</li>
+<li><strong>Period selection directly scales DIO:</strong> Choosing 365 days, 366 days, 180 days, 90 days or 30 days changes the day multiplier directly; keep the period setting identical whenever tracking trends across quarters or years.</li>
+</ul>
+</section>
+<section class="card">
 <h2>DIO Calculation Example</h2>
 <p>
         Suppose annual cost of goods sold is USD 500,000,
