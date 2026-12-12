@@ -34,7 +34,8 @@ gtag('js', new Date());
 <meta name="twitter:description" content="Free reorder point calculator to determine when to reorder inventory using daily usage, supplier lead time and safety stock, with stock coverage status."/>
 <meta name="twitter:image" content="https://dixani.com/assets/images/dixani-social-preview.png"/>
 <link href="../../assets/css/reorder.css" rel="stylesheet"/>
-<link href="/assets/css/site-consistency.css?v=5629ce5597" rel="stylesheet"/><!-- schema:generated -->
+<link href="/assets/css/site-consistency.css?v=5629ce5597" rel="stylesheet"/>
+<style>.example-eyebrow{display:inline-block;font-size:11px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--primary);background:#eff6ff;border:1px solid #bfdbfe;border-radius:999px;padding:4px 10px;margin-bottom:10px}.example-intro{color:#334155;margin:10px 0 18px;max-width:860px;line-height:1.65}.example-table-wrap{overflow-x:auto;max-width:100%;min-width:0;border:1px solid var(--border);border-radius:14px;margin:18px 0;-webkit-overflow-scrolling:touch}.example-table{border-collapse:collapse;width:100%;min-width:680px;font-size:13px}.example-table th{background:#f8fafc;color:#475569;font-size:11px;text-transform:uppercase;letter-spacing:.035em;text-align:left;padding:10px;border-bottom:1px solid var(--border);white-space:nowrap}.example-table td{padding:9px 10px;border-bottom:1px solid var(--border);color:#1e293b}.example-table tr:last-child td{border-bottom:0}.example-table td.num,.example-table th.num{text-align:right;white-space:nowrap}.incoming-compare-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin:20px 0}.incoming-card{background:#fef2f2;border:1px solid #fecaca;border-radius:16px;padding:20px}.incoming-card.ok{background:#f0fdf4;border-color:#bbf7d0}.incoming-card h3{margin:0 0 10px;font-size:17px;color:var(--text)}.incoming-card p{margin:0 0 10px;font-size:14px;color:#334155;line-height:1.65}.incoming-card p:last-child{margin-bottom:0}.example-figure{margin:22px 0 14px}.example-figure img{display:block;width:100%;height:auto;border:1px solid var(--border);border-radius:14px;box-shadow:0 8px 24px rgba(15,23,42,.06)}.example-figure figcaption{margin-top:10px;font-size:13px;color:var(--muted)}.example-links-note{margin:16px 0 0;font-size:14px;color:#334155;line-height:1.65}.example-inline-link{color:var(--primary);text-decoration:underline;font-weight:600}.assumptions-list{margin:16px 0 0;padding-left:20px;display:grid;gap:12px}.assumptions-list li{color:#334155;font-size:14px;line-height:1.65}@media(max-width:700px){.incoming-compare-grid{grid-template-columns:1fr}}</style><!-- schema:generated -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -91,7 +92,7 @@ gtag('js', new Date());
 <section class="tool-intro"><div class="tool-badge">📦 INVENTORY TOOL</div><h1>Reorder Point <span>Calculator</span></h1><p>Calculate when inventory should be reordered using average daily usage, supplier lead time and safety stock.</p>
 <div class="guide-meta">
 <span><strong>Published:</strong> August 19, 2026</span>
-<span><strong>Last updated:</strong> October 19, 2026</span>
+<span><strong>Last updated:</strong> December 12, 2026</span>
 <span><strong>By:</strong> <a href="/author/dinesh-madushanka/">Dinesh Madushanka</a></span>
 </div></section>
 <section class="panel">
@@ -124,6 +125,62 @@ gtag('js', new Date());
 </div>
 </section>
 <section class="formula-section"><span class="section-label">FORMULA</span><h2>How the reorder point is calculated</h2><div class="formula-box"><strong>Reorder Point = (Average Daily Usage × Lead Time) + Safety Stock</strong></div><p>The reorder point is the stock level at which a replenishment order should normally be placed.</p></section>
+<section class="info-section" id="worked-example" aria-labelledby="workedExampleHeading">
+<span class="example-eyebrow">ILLUSTRATIVE EXAMPLE</span>
+<h2 id="workedExampleHeading">Worked Example: Pennine Packaging Supplies (Kraft Tape 50 mm, SKU PP-308)</h2>
+<p class="example-intro">The scenario below is an <strong>illustrative example</strong> created to demonstrate how the calculator computes the reorder threshold and how confirmed incoming stock alters the purchasing decision. Suppose the buyer at Pennine Packaging Supplies checks <strong>Kraft Tape 50 mm (<code>PP-308</code>)</strong> with an average usage of <strong>32 cartons per day</strong>, an <strong>11-day supplier lead time</strong>, <strong>88 cartons</strong> of safety stock, <strong>344 cartons</strong> currently on the shelf, <strong>224 cartons</strong> confirmed on an open purchase order, and a <strong>384-carton</strong> planned order quantity.</p>
+<div class="example-table-wrap" role="region" aria-label="Illustrative worked example inputs and computed reorder outputs" tabindex="0">
+<table class="example-table">
+<thead>
+<tr>
+<th scope="col">Metric / Stage</th>
+<th scope="col">Formula / Basis</th>
+<th scope="col" class="num">Result</th>
+<th scope="col">Operational Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr><td><strong>Lead-Time Demand</strong></td><td>32 cartons/day × 11 days</td><td class="num">352.00</td><td>Expected consumption while waiting for delivery</td></tr>
+<tr><td><strong>Reorder Point</strong></td><td>352.00 + 88 safety stock</td><td class="num">440.00</td><td>Trigger level to initiate a replenishment order</td></tr>
+<tr><td><strong>Available Stock</strong></td><td>344 current + 224 incoming</td><td class="num">568.00</td><td>Total stock position covering near-term demand</td></tr>
+<tr><td><strong>Stock Above Reorder Point</strong></td><td>568.00 − 440.00</td><td class="num">+128.00</td><td>Headroom remaining before trigger is reached</td></tr>
+<tr><td><strong>Stock Coverage</strong></td><td>568.00 ÷ 32 cartons/day</td><td class="num">17.75 days</td><td>Total days covered by current plus incoming stock</td></tr>
+<tr><td><strong>Days Until Reorder Threshold</strong></td><td>128.00 ÷ 32 cartons/day</td><td class="num">4.00 days</td><td>Estimated window before next PO should be raised</td></tr>
+<tr><td><strong>Coverage After Planned Order</strong></td><td>(568.00 + 384.00) ÷ 32</td><td class="num">29.75 days</td><td>Combined cover once the 384-carton order arrives</td></tr>
+</tbody>
+</table>
+</div>
+<div class="incoming-compare-grid">
+<div class="incoming-card">
+<h3>Without incoming stock check (Incoming = 0)</h3>
+<p><strong>Available Stock:</strong> 344.00 cartons against a 440.00-carton reorder point (<strong>−96.00 cartons</strong> below threshold; <strong>10.75 days</strong> cover; <strong>0.00 days</strong> to trigger).</p>
+<p><strong>Tool Status:</strong> <strong>REORDER NOW</strong>. Looking solely at physical bin stock makes the item appear overdue for replenishment and invites an unnecessary duplicate purchase order.</p>
+</div>
+<div class="incoming-card ok">
+<h3>With confirmed incoming stock (Incoming = 224)</h3>
+<p><strong>Available Stock:</strong> 568.00 cartons (<strong>+128.00 cartons</strong> above the 440.00-carton reorder point; <strong>17.75 days</strong> cover; <strong>4.00 days</strong> until threshold).</p>
+<p><strong>Tool Status:</strong> <strong>STOCK OK</strong>. Because 224 cartons are already confirmed on an open order, no immediate PO is needed today — saving storage space and working capital while scheduling the 384-carton follow-up order in four days.</p>
+</div>
+</div>
+<figure class="example-figure">
+<img src="/assets/images/tools/reorder-point-worked-example.png" alt="DIXANI Reorder Point Calculator showing the illustrative Pennine Packaging Supplies Kraft Tape 50 mm PP-308 inputs and Reorder Analysis outputs: STOCK OK status, Reorder Point 440.00, Available Stock 568.00, Stock Coverage 17.75 days, Lead-Time Demand 352.00, +128.00 above reorder point, 4.00 days until reorder threshold, and 29.75 days coverage after planned order" width="1722" height="1662" loading="lazy"/>
+<figcaption>Actual output captured from the DIXANI Reorder Point Calculator with the illustrative Pennine Packaging Supplies (SKU PP-308) inputs loaded.</figcaption>
+</figure>
+<p class="example-links-note">To set the safety-stock buffer (88 cartons above) using target service levels and demand or lead-time variability, read our <a class="example-inline-link" href="/guides/safety-stock-explained/">safety stock explained guide</a>. To maintain approved reorder thresholds, on-hand balances and open purchase orders across your wider catalogue, record them in the <a class="example-inline-link" href="/templates/inventory/reorder-level-tracker/">Reorder Level Tracker template</a>.</p>
+</section>
+<section class="info-section" id="assumptions-limitations" aria-labelledby="assumptionsHeading">
+<h2 id="assumptionsHeading">Assumptions &amp; limitations</h2>
+<p>This calculator models a clean single-item trigger level, so review the operational boundaries below before converting its status into a purchase order:</p>
+<ul class="assumptions-list">
+<li><strong>Flat average daily usage:</strong> Average daily demand is treated as a steady constant. Seasonal surges, promotional campaigns, step-changes in customer orders or lumpy project consumption are not modelled unless you refresh the daily rate manually.</li>
+<li><strong>Single fixed lead time:</strong> Lead time is entered as one fixed day count rather than a distribution. Late supplier deliveries and customs delays are protected only if your safety stock figure already accounts for lead-time variability.</li>
+<li><strong>Safety stock is taken as an input:</strong> This calculator does not compute buffer stock from service levels or demand standard deviation — use the <a class="example-inline-link" href="/inventory/safety-stock/">Safety Stock Calculator</a> alongside the <a class="example-inline-link" href="/guides/safety-stock-explained/">safety stock guide</a> to establish that buffer first.</li>
+<li><strong>Incoming stock is treated as 100% reliable:</strong> Confirmed incoming stock is added in full to current stock (<code>Current + Incoming</code>). If an open purchase order arrives late, ships short or fails receiving inspection, real available cover drops immediately.</li>
+<li><strong>Commercial and warehouse constraints excluded:</strong> Minimum order quantities (MOQs), supplier pack multiples, pallet limits, shelf-life restrictions and fixed weekly ordering cycles are not checked by the formula and must be applied separately when sizing the order.</li>
+<li><strong>Coverage days assume steady consumption:</strong> Both current stock coverage and post-order coverage divide stock by the same daily usage rate and assume the planned order quantity lands on schedule.</li>
+<li><strong>Replenishment signal, not a purchase approval:</strong> Reaching the reorder threshold indicates that replenishment attention is needed; it does not verify physical bin accuracy, check budget limits or authorise raising a purchase order.</li>
+</ul>
+</section>
 <section class="info-section"><h2>How to use the Reorder Point Calculator</h2><div class="info-grid">
 <div><span>01</span><h3>Enter daily usage</h3><p>Use historical consumption or sales to estimate average daily demand.</p></div>
 <div><span>02</span><h3>Enter lead time</h3><p>Use the typical supplier delivery time in days.</p></div>
@@ -315,7 +372,7 @@ schedules, storage capacity and expected changes in demand.
 </div>
 
 </section>
-</div></section></main>
+</main>
 <footer class="footer">
 <div class="container">
 <div class="footer-grid">
