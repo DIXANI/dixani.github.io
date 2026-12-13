@@ -25,7 +25,33 @@ gtag('js', new Date());
 <meta name="twitter:card" content="summary_large_image"/>
 <meta name="twitter:title" content="Container Loading Calculator | DIXANI"/>
 <meta name="twitter:description" content="Free container loading calculator to estimate carton capacity, containers required and volume utilization for 20ft, 40ft and 40ft High Cube containers."/>
-<meta name="twitter:image" content="https://dixani.com/assets/images/dixani-social-preview.png"/><link href="../../assets/css/container-loading-calculator.css" rel="stylesheet"/><link href="/assets/css/site-consistency.css?v=5629ce5597" rel="stylesheet"/><!-- schema:generated -->
+<meta name="twitter:image" content="https://dixani.com/assets/images/dixani-social-preview.png"/><link href="../../assets/css/container-loading-calculator.css" rel="stylesheet"/><link href="/assets/css/site-consistency.css?v=5629ce5597" rel="stylesheet"/>
+<style>
+.example-eyebrow{font-size:12px;font-weight:900;letter-spacing:.08em;text-transform:uppercase;color:#2563eb;margin-bottom:6px}
+.example-intro{color:#475569;font-size:15px;line-height:1.65;margin:0 0 18px}
+.example-table-wrap{overflow-x:auto;margin:16px 0 20px;border:1px solid #e2e8f0;border-radius:14px}
+.example-table{width:100%;min-width:520px;border-collapse:collapse;font-size:14px;background:#fff}
+.example-table th,.example-table td{padding:11px 14px;text-align:left;border-bottom:1px solid #e2e8f0}
+.example-table th{background:#f8fafc;font-weight:800;color:#475569;font-size:12px;letter-spacing:.02em}
+.example-table tr:last-child td{border-bottom:none}
+.example-table td.num,.example-table th.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.orientation-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:18px 0}
+.orientation-box{background:#f8fafc;border:1px solid #e2e8f0;border-radius:14px;padding:18px}
+.orientation-box.winner{background:#eff6ff;border-color:#bfdbfe}
+.orientation-box h3{margin:0 0 8px;font-size:16px;color:#0f172a}
+.orientation-box p{margin:6px 0;font-size:14px;color:#334155;line-height:1.55}
+.example-figure{margin:20px 0 0;background:#f8fafc;border:1px solid #e2e8f0;border-radius:14px;padding:14px}
+.example-figure img{display:block;width:100%;height:auto;border-radius:8px;border:1px solid #e2e8f0}
+.example-figure figcaption{margin-top:10px;font-size:13px;color:#64748b;line-height:1.5}
+.example-links-note{margin:16px 0 0;font-size:14.5px;color:#475569;line-height:1.65}
+.example-inline-link{color:#2563eb;text-decoration:underline;font-weight:600}
+.example-inline-link:hover{color:#1d4ed8}
+.assumptions-list{margin:14px 0 0;padding-left:20px;color:#0f172a;font-size:15px;line-height:1.65}
+.assumptions-list li{margin-bottom:10px}
+.assumptions-list li:last-child{margin-bottom:0}
+@media(max-width:700px){.orientation-grid{grid-template-columns:1fr}}
+</style>
+<!-- schema:generated -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -83,7 +109,7 @@ gtag('js', new Date());
     and visualize the selected loading arrangement.</p>
 <div class="guide-meta guide-meta-center">
 <span><strong>Published:</strong> August 20, 2026</span>
-<span><strong>Last updated:</strong> October 20, 2026</span>
+<span><strong>Last updated:</strong> December 13, 2026</span>
 <span><strong>By:</strong> <a href="/author/dinesh-madushanka/">Dinesh Madushanka</a></span>
 </div></section>
 <section class="card"><div class="head"><div><h2>Container &amp; Carton Inputs</h2><p>Select a container or enter custom internal dimensions.</p></div><button id="sample">Load Sample</button></div>
@@ -94,6 +120,84 @@ gtag('js', new Date());
 <div class="note"><b>Planning method:</b> V1 tests six uniform carton orientations and selects the one with the highest simple-grid capacity. It does not mix orientations within the same load.</div><div class="warn" hidden="" id="warn"></div><div class="actions"><button class="primary" id="calc">Calculate Loading</button><button class="danger" id="clear">Clear All</button></div></section>
 <section class="card"><div class="head"><div><h2>Loading Results</h2><p>Estimated capacity based on internal container dimensions.</p></div><b class="pill" id="orientation">—</b></div><div class="results"><div class="result featured"><small>Cartons / Row</small><strong id="cols">—</strong></div><div class="result"><small>Rows / Layer</small><strong id="rows">—</strong></div><div class="result"><small>Layers</small><strong id="layers">—</strong></div><div class="result featured"><small>Cartons / Container</small><strong id="capacity">—</strong></div><div class="result"><small>Containers Required</small><strong id="containers">—</strong></div><div class="result"><small>Cartons in Last Container</small><strong id="last">—</strong></div></div><div class="dark"><div><small>Container Internal Volume</small><strong id="containerCbm">—</strong></div><div><small>Full-Load Carton Volume</small><strong id="cargoCbm">—</strong></div><div><small>Volume Utilization</small><strong id="util">—</strong></div></div></section>
 <section class="card"><div class="head"><div><h2>Visual Container Loading Plan</h2><p>Simple-grid visualization of the selected uniform carton orientation.</p></div><b class="pill">VISUAL PLAN</b></div><div class="visual-grid"><div class="visual-card"><h3>Top View — One Layer</h3><div class="visual empty" id="topView">No layout yet</div><div class="stats"><span id="formation">—</span><span id="perLayer">—</span></div></div><div class="visual-card"><h3>Side View — Layer Stack</h3><div class="visual empty" id="sideView">No stack yet</div><div class="stats"><span id="stack">—</span><span id="usedHeight">—</span></div></div></div><p class="disclaimer">Planning estimate only. Actual loading must consider container door opening, payload/weight limits, axle and floor loading, packaging strength, stability, dunnage, dangerous-goods rules and operational requirements.</p></section>
+<section class="card" id="worked-example">
+<div class="example-eyebrow">ILLUSTRATIVE WORKED EXAMPLE</div>
+<h2>Worked Example: Mersey Appliance Exports (Consignment MA-612)</h2>
+<p class="example-intro">
+  The shipment below is an illustrative example built for demonstration (not a real consignment). It shows how <strong>Mersey Appliance Exports</strong> tests all six uniform carton orientations for <strong>760 cartons</strong> of boxed domestic extractor units in a <strong>40ft High Cube</strong> container, why switching orientation eliminates a third container, and how the remaining cartons split across the final dispatch.
+</p>
+<div class="example-table-wrap">
+<table class="example-table">
+<thead>
+<tr>
+<th>Container &amp; Carton Input</th>
+<th class="num">Value Entered</th>
+<th>Planning Basis</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Container Type &amp; Internal Dimensions</td>
+<td class="num">1203.2 × 235.2 × 269.8 cm</td>
+<td>40ft High Cube preset (internal volume 76.35 m³)</td>
+</tr>
+<tr>
+<td>Carton Dimensions (L × W × H)</td>
+<td class="num">76 × 54 × 43 cm</td>
+<td>Carton volume 0.176472 m³; all 6 uniform orientations tested</td>
+</tr>
+<tr>
+<td>Total Shipment Quantity</td>
+<td class="num">760 cartons</td>
+<td>Loose-loaded consignment checked for container count &amp; remainder</td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="orientation-grid">
+<div class="orientation-box">
+<h3>As-Entered Orientation: 76.0 × 54.0 × 43.0 cm</h3>
+<p><strong>Grid Fit:</strong> 15 cartons/row × 4 rows/layer × 6 layers</p>
+<p><strong>Cartons / Container:</strong> 360 cartons (60 cartons/layer)</p>
+<p><strong>Full-Load Carton Volume &amp; Utilisation:</strong> 63.53 m³ (83.21%)</p>
+<p><strong>Containers Required:</strong> 3 containers (360 + 360 + 40 in last)</p>
+</div>
+<div class="orientation-box winner">
+<h3>Best Uniform Orientation: 54.0 × 76.0 × 43.0 cm</h3>
+<p><strong>Grid Fit:</strong> 22 cartons/row × 3 rows/layer × 6 layers</p>
+<p><strong>Cartons / Container:</strong> 396 cartons (66 cartons/layer)</p>
+<p><strong>Full-Load Carton Volume &amp; Utilisation:</strong> 69.88 m³ (91.53%)</p>
+<p><strong>Containers Required:</strong> 2 containers (396 + 364 in last — saves 1 container)</p>
+</div>
+</div>
+<p class="example-intro">
+  Across the six orientations tested (<code>76×54×43</code> gives 360; <code>76×43×54</code> gives 300; <code>54×76×43</code> gives <strong>396</strong>; <code>54×43×76</code> gives 330; both <code>43×76×54</code> and <code>43×54×76</code> give 324), placing the <strong>54.0 cm</strong> carton edge along the container length and the <strong>76.0 cm</strong> edge across the width lifts capacity to <strong>22 cartons per row × 3 rows per layer = 66 cartons per layer</strong>. Stacked <strong>6 layers high</strong> (used height <strong>258.00 cm</strong> inside 269.8 cm), each 40ft High Cube holds <strong>396 cartons</strong> at <strong>91.53% volume utilisation</strong> (<strong>69.88 m³</strong> of cargo inside <strong>76.35 m³</strong> internal volume). For 760 cartons, the consignment therefore fits into <strong>2 containers</strong> — one full load of 396 cartons plus <strong>364 cartons in the last container</strong>.
+</p>
+<figure class="example-figure">
+<img src="/assets/images/tools/container-loading-calculator-worked-example.png" alt="DIXANI Container Loading Calculator loaded with the illustrative Mersey Appliance Exports consignment (40ft High Cube 1203.2x235.2x269.8 cm, 760 cartons of 76x54x43 cm, all 6 orientations tested) showing winning orientation 54.0x76.0x43.0 cm, 22 cartons/row, 3 rows/layer, 6 layers, 396 cartons/container, 2 containers required, 364 cartons in the last container, 76.35 m³ internal volume, 69.88 m³ full-load carton volume, 91.53% volume utilization and top/side SVG loading diagrams." width="1746" height="3135" loading="lazy"/>
+<figcaption>Actual Container Loading Calculator output for the illustrative Mersey Appliance Exports consignment: 54.0 × 76.0 × 43.0 cm winning orientation, 22 × 3 grid (66 cartons/layer) × 6 layers = 396 cartons/container, 2 containers required (364 cartons in the last container), 91.53% volume utilisation and visual top/side layer plans.</figcaption>
+</figure>
+<p class="example-links-note">
+  Before booking equipment, reconcile this geometric capacity against payload, axle distribution and door clearances in the <a href="/guides/container-stuffing-load-planning/" class="example-inline-link">Container Stuffing &amp; Load Planning Guide</a>. Use the <a href="/logistics/cbm-calculator/" class="example-inline-link">CBM Calculator</a> to total mixed-SKU shipments with gross weights, check air or LCL chargeable weights with the <a href="/categories/converters/volumetric-weight-calculator/" class="example-inline-link">Volumetric Weight Calculator</a>, and confirm final carton counts on your <a href="/templates/warehouse/packing-list/" class="example-inline-link">Packing List Template</a> before sealing the container.
+</p>
+</section>
+<section class="card" id="assumptions-limitations">
+<div class="example-eyebrow">SCOPE &amp; LIMITS</div>
+<h2>Assumptions &amp; Limitations</h2>
+<p class="example-intro">
+  The Container Loading Calculator gives a fast simple-grid dimensional ceiling for single-SKU loose cartons. Review these eight operational boundaries before finalising container bookings or stuffing sheets:
+</p>
+<ul class="assumptions-list">
+<li><strong>One uniform carton orientation per load (no mixed-orientation packing):</strong> The V1 solver evaluates six uniform rectangular-grid orientations and applies the highest-count winner to every carton in the container; it does not combine mixed orientations or run three-dimensional bin-packing optimisation, which can sometimes fit extra boxes in leftover space.</li>
+<li><strong>Geometric grid estimate leaves tiling strips unused:</strong> Capacity comes from whole-number division along internal length, width and height, so leftover gaps along walls, end frames and ceiling clearances (tiling loss) remain empty under this grid rule.</li>
+<li><strong>Container door opening is not checked:</strong> Rear door frames and locking bars make the entry aperture narrower and lower than the internal cross-section, meaning tall, wide or palletised units that pass the internal-dimension check can still fail to enter through the doors.</li>
+<li><strong>Payload, axle and floor-loading limits are excluded:</strong> High volume utilisation can easily exceed maximum container payload, road-haulage axle limits, Verified Gross Mass (VGM) caps or concentrated floor ratings — check total gross weight alongside volume in the <a href="/logistics/cbm-calculator/" class="example-inline-link">CBM Calculator</a> and review payload checks in the <a href="/guides/container-stuffing-load-planning/" class="example-inline-link">Container Stuffing &amp; Load Planning Guide</a>.</li>
+<li><strong>Carton compression strength and stacking rules are not assessed:</strong> Layers stack up to the internal roof height without verifying bottom-carton crush resistance, sea-voyage humidity degradation or upright-only ("this side up") handling labels.</li>
+<li><strong>Pallets, dunnage and restraint space are not deducted:</strong> Slip sheets, wooden pallets, inflatable dunnage bags, timber bracing, lashing straps and forklift clearances consume usable room that reduces practical capacity below the loose-carton total.</li>
+<li><strong>Nominal preset dimensions vary across real containers:</strong> Built-in 20ft, 40ft and 40ft High Cube dimensions use standard reference interiors (5.898 m or 12.032 m × 2.352 m × 2.393 m or 2.698 m), whereas individual containers vary slightly by builder and corrugation — confirm exact internal dimensions on the assigned unit's specification plate.</li>
+<li><strong>Visual plan is a planning guide, not a chargeable-weight or floor-loading tool:</strong> The top and side schematics depict the simple grid for preliminary container sizing and do not model freight-carrier chargeable weight (use the <a href="/categories/converters/volumetric-weight-calculator/" class="example-inline-link">Volumetric Weight Calculator</a> for air or courier divisor weight); confirm stowage order and securing at the loading bay.</li>
+</ul>
+</section>
 <section class="card">
 <h2>Container Loading Calculation Example</h2>
 <p>
