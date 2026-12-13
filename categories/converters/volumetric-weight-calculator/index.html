@@ -53,6 +53,39 @@ href="/assets/css/site-consistency.css?v=5629ce5597">
 <link rel="stylesheet"
 href="/assets/css/volumetric-weight-calculator.css">
 
+<style>
+.vw-editorial-section{padding:64px 0;background:#f8fafc;border-top:1px solid #e2e8f0}
+.vw-editorial-section.vw-editorial-alt{background:#fff}
+.vw-editorial-card{background:#fff;border:1px solid #e2e8f0;border-radius:22px;padding:34px;box-shadow:0 10px 28px rgba(15,23,42,.05)}
+.vw-editorial-section.vw-editorial-alt .vw-editorial-card{background:#f8fafc}
+.example-eyebrow{font-size:12px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:#2563eb;margin-bottom:8px}
+.vw-editorial-card h2{margin:0 0 14px;color:#0f172a;font-size:clamp(24px,3.2vw,32px);line-height:1.2;letter-spacing:-.02em}
+.example-intro{color:#475569;font-size:15px;line-height:1.7;margin:0 0 18px}
+.example-table-wrap{overflow-x:auto;margin:16px 0 20px;border:1px solid #e2e8f0;border-radius:14px}
+.example-table{width:100%;min-width:540px;border-collapse:collapse;font-size:14px;background:#fff}
+.example-table th,.example-table td{padding:11px 14px;text-align:left;border-bottom:1px solid #e2e8f0}
+.example-table th{background:#f8fafc;font-weight:800;color:#475569;font-size:12px;letter-spacing:.02em}
+.example-table tr:last-child td{border-bottom:none}
+.example-table td.num,.example-table th.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.divisor-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:18px 0}
+.divisor-box{background:#f8fafc;border:1px solid #e2e8f0;border-radius:14px;padding:18px}
+.divisor-box.higher{background:#eff6ff;border-color:#bfdbfe}
+.divisor-box h3{margin:0 0 8px;font-size:16px;color:#0f172a}
+.divisor-box p{margin:6px 0;font-size:14px;color:#334155;line-height:1.6}
+.dense-note{background:#f8fafc;border:1px solid #e2e8f0;border-left:4px solid #2563eb;border-radius:12px;padding:15px 18px;margin:18px 0;color:#334155;font-size:14.5px;line-height:1.65}
+.dense-note strong{color:#0f172a}
+.example-figure{margin:20px 0 0;background:#f8fafc;border:1px solid #e2e8f0;border-radius:14px;padding:14px}
+.example-figure img{display:block;width:100%;height:auto;border-radius:8px;border:1px solid #e2e8f0}
+.example-figure figcaption{margin-top:10px;font-size:13px;color:#64748b;line-height:1.55}
+.example-links-note{margin:16px 0 0;font-size:14.5px;color:#475569;line-height:1.7}
+.example-inline-link{color:#2563eb;text-decoration:underline;font-weight:600}
+.example-inline-link:hover{color:#1d4ed8}
+.assumptions-list{margin:14px 0 0;padding-left:20px;color:#0f172a;font-size:15px;line-height:1.7}
+.assumptions-list li{margin-bottom:10px}
+.assumptions-list li:last-child{margin-bottom:0}
+@media(max-width:700px){.divisor-grid{grid-template-columns:1fr}.vw-editorial-section{padding:46px 0}.vw-editorial-card{padding:22px;border-radius:18px}}
+</style>
+
 <!-- schema:generated -->
 <script type="application/ld+json">
 {
@@ -168,7 +201,7 @@ used for shipping and courier calculations.
 </p>
 <div class="guide-meta">
 <span><strong>Published:</strong> September 4, 2026</span>
-<span><strong>Last updated:</strong> November 15, 2026</span>
+<span><strong>Last updated:</strong> December 13, 2026</span>
 <span><strong>By:</strong> <a href="/author/dinesh-madushanka/">Dinesh Madushanka</a></span>
 </div>
 
@@ -349,11 +382,11 @@ Volumetric Divisor
 <select id="divisor">
 
 <option value="5000">
-5000 — Common Air / Express Freight
+5000 — Common Courier
 </option>
 
 <option value="6000">
-6000 — Common Courier Calculation
+6000 — Common Air (IATA)
 </option>
 
 <option value="4000">
@@ -507,6 +540,107 @@ Enter your shipment details to calculate volumetric and chargeable weight.
 
 </div>
 
+</section>
+
+
+<!-- ILLUSTRATIVE WORKED EXAMPLE -->
+
+<section class="vw-editorial-section" id="worked-example">
+<div class="container">
+<div class="vw-editorial-card">
+<div class="example-eyebrow">ILLUSTRATIVE WORKED EXAMPLE</div>
+<h2>Worked Example: Avon Medical Consumables (Consignment AM-508)</h2>
+<p class="example-intro">
+  The consignment below is an illustrative example created for demonstration (not a real shipment). It follows <strong>Avon Medical Consumables</strong> dispatching <strong>15 identical cartons</strong> measuring <strong>60 × 45 × 40 cm</strong> with a combined scale weight of <strong>210.00 kg</strong>, showing how volumetric divisor selection changes chargeable weight — and what happens on a denser variant of the exact same cartons where actual weight governs instead.
+</p>
+<div class="example-table-wrap">
+<table class="example-table">
+<thead>
+<tr>
+<th>Shipment Metric (at Divisor 5,000)</th>
+<th class="num">Result</th>
+<th>Calculation Basis</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Volume per Carton</td>
+<td class="num">0.108 m³</td>
+<td>60 × 45 × 40 cm = 108,000 cm³ (0.108 m³ per carton)</td>
+</tr>
+<tr>
+<td>Total Shipment Volume (15 cartons)</td>
+<td class="num">1.620 m³</td>
+<td>15 × 0.108 m³ = 1,620,000 cm³</td>
+</tr>
+<tr>
+<td>Actual Weight</td>
+<td class="num">210.00 kg</td>
+<td>Total physical scale weight across all 15 cartons</td>
+</tr>
+<tr>
+<td>Volumetric Weight (Divisor 5,000)</td>
+<td class="num">324.00 kg</td>
+<td>1,620,000 cm³ ÷ 5,000</td>
+</tr>
+<tr>
+<td><strong>Chargeable Weight</strong></td>
+<td class="num"><strong>324.00 kg</strong></td>
+<td><strong>Volumetric weight governs</strong> (324.00 kg &gt; 210.00 kg actual weight)</td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="divisor-grid">
+<div class="divisor-box higher">
+<h3>At Divisor 5,000</h3>
+<p><strong>Volumetric Weight:</strong> 1,620,000 ÷ 5,000 = <strong>324.00 kg</strong></p>
+<p><strong>Actual Weight:</strong> 210.00 kg</p>
+<p><strong>Chargeable Weight:</strong> <strong>324.00 kg</strong> (volumetric governs by +114.00 kg)</p>
+</div>
+<div class="divisor-box">
+<h3>At Divisor 6,000</h3>
+<p><strong>Volumetric Weight:</strong> 1,620,000 ÷ 6,000 = <strong>270.00 kg</strong></p>
+<p><strong>Actual Weight:</strong> 210.00 kg</p>
+<p><strong>Chargeable Weight:</strong> <strong>270.00 kg</strong> (volumetric still governs, 54.00 kg lower)</p>
+</div>
+</div>
+<div class="dense-note">
+  <strong>Opposite branch — dense variant where actual weight governs:</strong> If those exact 15 cartons (60 × 45 × 40 cm, 1.620 m³) held dense diagnostic components weighing <strong>390.00 kg</strong> instead of 210.00 kg, <strong>actual weight governs</strong> at both divisors (390.00 kg &gt; 324.00 kg at 5,000 and 390.00 kg &gt; 270.00 kg at 6,000), making estimated chargeable weight <strong>390.00 kg</strong>.
+</div>
+<figure class="example-figure">
+<img src="/assets/images/tools/volumetric-weight-calculator-worked-example.png" alt="DIXANI Volumetric Weight Calculator loaded with the illustrative Avon Medical Consumables consignment (60x45x40 cm, 15 cartons, 210 kg actual weight, divisor 5,000) showing 324.00 kg chargeable weight, 210.00 kg actual weight, 324.00 kg volumetric weight, 0.108 m³ per carton and 1.620 m³ total shipment volume." width="1818" height="1164" loading="lazy"/>
+<figcaption>Actual calculator output for the illustrative Avon Medical Consumables consignment at divisor 5,000: 15 cartons of 60 × 45 × 40 cm (1.620 m³) and 210.00 kg actual weight produce 324.00 kg volumetric weight, so 324.00 kg is the chargeable weight.</figcaption>
+</figure>
+<p class="example-links-note">
+  To aggregate mixed carton sizes or compare cubic volume against sea-container capacities, open the <a href="/logistics/cbm-calculator/" class="example-inline-link">CBM Calculator</a> and review payload vs volume constraints in the <a href="/guides/container-stuffing-load-planning/" class="example-inline-link">Container Stuffing &amp; Load Planning Guide</a>. Record carton dimensions, quantities and gross weights consistently on a <a href="/templates/warehouse/packing-list/" class="example-inline-link">Packing List Template</a> before booking dispatch.
+</p>
+</div>
+</div>
+</section>
+
+
+<!-- ASSUMPTIONS & LIMITATIONS -->
+
+<section class="vw-editorial-section vw-editorial-alt" id="assumptions-limitations">
+<div class="container">
+<div class="vw-editorial-card">
+<div class="example-eyebrow">SCOPE &amp; LIMITS</div>
+<h2>Assumptions &amp; Limitations</h2>
+<p class="example-intro">
+  Volumetric weight converts carton dimensions into a billing benchmark so you can spot space-heavy shipments early. Confirm these seven practical boundaries with your carrier before quoting or booking freight:
+</p>
+<ul class="assumptions-list">
+<li><strong>Divisors are carrier-, service- and country-specific:</strong> The calculator uses the metric divisor selected in the dropdown (5,000, 6,000 or 4,000), so the result depends on entering the figure that matches your carrier tariff, service level and trade lane — confirm the applicable divisor before booking.</li>
+<li><strong>Packed outer dimensions only, with no carrier rounding rules applied:</strong> Calculations use exact external dimensions as entered; many carriers round each carton edge up to the next whole centimetre or inch, or round chargeable weight up to the next 0.5 kg or 1 kg billing step, which this estimate does not apply.</li>
+<li><strong>All cartons are assumed to share identical dimensions:</strong> Entering a Carton Quantity above 1 scales one box's volume across the whole count; mixed-size consignments must be calculated separately per carton size and summed across lines.</li>
+<li><strong>Chargeable weight compares totals at shipment level rather than per piece:</strong> The calculator compares total shipment actual weight against total volumetric weight; carriers that take the higher weight per individual parcel or pallet can arrive at a higher combined chargeable total when heavy and light pieces travel together.</li>
+<li><strong>Volumetric weight is a billing equivalent, not physical mass:</strong> Dimensional weight sets freight pricing only — container payload limits, aircraft floor loadings, forklift ratings, manual handling safety and dangerous-goods limits remain governed strictly by actual scale weight (see the <a href="/guides/container-stuffing-load-planning/" class="example-inline-link">Container Stuffing &amp; Load Planning Guide</a>).</li>
+<li><strong>CBM and volumetric weight answer different planning questions:</strong> Physical cubic volume (CBM) measures cargo space for trucks and sea containers, whereas volumetric weight converts volume into chargeable billing kilograms — use the <a href="/logistics/cbm-calculator/" class="example-inline-link">CBM Calculator</a> when planning shipment cubic metres or container volume fill.</li>
+<li><strong>Unit conversions happen on calculation, not on dropdown change:</strong> Inch inputs are converted automatically to centimetres (× 2.54) and pound inputs to kilograms (× 0.45359237) when you click Calculate, with results displayed in kg and m³; switching a unit dropdown reinterprets the numbers currently in the input boxes rather than converting typed figures automatically.</li>
+</ul>
+</div>
+</div>
 </section>
 
 
@@ -801,7 +935,7 @@ Common Carrier Divisors
 </h3>
 
 <p>
-This calculator supports metric divisors 5,000 (common air/express), 6,000 (common courier), and 4,000 (selected carriers). Inch inputs are converted to centimetres automatically. Always verify your carrier's divisor.
+This calculator supports metric divisors 5,000 (Common Courier), 6,000 (Common Air (IATA)), and 4,000 (selected carriers). Inch inputs are converted to centimetres automatically. Always verify your carrier's divisor.
 </p>
 
 </article>
