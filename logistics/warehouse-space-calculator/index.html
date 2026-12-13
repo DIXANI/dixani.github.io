@@ -35,7 +35,37 @@ gtag('js', new Date());
 <meta name="twitter:description" content="Free warehouse space calculator. Estimate warehouse area required, pallet storage capacity, ground pallet positions, rack levels and storage utilization."/>
 <meta name="twitter:image" content="https://dixani.com/assets/images/dixani-social-preview.png"/>
 <link href="/assets/css/warehouse-space-calculator.css" rel="stylesheet"/>
-<link href="/assets/css/site-consistency.css?v=5629ce5597" rel="stylesheet"/><!-- schema:generated -->
+<link href="/assets/css/site-consistency.css?v=5629ce5597" rel="stylesheet"/>
+<style>
+.example-eyebrow{font-size:12px;font-weight:900;letter-spacing:.08em;text-transform:uppercase;color:#2563eb;margin-bottom:6px}
+.example-intro{color:#475569;font-size:15px;line-height:1.65;margin:0 0 18px}
+.example-table-wrap{overflow-x:auto;margin:16px 0 20px;border:1px solid #e2e8f0;border-radius:14px}
+.example-table{width:100%;min-width:540px;border-collapse:collapse;font-size:14px;background:#fff}
+.example-table th,.example-table td{padding:11px 14px;text-align:left;border-bottom:1px solid #e2e8f0}
+.example-table th{background:#f8fafc;font-weight:800;color:#475569;font-size:12px;letter-spacing:.02em}
+.example-table tr:last-child td{border-bottom:none}
+.example-table td.num,.example-table th.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.levels-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:18px 0}
+.levels-box{background:#f8fafc;border:1px solid #e2e8f0;border-radius:14px;padding:18px}
+.levels-box.racked{background:#eff6ff;border-color:#bfdbfe}
+.levels-box h3{margin:0 0 8px;font-size:16px;color:#0f172a}
+.levels-box p{margin:6px 0;font-size:14px;color:#334155;line-height:1.55}
+.crosscheck-box{background:#f8fafc;border:1px solid #e2e8f0;border-left:4px solid #2563eb;border-radius:12px;padding:16px 18px;margin:18px 0}
+.crosscheck-box h3{margin:0 0 8px;font-size:16px;color:#0f172a}
+.crosscheck-box p{margin:6px 0;font-size:14.5px;color:#334155;line-height:1.6}
+.crosscheck-box p:last-child{margin-bottom:0}
+.example-figure{margin:20px 0 0;background:#f8fafc;border:1px solid #e2e8f0;border-radius:14px;padding:14px}
+.example-figure img{display:block;width:100%;height:auto;border-radius:8px;border:1px solid #e2e8f0}
+.example-figure figcaption{margin-top:10px;font-size:13px;color:#64748b;line-height:1.5}
+.example-links-note{margin:16px 0 0;font-size:14.5px;color:#475569;line-height:1.65}
+.example-inline-link{color:#2563eb;text-decoration:underline;font-weight:600}
+.example-inline-link:hover{color:#1d4ed8}
+.assumptions-list{margin:14px 0 0;padding-left:20px;color:#0f172a;font-size:15px;line-height:1.65}
+.assumptions-list li{margin-bottom:10px}
+.assumptions-list li:last-child{margin-bottom:0}
+@media(max-width:700px){.levels-grid{grid-template-columns:1fr}}
+</style>
+<!-- schema:generated -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -102,7 +132,7 @@ gtag('js', new Date());
     </p>
 <div class="guide-meta">
 <span><strong>Published:</strong> August 21, 2026</span>
-<span><strong>Last updated:</strong> October 20, 2026</span>
+<span><strong>Last updated:</strong> December 13, 2026</span>
 <span><strong>By:</strong> <a href="/author/dinesh-madushanka/">Dinesh Madushanka</a></span>
 </div>
 </section>
@@ -364,6 +394,103 @@ gtag('js', new Date());
         fire and safety clearances, structural limitations,
         staging requirements and operational rules.
     </p>
+</section>
+<section class="card" id="worked-example">
+<div class="example-eyebrow">ILLUSTRATIVE WORKED EXAMPLE</div>
+<h2>Worked Example: Humber Ambient Logistics Hub (Reserve Zone HC-04)</h2>
+<p class="example-intro">
+  The scenario below is an illustrative example created for demonstration (not a real warehouse). It walks through Space Required mode for <strong>Humber Ambient Logistics Hub</strong> storing <strong>642</strong> pallets across <strong>5 storage levels</strong>, compares the floor area against single-level floor storage, and cross-checks the result in Storage Capacity mode.
+</p>
+<div class="example-table-wrap">
+<table class="example-table">
+<thead>
+<tr>
+<th>Space Required Input / Output</th>
+<th class="num">Value</th>
+<th>Calculation Basis</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Total Pallets &amp; Storage Levels</td>
+<td class="num">642 pallets / 5 levels</td>
+<td>5 levels including floor level (⌈642 ÷ 5⌉ = 129 ground positions)</td>
+</tr>
+<tr>
+<td>Pallet Dimensions &amp; Footprint</td>
+<td class="num">110 × 110 cm (1.21 m² / 13.02 ft²)</td>
+<td>ISO-3 standard footprint per ground pallet bay</td>
+</tr>
+<tr>
+<td>Net Pallet Footprint</td>
+<td class="num">156.09 m² / 1,680.14 ft²</td>
+<td>129 ground positions × 1.21 m² (57.1% of total area)</td>
+</tr>
+<tr>
+<td>Aisle &amp; Access Allowance (55%)</td>
+<td class="num">85.85 m² / 924.08 ft²</td>
+<td>55% of net pallet footprint (31.4% of total area)</td>
+</tr>
+<tr>
+<td>Staging / Support Allowance (20%)</td>
+<td class="num">31.22 m² / 336.03 ft²</td>
+<td>20% of net pallet footprint (11.4% of total area)</td>
+</tr>
+<tr>
+<td><strong>Estimated Warehouse Area</strong></td>
+<td class="num"><strong>273.16 m² / 2,940.24 ft²</strong></td>
+<td>156.09 + 85.85 + 31.22 m² (<strong>645 pallets</strong> total bay capacity)</td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="levels-grid">
+<div class="levels-box">
+<h3>Floor-Only Baseline (1 Storage Level)</h3>
+<p><strong>Ground Pallet Positions:</strong> 642 bays (642 ÷ 1)</p>
+<p><strong>Net Pallet Footprint:</strong> 776.82 m² / 8,361.62 ft²</p>
+<p><strong>Aisle (55%) + Support (20%):</strong> 427.25 m² + 155.36 m²</p>
+<p><strong>Estimated Warehouse Area:</strong> 1,359.44 m² / 14,632.84 ft²</p>
+</div>
+<div class="levels-box racked">
+<h3>Multi-Level Racking (5 Storage Levels)</h3>
+<p><strong>Ground Pallet Positions:</strong> 129 bays (⌈642 ÷ 5⌉)</p>
+<p><strong>Net Pallet Footprint:</strong> 156.09 m² / 1,680.14 ft²</p>
+<p><strong>Aisle (55%) + Support (20%):</strong> 85.85 m² + 31.22 m²</p>
+<p><strong>Estimated Warehouse Area:</strong> 273.16 m² / 2,940.24 ft² (saves 1,086.28 m²)</p>
+</div>
+</div>
+<p class="example-intro">
+  Moving from <strong>1 floor level</strong> to <strong>5 storage levels</strong> cuts required ground positions from <strong>642</strong> to <strong>129</strong> and reduces total estimated floor area from <strong>1,359.44 m²</strong> to <strong>273.16 m²</strong> — saving <strong>1,086.28 m²</strong> (nearly a fivefold floor reduction) while leaving 3 spare slots inside the <strong>645-pallet</strong> structural bay count (<code>129 × 5</code>).
+</p>
+<div class="crosscheck-box">
+<h3>Storage Capacity Mode Cross-Check</h3>
+<p>Feeding the Space Required result back into <strong>Storage Capacity</strong> mode (Available Area: <code>273.16 m²</code>, Storage Levels: <code>5</code>, Pallet: <code>110 × 110 cm</code>, Storage Area Allocation: <code>57.1%</code> from the visual breakdown bar, Target Position Utilisation: <code>85.0%</code>) returns <strong>155.97 m² / 1,678.89 ft²</strong> allocated storage floor area and <strong>117.19 m² / 1,261.38 ft²</strong> non-storage area.</p>
+<p>Because the unrounded storage share in Space Required mode is <code>57.1429%</code> (<code>156.09 ÷ 273.16</code>), entering the rounded <code>57.1%</code> yields <code>155.974 m²</code>, and Capacity mode rounds partial bays down via whole-bay flooring (<code>⌊155.974 ÷ 1.21⌋ = 128</code> ground positions rather than <code>129</code>). That produces a <strong>Theoretical Pallet Capacity of 640 pallets</strong> (<code>128 × 5</code>, 5 pallets below Space Required's 645) and a <strong>Practical Pallet Capacity of 544 pallets</strong> at the <strong>85.0%</strong> working utilisation target.</p>
+</div>
+<figure class="example-figure">
+<img src="/assets/images/tools/warehouse-space-calculator-worked-example.png" alt="DIXANI Warehouse Space and Storage Capacity Calculator loaded with the illustrative Humber Ambient Logistics Hub scenario (642 pallets, 5 storage levels, 110x110 cm pallets, 55% aisle allowance, 20% staging allowance) showing 273.16 m² / 2,940.24 ft² estimated warehouse area, 129 ground pallet positions, 1.21 m² / 13.02 ft² pallet footprint, 645 pallets capacity, 156.09 m² net footprint, 85.85 m² aisle area, 31.22 m² staging area and the 57.1% / 31.4% / 11.4% visual breakdown bar." width="1746" height="2206" loading="lazy"/>
+<figcaption>Actual Space Required output and Visual Space Breakdown for the illustrative Humber Ambient Logistics Hub zone: 129 ground positions across 5 levels yielding 273.16 m² (2,940.24 ft²), split 57.1% net storage, 31.4% aisles/access and 11.4% staging/support.</figcaption>
+</figure>
+<p class="example-links-note">
+  Before locking the pallet footprint dimensions, verify cartons per pallet and unit-load overhang in the <a href="/logistics/pallet-calculator/" class="example-inline-link">Pallet Calculator</a>. To judge how practical position headroom (such as the 85% target above) prevents put-away bottlenecks, read the <a href="/guides/warehouse-space-utilization/" class="example-inline-link">Warehouse Space Utilization Guide</a>, and record physical bay verification counts on a <a href="/templates/inventory/stock-count-sheet/" class="example-inline-link">Stock Count Sheet Template</a>.
+</p>
+</section>
+<section class="card" id="assumptions-limitations">
+<div class="example-eyebrow">SCOPE &amp; LIMITS</div>
+<h2>Assumptions &amp; Limitations</h2>
+<p class="example-intro">
+  The Warehouse Space &amp; Storage Capacity Calculator builds an early-stage area and pallet-count estimate rather than a civil or racking blueprint. Keep these seven boundary conditions in mind before signing a lease or specifying rack beams:
+</p>
+<ul class="assumptions-list">
+<li><strong>Pallets are assumed to divide evenly across levels (no honeycombing):</strong> Ground positions are computed via <code>ceil(pallets ÷ levels)</code>, which ignores part-filled vertical columns, SKU quarantine separation, FIFO batch segregation and honeycombing losses that leave upper rack bays unusable.</li>
+<li><strong>Aisle and staging allowances are flat footprint percentages, not a physical layout:</strong> Space Required mode scales aisle/access and staging/support space directly from the net pallet footprint rather than modelling truck turning circles, VNA guide rails, double-deep reach geometry or dedicated cross-docking bays.</li>
+<li><strong>Pallet footprint reflects nominal base dimensions only:</strong> Calculations use entered pallet length × width without adding carton overhang, upright rack frames, back-to-back longitudinal flue gaps or horizontal picking clearances — confirm exact unit-load sizes in the <a href="/logistics/pallet-calculator/" class="example-inline-link">Pallet Calculator</a>.</li>
+<li><strong>Storage levels are taken as given without building or structural checks:</strong> Entering multi-tier levels does not validate warehouse clear eaves height, beam pitch, overhead sprinkler clearance, forklift mast lift height, rack upright load limits or concrete floor slab point loading.</li>
+<li><strong>Area totals estimate floor space, not a racking layout or building fit:</strong> Square-metre totals assume a clear rectangular block and omit roof-support columns, dock levellers, roller shutter doors, fire exits, pedestrian walkways, charging stations and irregular floor plans.</li>
+<li><strong>100% theoretical position occupancy is not operationally workable:</strong> Filling every pallet slot leaves no headroom for receiving put-away, replenishment swaps or cycle-count transfers — review zone occupancy headroom in the <a href="/guides/warehouse-space-utilization/" class="example-inline-link">Warehouse Space Utilization Guide</a> and set a realistic Target Position Utilisation in Storage Capacity mode.</li>
+<li><strong>Capacity-mode cross-checks remain planning benchmarks:</strong> Because Storage Capacity mode floors partial ground positions and uses a rounded floor-allocation percentage, feeding a calculated area back in provides a sanity check for shortlisting buildings rather than proving that exact rack rows fit within a real warehouse shell.</li>
+</ul>
 </section>
 <section class="card">
 <h2>How Warehouse Space Is Estimated</h2>
